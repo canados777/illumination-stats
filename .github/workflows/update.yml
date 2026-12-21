@@ -1,0 +1,31 @@
+name: Aggiorna Dati NBA
+
+on:
+  schedule:
+    - cron: '0 7 * * *' # Ogni giorno alle 8:00 italiane (07:00 UTC)
+  workflow_dispatch:    # Permette di farlo partire anche a mano quando vuoi
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      - name: Imposta Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Esegui aggiornamento NBA
+        run: python update_nba.py
+
+      - name: Salva data.json aggiornato
+        run: |
+          git config user.name "Illumination Bot"
+          git config user.email "bot@illuminationstats.local"
+          git add data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Aggiornamento automatico NBA" && git push)

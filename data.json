@@ -1,0 +1,1113 @@
+{
+  "updated": "21/12/2026 20:12",
+  "teams": {
+    "LAL": {
+      "name": "Los Angeles Lakers",
+      "players": [
+        {
+          "name": "Cameron Carr",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "@ DEN",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 2,
+              "ast": 0
+            }
+          ]
+        },
+        {
+          "name": "Carson Cooper",
+          "pos": "C",
+          "games": [
+            {
+              "opp": "vs UTAH",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 4
+            }
+          ]
+        },
+        {
+          "name": "Luka Doncic",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "@ MIN",
+              "pts": 42,
+              "fg3m": 6,
+              "reb": 8,
+              "ast": 11
+            },
+            {
+              "opp": "@ MIN",
+              "pts": 42,
+              "fg3m": 8,
+              "reb": 4,
+              "ast": 4
+            },
+            {
+              "opp": "@ OKC",
+              "pts": 27,
+              "fg3m": 3,
+              "reb": 10,
+              "ast": 8
+            },
+            {
+              "opp": "@ NO",
+              "pts": 45,
+              "fg3m": 7,
+              "reb": 12,
+              "ast": 11
+            }
+          ]
+        },
+        {
+          "name": "Quentin Grimes",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "@ DEN",
+              "pts": 25,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 7
+            },
+            {
+              "opp": "@ MIN",
+              "pts": 9,
+              "fg3m": 3,
+              "reb": 2,
+              "ast": 3
+            },
+            {
+              "opp": "@ MIN",
+              "pts": 14,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 1
+            },
+            {
+              "opp": "vs NO",
+              "pts": 19,
+              "fg3m": 5,
+              "reb": 8,
+              "ast": 5
+            },
+            {
+              "opp": "vs UTAH",
+              "pts": 24,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 3
+            }
+          ]
+        },
+        {
+          "name": "Jaden Hardy",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs UTAH",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 1
+            },
+            {
+              "opp": "@ MIL",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 0
+            },
+            {
+              "opp": "@ SAC",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 1
+            },
+            {
+              "opp": "vs MIA",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            },
+            {
+              "opp": "vs TOR",
+              "pts": 1,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            }
+          ]
+        },
+        {
+          "name": "Bronny James",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs UTAH",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            },
+            {
+              "opp": "@ MIL",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            },
+            {
+              "opp": "@ SAC",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            },
+            {
+              "opp": "vs MIA",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            },
+            {
+              "opp": "vs TOR",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            }
+          ]
+        }
+      ]
+    },
+    "BOS": {
+      "name": "Boston Celtics",
+      "players": [
+        {
+          "name": "Devin Carter",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs WSH",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
+            {
+              "opp": "vs WSH",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 3
+            }
+          ]
+        },
+        {
+          "name": "Chris Cenac Jr.",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "@ SA",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 2
+            },
+            {
+              "opp": "@ WSH",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
+            {
+              "opp": "@ GS",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
+            {
+              "opp": "@ SAC",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 0
+            },
+            {
+              "opp": "@ DEN",
+              "pts": 6,
+              "fg3m": 1,
+              "reb": 6,
+              "ast": 0
+            }
+          ]
+        },
+        {
+          "name": "Mike Conley",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs WSH",
+              "pts": 12,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 8
+            },
+            {
+              "opp": "vs WSH",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 5
+            },
+            {
+              "opp": "@ BKN",
+              "pts": 6,
+              "fg3m": 2,
+              "reb": 1,
+              "ast": 5
+            },
+            {
+              "opp": "vs CHA",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 1
+            }
+          ]
+        },
+        {
+          "name": "Luka Garza",
+          "pos": "C",
+          "games": [
+            {
+              "opp": "vs DET",
+              "pts": 6,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 0
+            },
+            {
+              "opp": "vs UTAH",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 5
+            },
+            {
+              "opp": "vs WSH",
+              "pts": 20,
+              "fg3m": 3,
+              "reb": 1,
+              "ast": 3
+            },
+            {
+              "opp": "@ BKN",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 1
+            },
+            {
+              "opp": "@ DET",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            }
+          ]
+        },
+        {
+          "name": "Paul George",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "vs DET",
+              "pts": 30,
+              "fg3m": 6,
+              "reb": 4,
+              "ast": 2
+            },
+            {
+              "opp": "vs UTAH",
+              "pts": 23,
+              "fg3m": 5,
+              "reb": 1,
+              "ast": 1
+            },
+            {
+              "opp": "vs WSH",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 6
+            },
+            {
+              "opp": "vs SA",
+              "pts": 22,
+              "fg3m": 4,
+              "reb": 6,
+              "ast": 5
+            },
+            {
+              "opp": "@ ATL",
+              "pts": 9,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 3
+            }
+          ]
+        },
+        {
+          "name": "Hugo Gonzalez",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs DET",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 0
+            },
+            {
+              "opp": "vs UTAH",
+              "pts": 15,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 2
+            },
+            {
+              "opp": "vs WSH",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
+            {
+              "opp": "vs WSH",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 8,
+              "ast": 2
+            },
+            {
+              "opp": "@ BKN",
+              "pts": 3,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 0
+            }
+          ]
+        }
+      ]
+    },
+    "DEN": {
+      "name": "Denver Nuggets",
+      "players": [
+        {
+          "name": "Marvin Bagley III",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "vs LAL",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
+            {
+              "opp": "vs ATL",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 0
+            },
+            {
+              "opp": "@ POR",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 1,
+              "ast": 2
+            },
+            {
+              "opp": "@ UTAH",
+              "pts": 8,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
+            {
+              "opp": "@ GS",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 0
+            }
+          ]
+        },
+        {
+          "name": "Christian Braun",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs LAL",
+              "pts": 9,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 4
+            },
+            {
+              "opp": "vs ATL",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 3
+            },
+            {
+              "opp": "@ POR",
+              "pts": 9,
+              "fg3m": 1,
+              "reb": 7,
+              "ast": 1
+            },
+            {
+              "opp": "@ UTAH",
+              "pts": 19,
+              "fg3m": 3,
+              "reb": 2,
+              "ast": 2
+            },
+            {
+              "opp": "@ GS",
+              "pts": 10,
+              "fg3m": 1,
+              "reb": 4,
+              "ast": 4
+            }
+          ]
+        },
+        {
+          "name": "Trevon Brazile",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "vs ATL",
+              "pts": 11,
+              "fg3m": 1,
+              "reb": 9,
+              "ast": 0
+            },
+            {
+              "opp": "@ POR",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 0
+            },
+            {
+              "opp": "@ UTAH",
+              "pts": 9,
+              "fg3m": 2,
+              "reb": 4,
+              "ast": 2
+            },
+            {
+              "opp": "@ GS",
+              "pts": 15,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 0
+            },
+            {
+              "opp": "vs SAC",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 2,
+              "ast": 0
+            }
+          ]
+        },
+        {
+          "name": "DeMar DeRozan",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs LAL",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 1
+            },
+            {
+              "opp": "vs ATL",
+              "pts": 12,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 4
+            },
+            {
+              "opp": "@ POR",
+              "pts": 17,
+              "fg3m": 1,
+              "reb": 4,
+              "ast": 1
+            },
+            {
+              "opp": "@ UTAH",
+              "pts": 9,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 4
+            },
+            {
+              "opp": "@ GS",
+              "pts": 15,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 3
+            }
+          ]
+        },
+        {
+          "name": "Alpha Diallo",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "@ UTAH",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 0
+            },
+            {
+              "opp": "@ GS",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 0
+            },
+            {
+              "opp": "@ PHI",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            }
+          ]
+        },
+        {
+          "name": "Kris Dunn",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs LAL",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 2
+            },
+            {
+              "opp": "@ CHA",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 3
+            },
+            {
+              "opp": "@ SA",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 1
+            },
+            {
+              "opp": "vs HOU",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 4
+            },
+            {
+              "opp": "@ MIN",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 6,
+              "ast": 2
+            }
+          ]
+        }
+      ]
+    },
+    "GSW": {
+      "name": "Golden State Warriors",
+      "players": [
+        {
+          "name": "Charles Bassey",
+          "pos": "C",
+          "games": [
+            {
+              "opp": "@ MIL",
+              "pts": 13,
+              "fg3m": 0,
+              "reb": 13,
+              "ast": 3
+            },
+            {
+              "opp": "@ TOR",
+              "pts": 8,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 4
+            },
+            {
+              "opp": "@ IND",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 2
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 5,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
+            {
+              "opp": "@ CLE",
+              "pts": 12,
+              "fg3m": 0,
+              "reb": 8,
+              "ast": 3
+            }
+          ]
+        },
+        {
+          "name": "Jimmy Butler III",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "vs MIA",
+              "pts": 17,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 4
+            },
+            {
+              "opp": "vs NY",
+              "pts": 32,
+              "fg3m": 1,
+              "reb": 8,
+              "ast": 4
+            },
+            {
+              "opp": "vs POR",
+              "pts": 16,
+              "fg3m": 1,
+              "reb": 6,
+              "ast": 5
+            },
+            {
+              "opp": "vs ATL",
+              "pts": 30,
+              "fg3m": 2,
+              "reb": 7,
+              "ast": 6
+            },
+            {
+              "opp": "vs SAC",
+              "pts": 15,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 6
+            }
+          ]
+        },
+        {
+          "name": "LJ Cryer",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "@ IND",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 4,
+              "ast": 0
+            },
+            {
+              "opp": "vs DEN",
+              "pts": 6,
+              "fg3m": 2,
+              "reb": 0,
+              "ast": 0
+            }
+          ]
+        },
+        {
+          "name": "Stephen Curry",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "@ MIL",
+              "pts": 31,
+              "fg3m": 6,
+              "reb": 2,
+              "ast": 6
+            },
+            {
+              "opp": "@ TOR",
+              "pts": 19,
+              "fg3m": 2,
+              "reb": 7,
+              "ast": 7
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 40,
+              "fg3m": 8,
+              "reb": 4,
+              "ast": 3
+            },
+            {
+              "opp": "@ CLE",
+              "pts": 24,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 2
+            },
+            {
+              "opp": "vs DEN",
+              "pts": 23,
+              "fg3m": 6,
+              "reb": 1,
+              "ast": 6
+            }
+          ]
+        },
+        {
+          "name": "Draymond Green",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "@ IND",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 5
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 10,
+              "fg3m": 1,
+              "reb": 4,
+              "ast": 7
+            },
+            {
+              "opp": "@ NO",
+              "pts": 5,
+              "fg3m": 0,
+              "reb": 10,
+              "ast": 9
+            },
+            {
+              "opp": "vs UTAH",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 0,
+              "ast": 1
+            }
+          ]
+        },
+        {
+          "name": "Al Horford",
+          "pos": "C",
+          "games": [
+            {
+              "opp": "@ MIL",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 1
+            },
+            {
+              "opp": "@ TOR",
+              "pts": 9,
+              "fg3m": 3,
+              "reb": 6,
+              "ast": 4
+            },
+            {
+              "opp": "@ IND",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 0,
+              "ast": 1
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            },
+            {
+              "opp": "@ CLE",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 4,
+              "ast": 2
+            }
+          ]
+        }
+      ]
+    },
+    "MIL": {
+      "name": "Milwaukee Bucks",
+      "players": [
+        {
+          "name": "Nate Ament",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "@ DAL",
+              "pts": 19,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 0
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 0
+            },
+            {
+              "opp": "vs TOR",
+              "pts": 19,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 2
+            },
+            {
+              "opp": "@ UTAH",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 1
+            },
+            {
+              "opp": "vs NY",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 0
+            }
+          ]
+        },
+        {
+          "name": "Brayden Burries",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs GS",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 4
+            },
+            {
+              "opp": "vs PHX",
+              "pts": 16,
+              "fg3m": 1,
+              "reb": 8,
+              "ast": 4
+            },
+            {
+              "opp": "@ HOU",
+              "pts": 18,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 6
+            },
+            {
+              "opp": "@ DAL",
+              "pts": 21,
+              "fg3m": 3,
+              "reb": 6,
+              "ast": 4
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 14,
+              "fg3m": 2,
+              "reb": 1,
+              "ast": 4
+            }
+          ]
+        },
+        {
+          "name": "Ousmane Dieng",
+          "pos": "F",
+          "games": [
+            {
+              "opp": "vs GS",
+              "pts": 9,
+              "fg3m": 1,
+              "reb": 7,
+              "ast": 7
+            },
+            {
+              "opp": "vs PHX",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 2
+            },
+            {
+              "opp": "@ HOU",
+              "pts": 12,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 4
+            },
+            {
+              "opp": "@ DAL",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 4
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 5
+            }
+          ]
+        },
+        {
+          "name": "AJ Green",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs GS",
+              "pts": 1,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 1
+            },
+            {
+              "opp": "vs PHX",
+              "pts": 6,
+              "fg3m": 2,
+              "reb": 1,
+              "ast": 3
+            },
+            {
+              "opp": "@ HOU",
+              "pts": 8,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 1
+            },
+            {
+              "opp": "@ DAL",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 1
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 6,
+              "fg3m": 2,
+              "reb": 1,
+              "ast": 2
+            }
+          ]
+        },
+        {
+          "name": "Tyler Herro",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "@ HOU",
+              "pts": 15,
+              "fg3m": 3,
+              "reb": 2,
+              "ast": 1
+            },
+            {
+              "opp": "@ DAL",
+              "pts": 8,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 5
+            },
+            {
+              "opp": "@ MEM",
+              "pts": 17,
+              "fg3m": 3,
+              "reb": 1,
+              "ast": 4
+            },
+            {
+              "opp": "vs TOR",
+              "pts": 25,
+              "fg3m": 5,
+              "reb": 5,
+              "ast": 7
+            },
+            {
+              "opp": "@ UTAH",
+              "pts": 20,
+              "fg3m": 4,
+              "reb": 4,
+              "ast": 3
+            }
+          ]
+        },
+        {
+          "name": "Kasparas Jakucionis",
+          "pos": "G",
+          "games": [
+            {
+              "opp": "vs GS",
+              "pts": 1,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 1
+            },
+            {
+              "opp": "vs PHX",
+              "pts": 8,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 1
+            },
+            {
+              "opp": "@ UTAH",
+              "pts": 9,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

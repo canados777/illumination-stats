@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Illumination Stats</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      background-color: #08080a;
+      color: #f4e4bc;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-illuminati {
+      font-family: 'Cinzel', serif;
+    }
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.35);
+    }
+    .gold-glow {
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.12);
+    }
+    .gold-text {
+      background: linear-gradient(135deg, #f9e29c 0%, #d4af37 50%, #aa8018 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-14">
+
+  <!-- HEADER -->
+  <header class="border-b border-[#d4af37]/25 bg-[#0b0b0e]/95 sticky top-0 z-20 backdrop-blur">
+    <div class="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <!-- Occhio nel triangolo -->
+        <svg class="w-10 h-10 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 6L58 54H6L32 6Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.08)"/>
+          <path d="M16 38C21 31 26.5 28 32 28C37.5 28 43 31 48 38C43 45 37.5 48 32 48C26.5 48 21 45 16 38Z" stroke="currentColor" stroke-width="2.2"/>
+          <circle cx="32" cy="38" r="5" fill="currentColor"/>
+          <circle cx="32" cy="38" r="2" fill="#08080a"/>
+        </svg>
+        <div>
+          <h1 class="font-illuminati text-xl sm:text-2xl font-bold tracking-widest gold-text leading-none">
+            ILLUMINATION
+          </h1>
+          <p class="text-[11px] uppercase tracking-[0.35em] text-[#d4af37]/70 mt-1">
+            NBA Stats Oracle
+          </p>
+        </div>
+      </div>
+      <span id="last-update" class="text-[10px] uppercase tracking-wider px-2.5 py-1 rounded border border-[#d4af37]/30 text-[#d4af37]/80 bg-[#d4af37]/5">
+        Demo Live
+      </span>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 pt-5">
+    <!-- SELETTORE SQUADRE -->
+    <section class="mb-5">
+      <p class="text-[11px] uppercase tracking-[0.2em] text-[#d4af37]/60 mb-2">Seleziona Squadra</p>
+      <div id="team-selector" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+    </section>
+
+    <!-- SELETTORE STATISTICA -->
+    <section class="mb-6">
+      <p class="text-[11px] uppercase tracking-[0.2em] text-[#d4af37]/60 mb-2">Categoria</p>
+      <div id="stat-selector" class="grid grid-cols-4 gap-2"></div>
+    </section>
+
+    <!-- LISTA GIOCATORI -->
+    <section id="players-container" class="space-y-4"></section>
+  </main>
+
+  <script>
+    const STAT_LABELS = {
+      pts: 'Punti',
+      fg3m: 'Triple',
+      reb: 'Rimbalzi',
+      ast: 'Assist'
+    };
+
+    // DATI DI ESEMPIO (verranno sostituiti automaticamente da data.json nella Parte 4)
+    let NBA_DATA = {
+      updated: "Dati Demo",
+      teams: {
+        LAL: {
+          name: "Los Angeles Lakers",
+          players: [
+            {
+              name: "LeBron James",
+              pos: "F",
+              games: [
+                { opp: "vs DEN", pts: 28, fg3m: 3, reb: 8, ast: 10 },
+                { opp: "@ PHX", pts: 24, fg3m: 2, reb: 7, ast: 9 },
+                { opp: "vs GSW", pts: 31, fg3m: 4, reb: 9, ast: 8 },
+                { opp: "@ SAC", pts: 22, fg3m: 1, reb: 6, ast: 11 },
+                { opp: "vs DAL", pts: 29, fg3m: 3, reb: 8, ast: 7 }
+              ]
+            },
+            {
+              name: "Anthony Davis",
+              pos: "C",
+              games: [
+                { opp: "vs DEN", pts: 32, fg3m: 0, reb: 14, ast: 3 },
+                { opp: "@ PHX", pts: 27, fg3m: 1, reb: 12, ast: 2 },
+                { opp: "vs GSW", pts: 25, fg3m: 0, reb: 11, ast: 4 },
+                { opp: "@ SAC", pts: 30, fg3m: 1, reb: 15, ast: 3 },
+                { opp: "vs DAL", pts: 21, fg3m: 0, reb: 10, ast: 2 }
+              ]
+            }
+          ]
+        },
+        BOS: {
+          name: "Boston Celtics",
+          players: [
+            {
+              name: "Jayson Tatum",
+              pos: "F",
+              games: [
+                { opp: "vs MIA", pts: 33, fg3m: 5, reb: 9, ast: 5 },
+                { opp: "@ MIL", pts: 28, fg3m: 3, reb: 8, ast: 6 },
+                { opp: "vs NYK", pts: 26, fg3m: 2, reb: 10, ast: 4 },
+                { opp: "@ PHI", pts: 31, fg3m: 4, reb: 7, ast: 5 },
+                { opp: "vs CLE", pts: 29, fg3m: 3, reb: 8, ast: 7 }
+              ]
+            },
+            {
+              name: "Jaylen Brown",
+              pos: "G/F",
+              games: [
+                { opp: "vs MIA", pts: 24, fg3m: 2, reb: 5, ast: 3 },
+                { opp: "@ MIL", pts: 27, fg3m: 3, reb: 6, ast: 4 },
+                { opp: "vs NYK", pts: 22, fg3m: 1, reb: 4, ast: 2 },
+                { opp: "@ PHI", pts: 29, fg3m: 4, reb: 7, ast: 3 },
+                { opp: "vs CLE", pts: 21, fg3m: 2, reb: 5, ast: 4 }
+              ]
+            }
+          ]
+        },
+        DEN: {
+          name: "Denver Nuggets",
+          players: [
+            {
+              name: "Nikola Jokic",
+              pos: "C",
+              games: [
+                { opp: "@ LAL", pts: 31, fg3m: 2, reb: 14, ast: 12 },
+                { opp: "vs MIN", pts: 29, fg3m: 1, reb: 13, ast: 9 },
+                { opp: "@ OKC", pts: 24, fg3m: 1, reb: 12, ast: 11 },
+                { opp: "vs LAC", pts: 35, fg3m: 3, reb: 15, ast: 10 },
+                { opp: "@ PHX", pts: 27, fg3m: 0, reb: 11, ast: 13 }
+              ]
+            },
+            {
+              name: "Jamal Murray",
+              pos: "G",
+              games: [
+                { opp: "@ LAL", pts: 22, fg3m: 3, reb: 4, ast: 7 },
+                { opp: "vs MIN", pts: 19, fg3m: 2, reb: 3, ast: 6 },
+                { opp: "@ OKC", pts: 25, fg3m: 4, reb: 5, ast: 8 },
+                { opp: "vs LAC", pts: 21, fg3m: 2, reb: 4, ast: 5 },
+                { opp: "@ PHX", pts: 28, fg3m: 5, reb: 3, ast: 7 }
+              ]
+            }
+          ]
+        },
+        GSW: {
+          name: "Golden State Warriors",
+          players: [
+            {
+              name: "Stephen Curry",
+              pos: "G",
+              games: [
+                { opp: "@ LAL", pts: 32, fg3m: 6, reb: 4, ast: 6 },
+                { opp: "vs SAC", pts: 27, fg3m: 5, reb: 5, ast: 7 },
+                { opp: "@ PHX", pts: 24, fg3m: 4, reb: 3, ast: 5 },
+                { opp: "vs HOU", pts: 34, fg3m: 7, reb: 6, ast: 8 },
+                { opp: "@ DAL", pts: 29, fg3m: 5, reb: 4, ast: 6 }
+              ]
+            }
+          ]
+        },
+        MIL: {
+          name: "Milwaukee Bucks",
+          players: [
+            {
+              name: "Giannis Antetokounmpo",
+              pos: "F",
+              games: [
+                { opp: "vs BOS", pts: 34, fg3m: 0, reb: 13, ast: 6 },
+                { opp: "@ IND", pts: 31, fg3m: 1, reb: 12, ast: 5 },
+                { opp: "vs MIA", pts: 28, fg3m: 0, reb: 11, ast: 7 },
+                { opp: "@ NYK", pts: 33, fg3m: 0, reb: 14, ast: 6 },
+                { opp: "vs CLE", pts: 29, fg3m: 1, reb: 10, ast: 8 }
+              ]
+            }
+          ]
+        }
+      }
+    };
+
+    let currentTeam = Object.keys(NBA_DATA.teams)[0];
+    let currentStat = 'pts';
+    let playerLines = {};
+
+    function getAverage(games, stat) {
+      const sum = games.reduce((acc, g) => acc + g[stat], 0);
+      return sum / games.length;
+    }
+
+    function getDefaultLine(avg) {
+      return Math.max(0.5, Math.floor(avg) + 0.5);
+    }
+
+    function getLineOptions(avg) {
+      const base = Math.floor(avg) + 0.5;
+      const step = avg >= 15 ? 2 : (avg >= 7 ? 1 : 1);
+      const low = Math.max(0.5, base - step);
+      const high = base + step;
+      const opts = [low, base, high];
+      return [...new Set(opts)];
+    }
+
+    function setLine(playerKey, value) {
+      playerLines[playerKey] = Math.max(0.5, Number(value.toFixed(1)));
+      renderPlayers();
+    }
+
+    function renderTeamSelector() {
+      const container = document.getElementById('team-selector');
+      container.innerHTML = Object.keys(NBA_DATA.teams).map(code => {
+        const active = code === currentTeam;
+        return `
+          <button onclick="selectTeam('${code}')"
+            class="px-4 py-2 rounded-lg text-sm font-illuminati font-bold tracking-widest transition shrink-0 ${
+              active
+                ? 'bg-[#d4af37] text-[#08080a] shadow-[0_0_15px_rgba(212,175,55,0.35)]'
+                : 'bg-[#121216] text-[#d4af37]/80 border border-[#d4af37]/25 hover:border-[#d4af37]/60'
+            }">
+            ${code}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderStatSelector() {
+      const container = document.getElementById('stat-selector');
+      container.innerHTML = Object.entries(STAT_LABELS).map(([key, label]) => {
+        const active = key === currentStat;
+        return `
+          <button onclick="selectStat('${key}')"
+            class="py-2.5 px-2 rounded-lg text-xs sm:text-sm font-semibold tracking-wide transition ${
+              active
+                ? 'bg-[#d4af37]/20 text-[#f9e29c] border border-[#d4af37]'
+                : 'bg-[#121216] text-[#f4e4bc]/60 border border-[#d4af37]/20 hover:border-[#d4af37]/50'
+            }">
+            ${label}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectTeam(code) {
+      currentTeam = code;
+      renderTeamSelector();
+      renderPlayers();
+    }
+
+    function selectStat(stat) {
+      currentStat = stat;
+      renderStatSelector();
+      renderPlayers();
+    }
+
+    function renderPlayers() {
+      const container = document.getElementById('players-container');
+      const team = NBA_DATA.teams[currentTeam];
+      if (!team) return;
+
+      container.innerHTML = team.players.map(player => {
+        const key = `${currentTeam}_${player.name}_${currentStat}`;
+        const avg = getAverage(player.games, currentStat);
+        if (playerLines[key] === undefined) {
+          playerLines[key] = getDefaultLine(avg);
+        }
+        const line = playerLines[key];
+        const options = getLineOptions(avg);
+        const hits = player.games.filter(g => g[currentStat] > line).length;
+        const hitColor = hits >= 4
+          ? 'text-emerald-400 border-emerald-500/40 bg-emerald-500/10'
+          : hits <= 1
+            ? 'text-rose-400 border-rose-500/40 bg-rose-500/10'
+            : 'text-[#f9e29c] border-[#d4af37]/40 bg-[#d4af37]/10';
+
+        return `
+          <article class="bg-[#101014] rounded-xl p-4 gold-border gold-glow">
+            <div class="flex items-start justify-between gap-2 mb-3">
+              <div>
+                <h2 class="font-illuminati text-lg font-bold text-[#f9e29c] tracking-wide">${player.name}</h2>
+                <p class="text-xs text-[#d4af37]/70 mt-0.5">
+                  ${player.pos} &bull; Media L5: <strong class="text-[#f4e4bc]">${avg.toFixed(1)}</strong> ${STAT_LABELS[currentStat]}
+                </p>
+              </div>
+              <span class="text-xs font-bold px-2.5 py-1 rounded-md border ${hitColor}">
+                HIT ${hits}/5
+              </span>
+            </div>
+
+            <!-- Controlli Linea Over -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4 bg-[#08080a] p-2.5 rounded-lg border border-[#d4af37]/20">
+              <div class="flex items-center gap-2">
+                <span class="text-[11px] uppercase tracking-wider text-[#d4af37]/70">Over</span>
+                <button onclick="setLine('${key}', ${line - 1})"
+                  class="w-7 h-7 rounded bg-[#18181f] border border-[#d4af37]/30 text-[#f9e29c] font-bold hover:bg-[#d4af37]/20">-</button>
+                <span class="min-w-[3.2rem] text-center font-bold text-base text-[#f9e29c]">${line}</span>
+                <button onclick="setLine('${key}', ${line + 1})"
+                  class="w-7 h-7 rounded bg-[#18181f] border border-[#d4af37]/30 text-[#f9e29c] font-bold hover:bg-[#d4af37]/20">+</button>
+              </div>
+              <div class="flex gap-1.5">
+                ${options.map(opt => `
+                  <button onclick="setLine('${key}', ${opt})"
+                    class="px-2.5 py-1 rounded text-xs font-semibold transition ${
+                      opt === line
+                        ? 'bg-[#d4af37] text-[#08080a]'
+                        : 'bg-[#18181f] text-[#f4e4bc]/75 border border-[#d4af37]/25 hover:border-[#d4af37]'
+                    }">
+                    ${opt}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Ultime 5 partite -->
+            <div class="grid grid-cols-5 gap-2">
+              ${player.games.map(g => {
+                const val = g[currentStat];
+                const isOver = val > line;
+                return `
+                  <div class="rounded-lg p-2 text-center border transition ${
+                    isOver
+                      ? 'bg-emerald-950/60 border-emerald-500/60 text-emerald-300'
+                      : 'bg-rose-950/60 border-rose-500/60 text-rose-300'
+                  }">
+                    <div class="text-lg sm:text-xl font-bold leading-tight">${val}</div>
+                    <div class="text-[9px] sm:text-[10px] opacity-80 truncate mt-1">${g.opp}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Prova a caricare data.json se presente (per l'aggiornamento automatico della Parte 4)
+    fetch('data.json')
+      .then(res => res.ok ? res.json() : null)
+      .then(data => {
+        if (data && data.teams) {
+          NBA_DATA = data;
+          currentTeam = Object.keys(NBA_DATA.teams)[0];
+          document.getElementById('last-update').textContent = data.updated || 'Aggiornato';
+          renderTeamSelector();
+          renderPlayers();
+        }
+      })
+      .catch(() => {});
+
+    renderTeamSelector();
+    renderStatSelector();
+    renderPlayers();
+  </script>
+</body>
+</html>

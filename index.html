@@ -2,77 +2,163 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Illumination Stats</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Illumination Stats • NBA Props</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700;800&display=swap');
     body {
-      background-color: #09090b;
+      background-color: #070709;
       color: #f4f1ea;
       font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
     }
     .font-illuminati { font-family: 'Cinzel', serif; }
     .gold-text {
-      background: linear-gradient(135deg, #f9e29c 0%, #d4af37 60%, #a67c00 100%);
+      background: linear-gradient(135deg, #fff0b8 0%, #d4af37 55%, #9c7408 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+    .card-glass {
+      background: linear-gradient(180deg, rgba(24,24,28,0.88) 0%, rgba(14,14,18,0.94) 100%);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .card-glass:hover {
+      border-color: rgba(212,175,55,0.35);
+    }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Slider stile oro */
+    input[type=range].gold-slider {
+      -webkit-appearance: none;
+      width: 100%;
+      height: 4px;
+      border-radius: 999px;
+      background: #27272a;
+      outline: none;
+    }
+    input[type=range].gold-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #d4af37;
+      border: 2px solid #09090b;
+      box-shadow: 0 0 10px rgba(212,175,55,0.6);
+      cursor: pointer;
+    }
   </style>
 </head>
-<body class="min-h-screen pb-16">
+<body class="min-h-screen flex flex-col lg:flex-row">
 
-  <!-- HEADER PULITO -->
-  <header class="border-b border-white/10 bg-[#09090b]/95 sticky top-0 z-20 backdrop-blur">
-    <div class="max-w-4xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3">
-        <svg class="w-8 h-8 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
-          <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.08)"/>
-          <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
-          <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
-        </svg>
-        <div>
-          <h1 class="font-illuminati text-lg sm:text-xl font-bold tracking-widest gold-text leading-none">ILLUMINATION STATS</h1>
-          <p class="text-[10px] uppercase tracking-[0.28em] text-zinc-400 mt-0.5">NBA Last 5 &amp; Props</p>
-        </div>
+  <!-- ===================== SIDEBAR PC (Solo Desktop) ===================== -->
+  <aside class="hidden lg:flex lg:flex-col lg:w-72 lg:h-screen lg:sticky lg:top-0 border-r border-white/10 bg-[#0b0b0e] p-5 shrink-0">
+    <!-- Logo -->
+    <div class="flex items-center gap-3 mb-7">
+      <svg class="w-9 h-9 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
+        <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
+        <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
+        <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
+      </svg>
+      <div>
+        <h1 class="font-illuminati text-lg font-bold tracking-widest gold-text leading-none">ILLUMINATION</h1>
+        <p class="text-[10px] uppercase tracking-[0.3em] text-zinc-400 mt-1">Props Terminal</p>
       </div>
-      <span id="last-update" class="text-[11px] px-2.5 py-1 rounded-full bg-zinc-900 border border-white/10 text-zinc-300">
-        Caricamento...
-      </span>
     </div>
-  </header>
 
-  <main class="max-w-4xl mx-auto px-4 pt-5 space-y-5">
+    <!-- Categorie Desktop -->
+    <div class="mb-6">
+      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-2">Mercato / Statistica</p>
+      <div id="stat-selector-desktop" class="grid grid-cols-2 gap-2"></div>
+    </div>
 
-    <!-- SQUADRE -->
-    <section>
-      <div id="team-selector" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
-    </section>
+    <!-- Filtri Rapidi Desktop -->
+    <div class="mb-6">
+      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-2">Filtro Scommesse</p>
+      <button id="hot-toggle-desktop" onclick="toggleHotOnly()"
+        class="w-full py-2.5 px-3 rounded-xl text-xs font-bold flex items-center justify-between border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40">
+        <span>🔥 Solo Hot (≥ 80%)</span>
+        <span id="hot-state-desktop" class="text-[10px] px-1.5 py-0.5 rounded bg-zinc-800">OFF</span>
+      </button>
+    </div>
 
-    <!-- CATEGORIA + RICERCA -->
-    <section class="flex flex-col sm:flex-row gap-3">
-      <div id="stat-selector" class="grid grid-cols-4 gap-2 flex-1"></div>
-      <input id="search-player" type="text" placeholder="Cerca giocatore..."
-        oninput="renderPlayers()"
-        class="bg-zinc-900 border border-white/10 rounded-xl px-3.5 py-2 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-[#d4af37]/60 sm:w-52" />
-    </section>
+    <!-- Lista Squadre Desktop -->
+    <div class="flex-1 overflow-y-auto no-scrollbar pr-1">
+      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-2">Squadre NBA</p>
+      <div id="team-selector-desktop" class="space-y-1.5"></div>
+    </div>
 
-    <!-- FORMAZIONI PROBABILI (QUINTETTO) -->
-    <section id="lineup-box" class="bg-zinc-900/70 border border-white/10 rounded-2xl p-4"></section>
+    <div class="pt-4 mt-4 border-t border-white/10 text-[11px] text-zinc-500 flex items-center justify-between">
+      <span>Stato dati</span>
+      <span id="last-update-desktop" class="text-[#f9e29c] font-medium">Caricamento...</span>
+    </div>
+  </aside>
 
-    <!-- GIOCATORI -->
-    <section id="players-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></section>
+  <!-- ===================== AREA PRINCIPALE ===================== -->
+  <div class="flex-1 min-w-0 pb-24 lg:pb-12">
 
-  </main>
+    <!-- HEADER MOBILE (Solo Telefono/Tablet) -->
+    <header class="lg:hidden sticky top-0 z-30 bg-[#09090b]/95 backdrop-blur border-b border-white/10 px-4 py-3">
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <div class="flex items-center gap-2.5">
+          <svg class="w-7 h-7 text-[#d4af37]" viewBox="0 0 64 64" fill="none">
+            <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
+            <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
+            <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
+          </svg>
+          <div>
+            <h1 class="font-illuminati text-base font-bold tracking-widest gold-text leading-none">ILLUMINATION</h1>
+            <p class="text-[9px] uppercase tracking-[0.25em] text-zinc-400">Props Oracle</p>
+          </div>
+        </div>
+        <span id="last-update-mobile" class="text-[10px] px-2 py-1 rounded-full bg-zinc-900 border border-white/10 text-zinc-300">...</span>
+      </div>
+      <!-- Squadre scroll orizzontale mobile -->
+      <div id="team-selector-mobile" class="flex gap-2 overflow-x-auto no-scrollbar pb-0.5"></div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 lg:px-8 pt-5 space-y-5">
+
+      <!-- BARRA RICERCA + HOT MOBILE -->
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+        <div class="relative flex-1">
+          <input id="search-player" type="text" placeholder="Cerca giocatore (es. LeBron, Tatum, Jokic)..."
+            oninput="renderPlayers()"
+            class="w-full bg-zinc-900/90 border border-white/10 rounded-xl pl-4 pr-4 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-[#d4af37]/60" />
+        </div>
+        <button id="hot-toggle-mobile" onclick="toggleHotOnly()"
+          class="lg:hidden py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-zinc-900 border-white/10 text-zinc-300">
+          🔥 Solo Hot (≥ 80%)
+        </button>
+      </div>
+
+      <!-- QUINTETTO PROBABILE -->
+      <section id="lineup-box" class="card-glass rounded-2xl p-4"></section>
+
+      <!-- RIEPILOGO RAPIDO -->
+      <div class="flex items-center justify-between text-xs text-zinc-400 px-1">
+        <span id="results-count">0 giocatori</span>
+        <span class="text-[11px] text-zinc-500">Quota equa stimata basata su hit rate L5</span>
+      </div>
+
+      <!-- GRIGLIA GIOCATORI -->
+      <section id="players-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></section>
+
+    </main>
+  </div>
+
+  <!-- ===================== BOTTOM BAR MOBILE (Solo Telefono/Tablet) ===================== -->
+  <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-[#0b0b0e]/95 backdrop-blur border-t border-white/10 px-3 py-2">
+    <div id="stat-selector-mobile" class="grid grid-cols-4 gap-1.5"></div>
+  </nav>
 
   <script>
     const STAT_LABELS = {
-      pts: 'Punti',
-      fg3m: 'Triple',
-      reb: 'Rimbalzi',
-      ast: 'Assist'
+      pts: { label: 'Punti', icon: '🏀' },
+      fg3m: { label: 'Triple', icon: '🎯' },
+      reb: { label: 'Rimbalzi', icon: '💪' },
+      ast: { label: 'Assist', icon: '⚡' }
     };
 
     const ROLE_FULL = {
@@ -103,6 +189,7 @@
 
     let currentTeam = Object.keys(NBA_DATA.teams)[0];
     let currentStat = 'pts';
+    let hotOnly = false;
     let playerLines = {};
 
     function getAvg(games, stat) {
@@ -116,53 +203,111 @@
       return [...new Set([Math.max(0.5, base - step), base, base + step])];
     }
 
+    function getFairOdds(pct) {
+      if (pct <= 0) return '—';
+      return '@' + (100 / pct).toFixed(2);
+    }
+
     function setLine(key, val) {
-      playerLines[key] = Math.max(0.5, Number(val.toFixed(1)));
+      playerLines[key] = Math.max(0.5, Number(Number(val).toFixed(1)));
       renderPlayers();
     }
 
     function selectTeam(code) {
       currentTeam = code;
       document.getElementById('search-player').value = '';
-      renderTeamSelector();
+      renderTeamSelectors();
       renderLineup();
       renderPlayers();
     }
 
     function selectStat(stat) {
       currentStat = stat;
-      renderStatSelector();
+      renderStatSelectors();
       renderPlayers();
     }
 
-    function renderTeamSelector() {
-      const el = document.getElementById('team-selector');
-      el.innerHTML = Object.keys(NBA_DATA.teams).map(code => {
+    function toggleHotOnly() {
+      hotOnly = !hotOnly;
+      const dBtn = document.getElementById('hot-toggle-desktop');
+      const dState = document.getElementById('hot-state-desktop');
+      const mBtn = document.getElementById('hot-toggle-mobile');
+
+      if (hotOnly) {
+        dBtn.className = 'w-full py-2.5 px-3 rounded-xl text-xs font-bold flex items-center justify-between border transition bg-emerald-500/15 border-emerald-500/50 text-emerald-300';
+        dState.textContent = 'ON';
+        dState.className = 'text-[10px] px-1.5 py-0.5 rounded bg-emerald-500 text-zinc-950 font-bold';
+        mBtn.className = 'lg:hidden py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-emerald-500/15 border-emerald-500/50 text-emerald-300';
+      } else {
+        dBtn.className = 'w-full py-2.5 px-3 rounded-xl text-xs font-bold flex items-center justify-between border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40';
+        dState.textContent = 'OFF';
+        dState.className = 'text-[10px] px-1.5 py-0.5 rounded bg-zinc-800';
+        mBtn.className = 'lg:hidden py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-zinc-900 border-white/10 text-zinc-300';
+      }
+      renderPlayers();
+    }
+
+    function renderTeamSelectors() {
+      const codes = Object.keys(NBA_DATA.teams);
+      // Desktop sidebar
+      document.getElementById('team-selector-desktop').innerHTML = codes.map(code => {
+        const active = code === currentTeam;
+        const name = NBA_DATA.teams[code].name;
+        return `
+          <button onclick="selectTeam('${code}')"
+            class="w-full text-left px-3 py-2 rounded-xl flex items-center justify-between transition ${
+              active
+                ? 'bg-[#d4af37] text-zinc-950 font-bold shadow-[0_0_15px_rgba(212,175,55,0.2)]'
+                : 'text-zinc-300 hover:bg-zinc-900 border border-transparent'
+            }">
+            <span class="text-xs font-bold tracking-wider">${code}</span>
+            <span class="text-[11px] truncate ml-2 ${active ? 'text-zinc-900/80' : 'text-zinc-500'}">${name}</span>
+          </button>`;
+      }).join('');
+
+      // Mobile scroll bar
+      document.getElementById('team-selector-mobile').innerHTML = codes.map(code => {
         const active = code === currentTeam;
         return `
           <button onclick="selectTeam('${code}')"
-            class="px-3.5 py-2 rounded-xl text-xs font-bold tracking-wider transition shrink-0 ${
+            class="px-3.5 py-1.5 rounded-lg text-xs font-bold tracking-wider shrink-0 transition ${
               active
                 ? 'bg-[#d4af37] text-zinc-950'
-                : 'bg-zinc-900 text-zinc-300 border border-white/10 hover:border-[#d4af37]/50'
+                : 'bg-zinc-900 text-zinc-300 border border-white/10'
             }">
             ${code}
           </button>`;
       }).join('');
     }
 
-    function renderStatSelector() {
-      const el = document.getElementById('stat-selector');
-      el.innerHTML = Object.entries(STAT_LABELS).map(([k, label]) => {
+    function renderStatSelectors() {
+      // Desktop
+      document.getElementById('stat-selector-desktop').innerHTML = Object.entries(STAT_LABELS).map(([k, info]) => {
         const active = k === currentStat;
         return `
           <button onclick="selectStat('${k}')"
-            class="py-2 rounded-xl text-xs font-semibold transition ${
+            class="py-2.5 px-2 rounded-xl text-xs font-semibold flex flex-col items-center gap-1 border transition ${
               active
-                ? 'bg-[#d4af37]/20 text-[#f9e29c] border border-[#d4af37]/70'
-                : 'bg-zinc-900 text-zinc-400 border border-white/10 hover:text-zinc-200'
+                ? 'bg-[#d4af37]/15 text-[#f9e29c] border-[#d4af37]/70'
+                : 'bg-zinc-900 text-zinc-400 border-white/10 hover:text-zinc-200'
             }">
-            ${label}
+            <span class="text-sm leading-none">${info.icon}</span>
+            <span>${info.label}</span>
+          </button>`;
+      }).join('');
+
+      // Mobile bottom bar
+      document.getElementById('stat-selector-mobile').innerHTML = Object.entries(STAT_LABELS).map(([k, info]) => {
+        const active = k === currentStat;
+        return `
+          <button onclick="selectStat('${k}')"
+            class="py-1.5 rounded-xl text-[10px] font-semibold flex flex-col items-center gap-0.5 transition ${
+              active
+                ? 'bg-[#d4af37]/20 text-[#f9e29c]'
+                : 'text-zinc-400'
+            }">
+            <span class="text-base leading-none">${info.icon}</span>
+            <span>${info.label}</span>
           </button>`;
       }).join('');
     }
@@ -172,7 +317,6 @@
       const team = NBA_DATA.teams[currentTeam];
       if (!team) { box.innerHTML = ''; return; }
 
-      // Probabile quintetto: i primi 5 giocatori per media punti L5
       const starters = [...team.players]
         .sort((a, b) => getAvg(b.games, 'pts') - getAvg(a.games, 'pts'))
         .slice(0, 5);
@@ -180,22 +324,21 @@
       box.innerHTML = `
         <div class="flex items-center justify-between mb-3">
           <div>
-            <h2 class="text-sm font-bold text-[#f9e29c] tracking-wide">${team.name}</h2>
-            <p class="text-[11px] text-zinc-400">Quintetto probabile (stimato per rendimento L5)</p>
+            <h2 class="text-sm sm:text-base font-bold text-[#f9e29c]">${team.name}</h2>
+            <p class="text-[11px] text-zinc-400">Quintetto probabile stimato (top 5 PPG L5)</p>
           </div>
-          <span class="text-[10px] uppercase tracking-wider text-[#d4af37]/80 bg-[#d4af37]/10 px-2 py-1 rounded-md">Starting 5</span>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-[#d4af37] bg-[#d4af37]/10 border border-[#d4af37]/25 px-2.5 py-1 rounded-full">
+            Starting 5
+          </span>
         </div>
-        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
-          ${starters.map(p => {
-            const roleLabel = ROLE_FULL[p.pos] || p.pos;
-            return `
-              <div class="bg-zinc-950/70 border border-white/10 rounded-xl p-2.5 text-center">
-                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#d4af37]/15 text-[#f9e29c]">${p.pos}</span>
-                <div class="text-xs font-semibold text-zinc-100 mt-1.5 truncate">${p.name}</div>
-                <div class="text-[10px] text-zinc-500">${roleLabel}</div>
-                <div class="text-[11px] text-zinc-300 font-medium mt-1">${getAvg(p.games, 'pts').toFixed(1)} PPG</div>
-              </div>`;
-          }).join('')}
+        <div class="flex sm:grid sm:grid-cols-5 gap-2 overflow-x-auto no-scrollbar pb-0.5">
+          ${starters.map(p => `
+            <div class="min-w-[115px] sm:min-w-0 bg-zinc-950/80 border border-white/10 rounded-xl p-2.5 text-center shrink-0">
+              <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#d4af37]/15 text-[#f9e29c]">${p.pos}</span>
+              <div class="text-xs font-semibold text-zinc-100 mt-1.5 truncate">${p.name}</div>
+              <div class="text-[10px] text-zinc-500">${ROLE_FULL[p.pos] || p.pos}</div>
+              <div class="text-[11px] text-zinc-300 font-semibold mt-1">${getAvg(p.games, 'pts').toFixed(1)} PPG</div>
+            </div>`).join('')}
         </div>
       `;
     }
@@ -206,82 +349,102 @@
       if (!team) return;
 
       const q = document.getElementById('search-player').value.trim().toLowerCase();
-      const list = [...team.players]
+      let list = [...team.players]
         .filter(p => p.name.toLowerCase().includes(q))
-        .sort((a, b) => getAvg(b.games, currentStat) - getAvg(a.games, currentStat));
+        .map(player => {
+          const key = `${currentTeam}_${player.name}_${currentStat}`;
+          const avg = getAvg(player.games, currentStat);
+          if (playerLines[key] === undefined) {
+            playerLines[key] = Math.max(0.5, Math.floor(avg) + 0.5);
+          }
+          const line = playerLines[key];
+          const hits = player.games.filter(g => g[currentStat] > line).length;
+          const pct = Math.round((hits / player.games.length) * 100);
+          return { player, key, avg, line, hits, pct };
+        });
+
+      if (hotOnly) {
+        list = list.filter(item => item.pct >= 80);
+      }
+
+      list.sort((a, b) => b.pct - a.pct || b.avg - a.avg);
+      document.getElementById('results-count').textContent = `${list.length} giocatori trovati`;
 
       if (!list.length) {
-        container.innerHTML = `<p class="text-sm text-zinc-500 col-span-full text-center py-6">Nessun giocatore trovato.</p>`;
+        container.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-zinc-500 card-glass rounded-2xl">Nessun giocatore corrisponde al filtro attuale.</div>`;
         return;
       }
 
-      container.innerHTML = list.map(player => {
-        const key = `${currentTeam}_${player.name}_${currentStat}`;
-        const avg = getAvg(player.games, currentStat);
-        if (playerLines[key] === undefined) {
-          playerLines[key] = Math.max(0.5, Math.floor(avg) + 0.5);
-        }
-        const line = playerLines[key];
+      container.innerHTML = list.map(({ player, key, avg, line, hits, pct }) => {
         const options = getLineOptions(avg);
-        const hits = player.games.filter(g => g[currentStat] > line).length;
-        const pct = Math.round((hits / player.games.length) * 100);
+        const fairOdds = getFairOdds(pct);
         const badgeCls = pct >= 80
-          ? 'text-emerald-400 bg-emerald-500/10 border-emerald-500/30'
+          ? 'text-emerald-400 bg-emerald-500/10 border-emerald-500/35'
           : pct <= 20
-            ? 'text-rose-400 bg-rose-500/10 border-rose-500/30'
+            ? 'text-rose-400 bg-rose-500/10 border-rose-500/35'
             : 'text-[#f9e29c] bg-[#d4af37]/10 border-[#d4af37]/30';
-
+        const trendLabel = pct >= 80 ? '🔥 HOT' : pct <= 20 ? '❄️ COLD' : '⚖️ MID';
         const maxVal = Math.max(line * 1.25, ...player.games.map(g => g[currentStat]), 1);
         const lineBottomPct = Math.min(92, Math.max(8, (line / maxVal) * 100));
+        const sliderMin = Math.max(0.5, Math.floor(avg) - 4.5);
+        const sliderMax = Math.ceil(avg) + 4.5;
 
         return `
-          <article class="bg-zinc-900/75 border border-white/10 rounded-2xl p-4 flex flex-col justify-between">
+          <article class="card-glass rounded-2xl p-4 flex flex-col justify-between transition">
             <div>
-              <!-- INTESTAZIONE -->
+              <!-- TOP -->
               <div class="flex items-start justify-between gap-2 mb-3">
-                <div>
+                <div class="min-w-0">
                   <div class="flex items-center gap-2">
-                    <h3 class="text-base font-bold text-zinc-100">${player.name}</h3>
-                    <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-zinc-800 text-[#f9e29c]">${player.pos}</span>
+                    <h3 class="text-base font-bold text-zinc-100 truncate">${player.name}</h3>
+                    <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-zinc-800 text-[#f9e29c] shrink-0">${player.pos}</span>
                   </div>
-                  <p class="text-xs text-zinc-400 mt-0.5">
-                    Media L5: <strong class="text-zinc-200">${avg.toFixed(1)}</strong> ${STAT_LABELS[currentStat]}
-                  </p>
+                  <div class="flex items-center gap-2 text-[11px] text-zinc-400 mt-0.5">
+                    <span>Media L5: <strong class="text-zinc-200">${avg.toFixed(1)}</strong></span>
+                    <span>•</span>
+                    <span class="font-semibold">${trendLabel}</span>
+                    <span>•</span>
+                    <span>Equa: <strong class="text-[#f9e29c]">${fairOdds}</strong></span>
+                  </div>
                 </div>
-                <span class="text-xs font-bold px-2.5 py-1 rounded-lg border ${badgeCls} shrink-0">
-                  ${pct}% <span class="opacity-75">(${hits}/${player.games.length})</span>
-                </span>
+                <div class="text-right shrink-0">
+                  <span class="inline-block text-xs font-extrabold px-2.5 py-1 rounded-lg border ${badgeCls}">
+                    ${pct}% <span class="opacity-75 font-semibold">(${hits}/${player.games.length})</span>
+                  </span>
+                </div>
               </div>
 
-              <!-- CONTROLLI OVER -->
-              <div class="flex items-center justify-between gap-2 mb-4 bg-zinc-950/70 px-3 py-2 rounded-xl border border-white/5">
-                <div class="flex items-center gap-2">
-                  <span class="text-[11px] uppercase tracking-wider text-zinc-400">Over</span>
-                  <button onclick="setLine('${key}', ${line - 1})" class="w-6 h-6 rounded-md bg-zinc-800 text-zinc-200 font-bold hover:bg-zinc-700">-</button>
-                  <span class="min-w-[2.6rem] text-center font-bold text-sm text-[#f9e29c]">${line}</span>
-                  <button onclick="setLine('${key}', ${line + 1})" class="w-6 h-6 rounded-md bg-zinc-800 text-zinc-200 font-bold hover:bg-zinc-700">+</button>
+              <!-- LINEA OVER + SLIDER -->
+              <div class="bg-zinc-950/75 border border-white/5 rounded-xl p-3 mb-4 space-y-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="text-[10px] uppercase tracking-wider text-zinc-400 font-semibold">Over</span>
+                    <button onclick="setLine('${key}', ${line - 1})" class="w-7 h-7 rounded-lg bg-zinc-800 text-zinc-200 font-bold hover:bg-zinc-700 active:scale-95 transition">-</button>
+                    <span class="min-w-[2.8rem] text-center font-extrabold text-sm text-[#f9e29c]">${line}</span>
+                    <button onclick="setLine('${key}', ${line + 1})" class="w-7 h-7 rounded-lg bg-zinc-800 text-zinc-200 font-bold hover:bg-zinc-700 active:scale-95 transition">+</button>
+                  </div>
+                  <div class="flex gap-1">
+                    ${options.map(opt => `
+                      <button onclick="setLine('${key}', ${opt})"
+                        class="px-2 py-1 rounded-lg text-[11px] font-bold transition ${
+                          opt === line
+                            ? 'bg-[#d4af37] text-zinc-950'
+                            : 'bg-zinc-800 text-zinc-300 hover:bg-zinc-700'
+                        }">
+                        ${opt}
+                      </button>`).join('')}
+                  </div>
                 </div>
-                <div class="flex gap-1">
-                  ${options.map(opt => `
-                    <button onclick="setLine('${key}', ${opt})"
-                      class="px-2 py-1 rounded-md text-[11px] font-semibold transition ${
-                        opt === line
-                          ? 'bg-[#d4af37] text-zinc-950'
-                          : 'bg-zinc-800 text-zinc-300 hover:bg-zinc-700'
-                      }">
-                      ${opt}
-                    </button>`).join('')}
-                </div>
+                <input type="range" class="gold-slider" min="${sliderMin}" max="${sliderMax}" step="1" value="${line}"
+                  oninput="setLine('${key}', this.value)" />
               </div>
             </div>
 
-            <!-- GRAFICO A BARRE INTERATTIVO -->
+            <!-- GRAFICO A BARRE -->
             <div class="relative pt-3">
-              <!-- Linea soglia Over -->
-              <div style="bottom: calc(${lineBottomPct}% + 22px)" class="absolute left-0 right-0 border-t border-dashed border-[#d4af37]/70 z-10 pointer-events-none flex justify-end">
-                <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1 rounded -mt-2.5">${line}</span>
+              <div style="bottom: calc(${lineBottomPct}% + 22px)" class="absolute left-0 right-0 border-t border-dashed border-[#d4af37]/75 z-10 pointer-events-none flex justify-end">
+                <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1.5 rounded -mt-2.5">${line}</span>
               </div>
-
               <div class="grid grid-cols-5 gap-2 items-end h-28">
                 ${player.games.map(g => {
                   const val = g[currentStat];
@@ -289,9 +452,9 @@
                   const hPct = Math.max(8, Math.round((val / maxVal) * 100));
                   return `
                     <div class="flex flex-col items-center justify-end h-full">
-                      <span class="text-xs font-bold mb-1 ${isOver ? 'text-emerald-400' : 'text-rose-400'}">${val}</span>
-                      <div style="height: ${hPct}%" class="w-full max-w-[34px] rounded-t-md transition-all duration-300 ${
-                        isOver ? 'bg-emerald-500/80' : 'bg-rose-500/80'
+                      <span class="text-xs font-extrabold mb-1 ${isOver ? 'text-emerald-400' : 'text-rose-400'}">${val}</span>
+                      <div style="height: ${hPct}%" class="w-full max-w-[36px] rounded-t-md transition-all duration-300 ${
+                        isOver ? 'bg-emerald-500/85 shadow-[0_0_12px_rgba(16,185,129,0.2)]' : 'bg-rose-500/80'
                       }"></div>
                       <span class="text-[9px] text-zinc-500 mt-1.5 truncate w-full text-center">${g.opp}</span>
                     </div>`;
@@ -303,25 +466,27 @@
       }).join('');
     }
 
-    // Carica sempre data.json fresco evitando cache vecchie
     fetch('data.json?t=' + Date.now())
       .then(res => res.ok ? res.json() : null)
       .then(data => {
         if (data && data.teams) {
           NBA_DATA = data;
           currentTeam = Object.keys(NBA_DATA.teams)[0];
-          document.getElementById('last-update').textContent = 'Agg. ' + (data.updated || '');
-          renderTeamSelector();
+          const label = 'Agg. ' + (data.updated || '');
+          document.getElementById('last-update-desktop').textContent = label;
+          document.getElementById('last-update-mobile').textContent = label;
+          renderTeamSelectors();
           renderLineup();
           renderPlayers();
         }
       })
       .catch(() => {
-        document.getElementById('last-update').textContent = 'Dati Demo';
+        document.getElementById('last-update-desktop').textContent = 'Demo';
+        document.getElementById('last-update-mobile').textContent = 'Demo';
       });
 
-    renderTeamSelector();
-    renderStatSelector();
+    renderTeamSelectors();
+    renderStatSelectors();
     renderLineup();
     renderPlayers();
   </script>

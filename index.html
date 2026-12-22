@@ -965,8 +965,13 @@
       if (!team) { box.innerHTML = ''; return; }
 
       const allItems = team.players.map(p => buildPlayerData(currentTeam, p)).filter(Boolean);
-      const sortedForStarters = [...allItems].sort((a, b) => b.avgMin - a.avgMin || b.avg - a.avg);
-      const starters = sortedForStarters.slice(0, 5);
+      const byMin = [...allItems].sort((a, b) => b.avgMin - a.avgMin || b.avg - a.avg);
+      const guards = byMin.filter(p => ['PG', 'SG', 'G'].includes(p.player.pos)).slice(0, 2);
+      const forwards = byMin.filter(p => ['SF', 'PF', 'F'].includes(p.player.pos)).slice(0, 2);
+      const centers = byMin.filter(p => p.player.pos === 'C').slice(0, 1);
+      const picked = [...guards, ...forwards, ...centers];
+      const pickedKeys = new Set(picked.map(p => p.key));
+      const starters = [...picked, ...byMin.filter(p => !pickedKeys.has(p.key))].slice(0, 5);
       const starterKeys = new Set(starters.map(s => s.key));
       let bench = allItems.filter(i => !starterKeys.has(i.key));
       if (hotOnly) bench = bench.filter(i => i.pct >= 80);

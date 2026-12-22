@@ -46,13 +46,14 @@
       cursor: pointer;
     }
 
-    /* === INTRO 3D FLIP LOGO === */
+    /* === INTRO 3D FLIP LOGO (FIX SAFARI/IPHONE) === */
     .flip-scene { perspective: 1100px; }
     .flip-coin {
       width: 180px;
       height: 180px;
       position: relative;
       transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
       animation: spinCollab 3.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
     @keyframes spinCollab {
@@ -74,9 +75,14 @@
       background: radial-gradient(circle at center, #141418 0%, #050507 100%);
       border: 2px solid rgba(212,175,55,0.75);
       box-shadow: 0 0 45px rgba(212,175,55,0.38), inset 0 0 25px rgba(212,175,55,0.18);
-      overflow: hidden;
+      transform: translateZ(1px);
+      -webkit-transform: translateZ(1px);
     }
-    .flip-back { transform: rotateY(180deg); }
+    .flip-back {
+      transform: rotateY(180deg) translateZ(1px);
+      -webkit-transform: rotateY(180deg) translateZ(1px);
+      background: #000;
+    }
     @keyframes barLoad { 0% { width: 0%; } 100% { width: 100%; } }
     .intro-bar { animation: barLoad 3.3s linear forwards; }
     @keyframes shakeX {
@@ -133,9 +139,9 @@
             <circle cx="32" cy="38" r="5" fill="currentColor"/>
           </svg>
         </div>
-        <div class="flip-face flip-back bg-black p-3">
+        <div class="flip-face flip-back">
           <img src="profeta365.png" alt="Profeta 365"
-            class="w-full h-full object-contain"
+            class="w-full h-full object-contain rounded-full"
             onerror="this.outerHTML='<div class=\'text-center px-3\'><div class=\'font-illuminati text-2xl font-black gold-text\'>PROFETA</div><div class=\'text-sm font-extrabold tracking-[0.3em] text-white mt-0.5\'>365</div></div>'" />
         </div>
       </div>
@@ -152,8 +158,8 @@
   </div>
 
   <!-- ===================== SIDEBAR PC ===================== -->
-  <aside class="hidden lg:flex lg:flex-col lg:w-72 lg:h-screen lg:sticky lg:top-0 border-r border-white/10 bg-[#0b0b0e] p-5 shrink-0">
-    <div class="flex items-center gap-2.5 mb-5">
+  <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:h-screen lg:sticky lg:top-0 border-r border-white/10 bg-[#0b0b0e] p-4 shrink-0">
+    <div class="flex items-center gap-2.5 mb-4">
       <svg class="w-8 h-8 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
         <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
         <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
@@ -169,7 +175,7 @@
       </div>
     </div>
 
-    <div class="space-y-1.5 mb-4">
+    <div class="space-y-1.5 mb-3">
       <button id="mode-top-desktop" onclick="setViewMode('top')"
         class="w-full py-2 px-3 rounded-xl text-xs font-bold border transition bg-zinc-900 border-white/10 text-zinc-200 flex items-center justify-between">
         <span>🔥 Top Picks NBA</span>
@@ -182,7 +188,7 @@
       </button>
     </div>
 
-    <div class="mb-4">
+    <div class="mb-3">
       <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Direzione</p>
       <div class="grid grid-cols-2 gap-1.5 bg-zinc-950 p-1 rounded-xl border border-white/10">
         <button id="dir-over-desktop" onclick="setDirection('over')" class="py-1.5 rounded-lg text-xs font-bold transition">OVER</button>
@@ -190,13 +196,13 @@
       </div>
     </div>
 
-    <div class="mb-4">
+    <div class="mb-3">
       <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Mercato / Combo</p>
-      <div id="stat-selector-desktop" class="grid grid-cols-4 gap-1.5"></div>
+      <div id="stat-selector-desktop" class="grid grid-cols-4 gap-1"></div>
     </div>
 
     <div class="flex-1 overflow-y-auto no-scrollbar pr-1">
-      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-2">Squadre NBA</p>
+      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Squadre NBA</p>
       <div id="team-selector-desktop" class="space-y-1"></div>
     </div>
 
@@ -207,10 +213,10 @@
   </aside>
 
   <!-- AREA PRINCIPALE -->
-  <div class="flex-1 min-w-0 pb-24 lg:pb-12">
+  <div class="flex-1 min-w-0 pb-20 lg:pb-10">
 
-    <!-- HEADER MOBILE -->
-    <header class="lg:hidden sticky top-0 z-30 bg-[#09090b]/95 backdrop-blur border-b border-white/10 px-4 py-3 space-y-2.5">
+    <!-- HEADER MOBILE ULTRA PULITO -->
+    <header class="lg:hidden sticky top-0 z-30 bg-[#09090b]/95 backdrop-blur border-b border-white/10 px-3 py-2.5 space-y-2">
       <div class="flex items-center justify-between gap-2">
         <div class="flex items-center gap-1.5">
           <svg class="w-6 h-6 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
@@ -230,61 +236,78 @@
         <div class="flex items-center gap-1.5">
           <button id="dir-over-mobile" onclick="setDirection('over')" class="px-2 py-1 rounded-md text-[10px] font-bold">O</button>
           <button id="dir-under-mobile" onclick="setDirection('under')" class="px-2 py-1 rounded-md text-[10px] font-bold">U</button>
-          <span id="last-update-mobile" class="text-[9px] px-2 py-1 rounded-full bg-zinc-900 border border-white/10 text-zinc-300">...</span>
-        </div>
-      </div>
-
-      <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5 items-center">
-        <button id="mode-top-mobile" onclick="setViewMode('top')"
-          class="px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-zinc-200">
-          🔥 Top
-        </button>
-        <button id="mode-fav-mobile" onclick="setViewMode('fav')"
-          class="px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-[#f9e29c]">
-          🎫 Multipla (<span id="fav-count-mobile">0</span>)
-        </button>
-        <div id="team-selector-mobile" class="flex gap-1.5 shrink-0"></div>
-      </div>
-    </header>
-
-    <main class="max-w-4xl mx-auto px-4 lg:px-8 pt-4 space-y-3.5">
-
-      <!-- BARRA FILTRI PULITA -->
-      <div class="flex flex-col sm:flex-row gap-2 items-stretch sm:items-center">
-        <input id="search-player" type="text" placeholder="Cerca giocatore..."
-          oninput="renderPlayers()"
-          class="flex-1 bg-zinc-900/90 border border-white/10 rounded-xl px-4 py-2 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-[#d4af37]/60" />
-
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
-          <div class="flex bg-zinc-950 p-1 rounded-xl border border-white/10 shrink-0">
-            <button id="split-all" onclick="setSplit('all')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Tutte</button>
-            <button id="split-home" onclick="setSplit('home')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Casa</button>
-            <button id="split-away" onclick="setSplit('away')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Fuori</button>
-          </div>
-
-          <button id="hot-toggle" onclick="toggleHotOnly()"
-            class="py-2 px-3 rounded-xl text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40">
-            🔥 Hot 80%+
+          <button id="mode-top-mobile" onclick="setViewMode('top')" class="px-2 py-1 rounded-md text-[10px] font-bold border">🔥</button>
+          <button id="mode-fav-mobile" onclick="setViewMode('fav')" class="px-2 py-1 rounded-md text-[10px] font-bold border">
+            🎫 <span id="fav-count-mobile">0</span>
           </button>
         </div>
       </div>
 
-      <!-- QUINTETTO / BANNER / MULTIPLA -->
-      <section id="lineup-box" class="card-glass rounded-2xl p-3.5"></section>
+      <!-- SELETTORE SQUADRA A TENDINA -->
+      <div class="flex items-center gap-2">
+        <select id="team-select-mobile" onchange="selectTeam(this.value)"
+          class="flex-1 bg-zinc-900 border border-white/10 rounded-xl px-3 py-1.5 text-xs font-bold text-[#f9e29c] focus:outline-none focus:border-[#d4af37]/60">
+        </select>
+        <span id="last-update-mobile" class="text-[9px] px-2 py-1.5 rounded-lg bg-zinc-900 border border-white/10 text-zinc-400 shrink-0">...</span>
+      </div>
+    </header>
 
-      <div class="flex items-center justify-between text-xs text-zinc-400 px-1">
-        <span id="results-count">0 giocatori</span>
-        <span class="text-[11px] text-zinc-500">Tocca un giocatore per grafico e linea</span>
+    <main class="max-w-6xl mx-auto px-3.5 lg:px-7 pt-3.5 space-y-3">
+
+      <!-- BARRA RICERCA GLOBALE + ORDINAMENTO + BOTTONE FILTRI -->
+      <div class="flex gap-2 items-center">
+        <input id="search-player" type="text" placeholder="Cerca giocatore in tutta l'NBA..."
+          oninput="renderPlayers()"
+          class="flex-1 min-w-0 bg-zinc-900/90 border border-white/10 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-[#d4af37]/60" />
+
+        <button id="filters-btn" onclick="toggleFiltersPanel()"
+          class="px-3 py-2 rounded-xl text-xs font-bold border border-white/10 bg-zinc-900 text-zinc-200 hover:border-[#d4af37]/50 shrink-0">
+          ⚙️ Filtri
+        </button>
       </div>
 
-      <!-- LISTA COMPATTA A FISARMONICA -->
-      <section id="players-container" class="space-y-2.5"></section>
+      <!-- PANNELLO FILTRI (CHIUSO DI DEFAULT PER RISPARMIARE SPAZIO) -->
+      <div id="filters-panel" class="hidden card-glass rounded-xl p-3 flex flex-wrap items-center justify-between gap-2.5">
+        <div class="flex items-center gap-1.5">
+          <span class="text-[10px] uppercase tracking-wider text-zinc-500 font-bold">Dove:</span>
+          <div class="flex bg-zinc-950 p-1 rounded-xl border border-white/10">
+            <button id="split-all" onclick="setSplit('all')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Tutte</button>
+            <button id="split-home" onclick="setSplit('home')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Casa</button>
+            <button id="split-away" onclick="setSplit('away')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Fuori</button>
+          </div>
+        </div>
+
+        <button id="hot-toggle" onclick="toggleHotOnly()"
+          class="py-1.5 px-3 rounded-xl text-[11px] font-bold border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40">
+          🔥 Solo Hot 80%+
+        </button>
+      </div>
+
+      <!-- QUINTETTO / BANNER / MULTIPLA -->
+      <section id="lineup-box" class="card-glass rounded-2xl px-3.5 py-2.5"></section>
+
+      <!-- CONTEGGIO + ORDINAMENTO -->
+      <div class="flex items-center justify-between gap-2 px-1">
+        <span id="results-count" class="text-xs text-zinc-400">0 giocatori</span>
+        <div class="flex items-center gap-1.5">
+          <span class="text-[10px] text-zinc-500 hidden sm:inline">Ordina:</span>
+          <select id="sort-select" onchange="setSortMode(this.value)"
+            class="bg-zinc-900 border border-white/10 rounded-lg px-2 py-1 text-[11px] font-bold text-[#f9e29c] focus:outline-none focus:border-[#d4af37]/60">
+            <option value="avg">⭐ Stelle / Media</option>
+            <option value="pct">🔥 % Hit Rate</option>
+            <option value="name">A → Z</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- GRIGLIA COMPATTA: 1 COLONNA SU TELEFONO, 2 COLONNE SU PC -->
+      <section id="players-container" class="grid grid-cols-1 md:grid-cols-2 gap-2.5 items-start"></section>
 
     </main>
   </div>
 
   <!-- BOTTOM BAR MOBILE -->
-  <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-[#0b0b0e]/95 backdrop-blur border-t border-white/10 px-2 py-2">
+  <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-[#0b0b0e]/95 backdrop-blur border-t border-white/10 px-2 py-1.5">
     <div id="stat-selector-mobile" class="flex gap-1.5 overflow-x-auto no-scrollbar"></div>
   </nav>
 
@@ -384,11 +407,27 @@
     let viewMode = 'team';
     let splitMode = 'all';
     let hotOnly = false;
+    let sortMode = 'avg'; // di default le stelle in alto!
+    let lineupOpen = false;
     let expandedKey = null;
     let playerLines = {};
     let bookOdds = {};
     let stakeAmount = 10;
     let slipPicks = JSON.parse(localStorage.getItem('illum_slip_v2') || '[]');
+
+    function toggleFiltersPanel() {
+      document.getElementById('filters-panel').classList.toggle('hidden');
+    }
+
+    function toggleLineup() {
+      lineupOpen = !lineupOpen;
+      renderLineup();
+    }
+
+    function setSortMode(mode) {
+      sortMode = mode;
+      renderPlayers();
+    }
 
     function toggleExpand(key) {
       expandedKey = expandedKey === key ? null : key;
@@ -502,8 +541,8 @@
       hotOnly = !hotOnly;
       const btn = document.getElementById('hot-toggle');
       btn.className = hotOnly
-        ? 'py-2 px-3 rounded-xl text-[11px] font-bold shrink-0 border transition bg-emerald-500/15 border-emerald-500/50 text-emerald-300'
-        : 'py-2 px-3 rounded-xl text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40';
+        ? 'py-1.5 px-3 rounded-xl text-[11px] font-bold border transition bg-emerald-500/15 border-emerald-500/50 text-emerald-300'
+        : 'py-1.5 px-3 rounded-xl text-[11px] font-bold border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40';
       renderPlayers();
     }
 
@@ -532,8 +571,8 @@
       const inactiveCls = 'bg-zinc-900 border-white/10 text-zinc-200 hover:border-[#d4af37]/40';
       document.getElementById('mode-top-desktop').className = `w-full py-2 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-between ${topActive ? activeCls : inactiveCls}`;
       document.getElementById('mode-fav-desktop').className = `w-full py-2 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-between ${favActive ? activeCls : inactiveCls}`;
-      document.getElementById('mode-top-mobile').className = `px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition ${topActive ? activeCls : inactiveCls}`;
-      document.getElementById('mode-fav-mobile').className = `px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition ${favActive ? activeCls : inactiveCls}`;
+      document.getElementById('mode-top-mobile').className = `px-2 py-1 rounded-md text-[10px] font-bold border transition ${topActive ? activeCls : inactiveCls}`;
+      document.getElementById('mode-fav-mobile').className = `px-2 py-1 rounded-md text-[10px] font-bold border transition ${favActive ? activeCls : inactiveCls}`;
     }
 
     function renderTeamSelectors() {
@@ -542,7 +581,7 @@
         const active = viewMode === 'team' && code === currentTeam;
         return `
           <button onclick="selectTeam('${code}')"
-            class="w-full text-left px-2.5 py-2 rounded-xl flex items-center gap-2.5 transition ${
+            class="w-full text-left px-2.5 py-1.5 rounded-xl flex items-center gap-2 transition ${
               active ? 'bg-[#d4af37] text-zinc-950 font-bold' : 'text-zinc-300 hover:bg-zinc-900'
             }">
             ${logoHtml(code, 'w-5 h-5')}
@@ -551,17 +590,9 @@
           </button>`;
       }).join('');
 
-      document.getElementById('team-selector-mobile').innerHTML = codes.map(code => {
-        const active = viewMode === 'team' && code === currentTeam;
-        return `
-          <button onclick="selectTeam('${code}')"
-            class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold tracking-wider shrink-0 flex items-center gap-1.5 transition ${
-              active ? 'bg-[#d4af37] text-zinc-950' : 'bg-zinc-900 text-zinc-300 border border-white/10'
-            }">
-            ${logoHtml(code, 'w-4 h-4')}
-            <span>${code}</span>
-          </button>`;
-      }).join('');
+      document.getElementById('team-select-mobile').innerHTML = codes.map(code =>
+        `<option value="${code}" ${code === currentTeam ? 'selected' : ''}>${code} — ${NBA_DATA.teams[code].name}</option>`
+      ).join('');
     }
 
     function renderStatSelectors() {
@@ -569,7 +600,7 @@
         const active = k === currentStat;
         return `
           <button onclick="selectStat('${k}')" title="${info.full}"
-            class="py-2 px-1 rounded-xl text-[10px] font-bold flex flex-col items-center gap-0.5 border transition ${
+            class="py-1.5 px-1 rounded-xl text-[10px] font-bold flex flex-col items-center gap-0.5 border transition ${
               active ? 'bg-[#d4af37]/15 text-[#f9e29c] border-[#d4af37]/70' : 'bg-zinc-900 text-zinc-400 border-white/10 hover:text-zinc-200'
             }">
             <span class="text-xs leading-none">${info.icon}</span>
@@ -594,9 +625,9 @@
       const box = document.getElementById('lineup-box');
       if (viewMode === 'top') {
         box.innerHTML = `
-          <div>
-            <h2 class="text-sm sm:text-base font-bold text-[#f9e29c]">🔥 Top Picks NBA — ${STAT_LABELS[currentStat].full} (${direction.toUpperCase()} • L5)</h2>
-            <p class="text-xs text-zinc-400 mt-0.5">I migliori giocatori con Hit Rate ≥ 80%</p>
+          <div class="flex items-center justify-between">
+            <h2 class="text-xs sm:text-sm font-bold text-[#f9e29c]">🔥 Top Picks NBA — ${STAT_LABELS[currentStat].full} (${direction.toUpperCase()} • L5)</h2>
+            <span class="text-[10px] text-zinc-400">Hit Rate ≥ 80%</span>
           </div>`;
         return;
       }
@@ -608,19 +639,16 @@
         const win = hasOdds ? (totalQuota * stakeAmount).toFixed(2) : '—';
 
         box.innerHTML = `
-          <div class="space-y-3">
+          <div class="space-y-2.5">
             <div class="flex items-center justify-between gap-2 flex-wrap">
-              <div>
-                <h2 class="text-sm sm:text-base font-bold text-[#f9e29c]">🎫 La mia Multipla (${slipPicks.length} giocate)</h2>
-                <p class="text-xs text-zinc-400">Salva le linee esatte toccando ☆</p>
-              </div>
-              ${slipPicks.length ? `<button onclick="clearSlip()" class="text-[11px] font-bold px-3 py-1 rounded-lg bg-rose-500/15 text-rose-300 border border-rose-500/30 hover:bg-rose-500/25">Svuota</button>` : ''}
+              <h2 class="text-sm font-bold text-[#f9e29c]">🎫 La mia Multipla (${slipPicks.length})</h2>
+              ${slipPicks.length ? `<button onclick="clearSlip()" class="text-[10px] font-bold px-2.5 py-1 rounded-lg bg-rose-500/15 text-rose-300 border border-rose-500/30">Svuota</button>` : ''}
             </div>
 
             ${slipPicks.length ? `
               <div class="space-y-1.5">
                 ${slipPicks.map(p => `
-                  <div class="flex items-center justify-between bg-zinc-950/80 border border-white/10 rounded-xl px-3 py-2 text-xs">
+                  <div class="flex items-center justify-between bg-zinc-950/80 border border-white/10 rounded-xl px-3 py-1.5 text-xs">
                     <div class="flex items-center gap-2 min-w-0">
                       ${logoHtml(p.teamCode, 'w-4 h-4')}
                       <span class="font-bold text-zinc-100 truncate">${p.player}</span>
@@ -640,14 +668,14 @@
                 <div class="flex items-center gap-2">
                   <span class="text-zinc-400">Puntata €:</span>
                   <input type="number" min="1" step="1" value="${stakeAmount}" onchange="updateStake(this.value)"
-                    class="w-20 bg-zinc-900 border border-white/10 rounded-lg px-2 py-1 text-center font-bold text-[#f9e29c]" />
+                    class="w-16 bg-zinc-900 border border-white/10 rounded-lg px-2 py-1 text-center font-bold text-[#f9e29c]" />
                 </div>
-                <div class="flex items-center gap-4">
-                  <span>Quota Tot: <strong class="text-[#f9e29c] text-sm">${hasOdds ? '@' + totalQuota.toFixed(2) : '—'}</strong></span>
-                  <span>Vincita: <strong class="text-emerald-400 text-sm">${hasOdds ? '€' + win : '—'}</strong></span>
+                <div class="flex items-center gap-3">
+                  <span>Quota: <strong class="text-[#f9e29c]">${hasOdds ? '@' + totalQuota.toFixed(2) : '—'}</strong></span>
+                  <span>Vincita: <strong class="text-emerald-400">${hasOdds ? '€' + win : '—'}</strong></span>
                 </div>
               </div>
-            ` : `<p class="text-xs text-zinc-500 py-1">Nessuna giocata salvata al momento.</p>`}
+            ` : `<p class="text-xs text-zinc-500">Nessuna giocata salvata. Tocca ☆ su un giocatore.</p>`}
           </div>`;
         return;
       }
@@ -659,35 +687,40 @@
         .slice(0, 5);
 
       box.innerHTML = `
-        <div class="flex items-center justify-between mb-2.5">
+        <button onclick="toggleLineup()" class="w-full flex items-center justify-between">
           <div class="flex items-center gap-2">
-            ${logoHtml(currentTeam, 'w-7 h-7')}
-            <div>
-              <h2 class="text-sm font-bold text-[#f9e29c] leading-none">${team.name}</h2>
-              <p class="text-[10px] text-zinc-400 mt-0.5">Quintetto probabile</p>
-            </div>
+            ${logoHtml(currentTeam, 'w-6 h-6')}
+            <span class="text-xs sm:text-sm font-bold text-[#f9e29c]">${team.name}</span>
+            <span class="text-[10px] text-zinc-400">• Quintetto Top 5</span>
           </div>
-          <span class="text-[9px] font-bold uppercase tracking-wider text-[#d4af37] bg-[#d4af37]/10 border border-[#d4af37]/25 px-2 py-0.5 rounded-full">Top 5</span>
-        </div>
-        <div class="flex sm:grid sm:grid-cols-5 gap-1.5 overflow-x-auto no-scrollbar">
-          ${starters.map(p => `
-            <div class="min-w-[105px] sm:min-w-0 bg-zinc-950/80 border border-white/10 rounded-xl px-2 py-2 text-center shrink-0">
-              <div class="flex items-center justify-center gap-1">
-                <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#d4af37]/15 text-[#f9e29c]">${p.pos}</span>
-                ${injuryBadge(p.injury)}
-              </div>
-              <div class="text-[11px] font-semibold text-zinc-100 mt-1 truncate">${p.name}</div>
-              <div class="text-[10px] text-zinc-400 font-semibold">${getAvg(p.games.slice(0,5), 'pts').toFixed(1)} PPG</div>
-            </div>`).join('')}
-        </div>`;
+          <span class="text-[11px] text-zinc-400 transition-transform ${lineupOpen ? 'rotate-180 text-[#d4af37]' : ''}">▼</span>
+        </button>
+        ${lineupOpen ? `
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-1.5 mt-2.5 pt-2.5 border-t border-white/10">
+            ${starters.map(p => `
+              <div class="bg-zinc-950/80 border border-white/10 rounded-xl px-2 py-2 text-center">
+                <div class="flex items-center justify-center gap-1">
+                  <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-[#d4af37]/15 text-[#f9e29c]">${p.pos}</span>
+                  ${injuryBadge(p.injury)}
+                </div>
+                <div class="text-[11px] font-semibold text-zinc-100 mt-1 truncate">${p.name}</div>
+                <div class="text-[10px] text-zinc-400 font-semibold">${getAvg(p.games.slice(0,5), 'pts').toFixed(1)} PPG</div>
+              </div>`).join('')}
+          </div>
+        ` : ''}`;
     }
 
     function renderPlayers() {
       const container = document.getElementById('players-container');
       const q = document.getElementById('search-player').value.trim().toLowerCase();
 
+      // Se scrivi nella ricerca, cerca SEMPRE in tutte le 30 squadre NBA!
       let pool = [];
-      if (viewMode === 'team') {
+      if (q.length > 0) {
+        Object.entries(NBA_DATA.teams).forEach(([code, team]) => {
+          team.players.forEach(p => pool.push({ teamCode: code, player: p }));
+        });
+      } else if (viewMode === 'team') {
         const team = NBA_DATA.teams[currentTeam];
         if (team) pool = team.players.map(p => ({ teamCode: currentTeam, player: p }));
       } else if (viewMode === 'fav') {
@@ -723,14 +756,27 @@
         })
         .filter(Boolean);
 
-      if (hotOnly || viewMode === 'top') list = list.filter(item => item.pct >= 80);
-      list.sort((a, b) => b.pct - a.pct || b.avg - a.avg);
-      if (viewMode === 'top') list = list.slice(0, 20);
+      if (hotOnly || (viewMode === 'top' && q.length === 0)) {
+        list = list.filter(item => item.pct >= 80);
+      }
 
-      document.getElementById('results-count').textContent = `${list.length} giocatori (L5)`;
+      // Ordinamento scelto dall'utente
+      if (sortMode === 'avg') {
+        list.sort((a, b) => b.avg - a.avg || b.pct - a.pct);
+      } else if (sortMode === 'name') {
+        list.sort((a, b) => a.player.name.localeCompare(b.player.name));
+      } else {
+        list.sort((a, b) => b.pct - a.pct || b.avg - a.avg);
+      }
+
+      if (viewMode === 'top' && q.length === 0) list = list.slice(0, 30);
+
+      document.getElementById('results-count').textContent = q.length > 0
+        ? `${list.length} risultati in tutta l'NBA`
+        : `${list.length} giocatori (L5)`;
 
       if (!list.length) {
-        container.innerHTML = `<div class="text-center py-10 text-sm text-zinc-500 card-glass rounded-2xl">Nessun giocatore trovato per questi filtri.</div>`;
+        container.innerHTML = `<div class="col-span-full text-center py-8 text-sm text-zinc-500 card-glass rounded-2xl">Nessun giocatore trovato.</div>`;
         return;
       }
 
@@ -762,19 +808,19 @@
         const dirLetter = direction === 'over' ? 'O' : 'U';
 
         return `
-          <article class="card-glass rounded-2xl overflow-hidden transition ${isOpen ? 'border-[#d4af37]/50' : ''}">
-            <!-- RIGA COMPATTA CLICCABILE -->
-            <div onclick="toggleExpand('${key}')" class="px-3.5 py-3 flex items-center justify-between gap-2 cursor-pointer select-none">
-              <div class="flex items-center gap-2.5 min-w-0">
+          <article class="card-glass rounded-2xl overflow-hidden transition ${isOpen ? 'border-[#d4af37]/50 md:col-span-2' : ''}">
+            <!-- RIGA SUPER COMPATTA -->
+            <div onclick="toggleExpand('${key}')" class="px-3 py-2.5 flex items-center justify-between gap-2 cursor-pointer select-none">
+              <div class="flex items-center gap-2 min-w-0">
                 <button onclick="toggleSlipPick(event,'${teamCode}','${safeName}','${currentStat}','${direction}',${line},'${bookOdds[key] || 0}')"
-                  class="text-lg leading-none shrink-0 ${isSaved ? 'text-[#d4af37]' : 'text-zinc-600 hover:text-zinc-400'}"
+                  class="text-base leading-none shrink-0 ${isSaved ? 'text-[#d4af37]' : 'text-zinc-600 hover:text-zinc-400'}"
                   title="Salva nella Multipla">
                   ${isSaved ? '★' : '☆'}
                 </button>
                 ${logoHtml(teamCode, 'w-5 h-5')}
                 <div class="min-w-0">
                   <div class="flex items-center gap-1.5">
-                    <h3 class="text-sm font-bold text-zinc-100 truncate">${player.name}</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-zinc-100 truncate">${player.name}</h3>
                     ${injuryBadge(player.injury)}
                   </div>
                   <div class="text-[11px] text-zinc-400 truncate">
@@ -786,17 +832,17 @@
                 </div>
               </div>
 
-              <div class="flex items-center gap-2 shrink-0">
-                <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg border ${badgeCls}">
+              <div class="flex items-center gap-1.5 shrink-0">
+                <span class="text-[11px] font-extrabold px-2 py-1 rounded-lg border ${badgeCls}">
                   ${pct}% <span class="opacity-75 font-semibold hidden sm:inline">(${hits}/${games.length})</span>
                 </span>
-                <span class="text-zinc-500 text-xs transition-transform duration-200 ${isOpen ? 'rotate-180 text-[#d4af37]' : ''}">▼</span>
+                <span class="text-zinc-500 text-[10px] transition-transform duration-200 ${isOpen ? 'rotate-180 text-[#d4af37]' : ''}">▼</span>
               </div>
             </div>
 
             <!-- DETTAGLIO ESPANDIBILE -->
             ${isOpen ? `
-              <div class="px-3.5 pb-4 pt-2 border-t border-white/10 bg-zinc-950/40 space-y-3">
+              <div class="px-3.5 pb-4 pt-2.5 border-t border-white/10 bg-zinc-950/40 space-y-3">
                 <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-400">
                   <div class="flex items-center gap-2">
                     <span class="px-1.5 py-0.5 rounded bg-zinc-800 text-[#f9e29c] font-bold text-[10px]">${ROLE_FULL[player.pos] || player.pos}</span>
@@ -806,7 +852,6 @@
                   ${evBadge}
                 </div>
 
-                <!-- CONTROLLI LINEA E QUOTA -->
                 <div class="bg-zinc-950/80 border border-white/5 rounded-xl p-2.5 space-y-2">
                   <div class="flex items-center justify-between gap-2 flex-wrap">
                     <div class="flex items-center gap-1.5">
@@ -833,7 +878,6 @@
                   </div>
                 </div>
 
-                <!-- GRAFICO L5 -->
                 <div class="pt-1">
                   <div class="flex gap-2 mb-1">
                     ${games.map(g => {

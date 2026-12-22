@@ -138,20 +138,18 @@
 
     <main class="max-w-5xl mx-auto px-4 lg:px-8 pt-5 space-y-4">
 
-      <!-- BARRA FILTRI (Ricerca + L5/L10 + Casa/Trasferta + Hot) -->
+      <!-- BARRA FILTRI -->
       <div class="flex flex-col md:flex-row gap-2 items-stretch md:items-center">
         <input id="search-player" type="text" placeholder="Cerca giocatore..."
           oninput="renderPlayers()"
           class="flex-1 bg-zinc-900/90 border border-white/10 rounded-xl px-4 py-2 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-[#d4af37]/60" />
 
         <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
-          <!-- L5 / L10 -->
           <div class="flex bg-zinc-950 p-1 rounded-xl border border-white/10 shrink-0">
             <button id="win-5" onclick="setWindowSize(5)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">L5</button>
             <button id="win-10" onclick="setWindowSize(10)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">L10</button>
           </div>
 
-          <!-- Split Casa/Trasferta -->
           <div class="flex bg-zinc-950 p-1 rounded-xl border border-white/10 shrink-0">
             <button id="split-all" onclick="setSplit('all')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Tutte</button>
             <button id="split-home" onclick="setSplit('home')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Casa</button>
@@ -178,7 +176,7 @@
     </main>
   </div>
 
-  <!-- BOTTOM BAR MOBILE (scorrimento orizzontale per 8 mercati) -->
+  <!-- BOTTOM BAR MOBILE -->
   <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-[#0b0b0e]/95 backdrop-blur border-t border-white/10 px-2 py-2">
     <div id="stat-selector-mobile" class="flex gap-1.5 overflow-x-auto no-scrollbar"></div>
   </nav>
@@ -241,14 +239,12 @@
     let currentStat = 'pts';
     let direction = 'over';
     let viewMode = 'team';
-    let windowSize = 5;   // 5 o 10
-    let splitMode = 'all'; // 'all' | 'home' | 'away'
+    let windowSize = 5;
+    let splitMode = 'all';
     let hotOnly = false;
     let playerLines = {};
     let bookOdds = {};
     let stakeAmount = 10;
-
-    // Multipla che salva la giocata esatta: { id, teamCode, player, stat, dir, line, odd }
     let slipPicks = JSON.parse(localStorage.getItem('illum_slip_v2') || '[]');
 
     function saveSlip() {
@@ -260,15 +256,8 @@
     function toggleSlipPick(teamCode, playerName, stat, dir, line, oddVal) {
       const id = `${teamCode}_${playerName}_${stat}_${dir}`;
       const exists = slipPicks.find(p => p.id === id);
-      if (exists) {
-        slipPicks = slipPicks.filter(p => p.id !== id);
-      } else {
-        slipPicks.push({
-          id, teamCode, player: playerName, stat, dir,
-          line: Number(line),
-          odd: parseFloat(oddVal) || 0
-        });
-      }
+      if (exists) slipPicks = slipPicks.filter(p => p.id !== id);
+      else slipPicks.push({ id, teamCode, player: playerName, stat, dir, line: Number(line), odd: parseFloat(oddVal) || 0 });
       saveSlip();
       renderLineup();
       renderPlayers();
@@ -471,9 +460,7 @@
       if (viewMode === 'fav') {
         let totalQuota = 1;
         let hasOdds = false;
-        slipPicks.forEach(p => {
-          if (p.odd > 1) { totalQuota *= p.odd; hasOdds = true; }
-        });
+        slipPicks.forEach(p => { if (p.odd > 1) { totalQuota *= p.odd; hasOdds = true; } });
         const win = hasOdds ? (totalQuota * stakeAmount).toFixed(2) : '—';
 
         box.innerHTML = `
@@ -624,7 +611,7 @@
             ? 'text-rose-400 bg-rose-500/10 border-rose-500/35'
             : 'text-[#f9e29c] bg-[#d4af37]/10 border-[#d4af37]/30';
         const maxVal = Math.max(line * 1.25, ...games.map(g => getStatVal(g, currentStat)), 1);
-        const lineBottomPct = Math.min(92, Math.max(12, (line / maxVal) * 100));
+        const lineBottomPct = Math.min(96, Math.max(4, (line / maxVal) * 100));
         const sliderMin = Math.max(0.5, Math.floor(avg) - 4.5);
         const sliderMax = Math.ceil(avg) + 4.5;
         const safeName = player.name.replace(/'/g, "\\'");
@@ -686,25 +673,42 @@
               </div>
             </div>
 
-            <div class="relative pt-3">
-              <div style="bottom: calc(${lineBottomPct}% + 28px)" class="absolute left-0 right-0 border-t border-dashed border-[#d4af37]/75 z-10 pointer-events-none flex justify-end">
-                <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1 rounded -mt-2.5">${line}</span>
-              </div>
-              <div class="flex gap-1.5 items-end h-32 overflow-x-auto no-scrollbar">
-                ${games.map(g => {
-                  const val = getStatVal(g, currentStat);
-                  const isHit = direction === 'over' ? val > line : val < line;
-                  const hPct = Math.max(8, Math.round((val / maxVal) * 100));
-                  return `
-                    <div class="flex flex-col items-center justify-end h-full flex-1 min-w-[32px]">
-                      <span class="text-[11px] font-extrabold mb-1 ${isHit ? 'text-emerald-400' : 'text-rose-400'}">${val}</span>
-                      <div style="height: ${hPct}%" class="w-full max-w-[34px] rounded-t-md transition-all duration-300 ${
-                        isHit ? 'bg-emerald-500/85' : 'bg-rose-500/80'
-                      }"></div>
-                      <span class="text-[8px] text-zinc-400 mt-1 truncate w-full text-center leading-tight">${g.opp}</span>
-                      <span class="text-[8px] text-zinc-500 font-semibold leading-tight">${g.min ? g.min + 'm' : ''}</span>
-                    </div>`;
-                }).join('')}
+            <!-- GRAFICO A BARRE SISTEMATO (altezze fisse e proporzioni perfette) -->
+            <div class="overflow-x-auto no-scrollbar pt-1">
+              <div class="min-w-[${games.length > 5 ? '360px' : '100%'}]">
+                <!-- Numeri sopra -->
+                <div class="flex gap-1.5 mb-1">
+                  ${games.map(g => {
+                    const val = getStatVal(g, currentStat);
+                    const isHit = direction === 'over' ? val > line : val < line;
+                    return `<div class="flex-1 text-center text-[11px] font-extrabold ${isHit ? 'text-emerald-400' : 'text-rose-400'}">${val}</div>`;
+                  }).join('')}
+                </div>
+                <!-- Area barre con linea dorata allineata al millimetro -->
+                <div class="relative h-24 flex items-end gap-1.5 border-b border-white/10">
+                  <div style="bottom: ${lineBottomPct}%" class="absolute left-0 right-0 border-t-2 border-dashed border-[#d4af37]/80 z-10 pointer-events-none flex justify-end">
+                    <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1 rounded -mt-3">${line}</span>
+                  </div>
+                  ${games.map(g => {
+                    const val = getStatVal(g, currentStat);
+                    const isHit = direction === 'over' ? val > line : val < line;
+                    const hPct = Math.max(6, Math.min(100, Math.round((val / maxVal) * 100)));
+                    return `
+                      <div class="flex-1 flex justify-center h-full items-end">
+                        <div style="height: ${hPct}%" class="w-full max-w-[34px] rounded-t-md transition-all duration-300 ${
+                          isHit ? 'bg-emerald-500/85' : 'bg-rose-500/80'
+                        }"></div>
+                      </div>`;
+                  }).join('')}
+                </div>
+                <!-- Etichette sotto (avversario + minuti) -->
+                <div class="flex gap-1.5 mt-1.5">
+                  ${games.map(g => `
+                    <div class="flex-1 text-center leading-tight overflow-hidden">
+                      <div class="text-[8px] text-zinc-400 truncate">${g.opp}</div>
+                      <div class="text-[8px] text-zinc-500 font-semibold">${g.min ? g.min + 'm' : ''}</div>
+                    </div>`).join('')}
+                </div>
               </div>
             </div>
           </article>`;

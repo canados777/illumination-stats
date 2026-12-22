@@ -411,6 +411,63 @@
       return arr.slice(0, gameRange);
     }
 
+    function getPosGroup(pos) {
+      const p = (pos || '').toUpperCase();
+      if (p === 'PG' || p === 'SG' || p === 'G') return 'G';
+      if (p === 'SF' || p === 'PF' || p === 'F') return 'F';
+      if (p === 'C') return 'C';
+      return '';
+    }
+
+    function getStartersForTeam(teamCode) {
+      const team = NBA_DATA.teams[teamCode];
+      if (!team) return [];
+      const allItems = team.players.map(p => buildPlayerData(teamCode, p)).filter(Boolean);
+      const byMin = [...allItems].sort((a, b) => b.avgMin - a.avgMin || b.avg - a.avg);
+      const guards = byMin.filter(p => ['PG', 'SG', 'G'].includes(p.player.pos)).slice(0, 2);
+      const forwards = byMin.filter(p => ['SF', 'PF', 'F'].includes(p.player.pos)).slice(0, 2);
+      const centers = byMin.filter(p => p.player.pos === 'C').slice(0, 1);
+      const picked = [...guards, ...forwards, ...centers];
+      const pickedKeys = new Set(picked.map(p => p.key));
+      return [...picked, ...byMin.filter(p => !pickedKeys.has(p.key))].slice(0, 5);
+    }
+
+    function findReplacement(teamCode, injuredPlayer, usedKeys = new Set()) {
+      const team = NBA_DATA.teams[teamCode];
+      if (!team || !injuredPlayer.injury) return null;
+
+      const allItems = team.players.map(p => buildPlayerData(teamCode, p)).filter(Boolean);
+      const sortedAll = [...allItems].sort((a, b) => b.avgMin - a.avgMin || b.avg - a.avg);
+      const starterKeys = new Set(getStartersForTeam(teamCode).map(s => s.key));
+
+      const candidates = sortedAll.filter(i =>
+        !starterKeys.has(i.key) &&
+        !i.player.injury &&
+        i.player.name !== injuredPlayer.name &&
+        !usedKeys.has(i.key)
+      );
+
+      if (!candidates.length) return null;
+      const exact = candidates.find(c => c.player.pos && c.player.pos === injuredPlayer.pos);
+      if (exact) return exact;
+      const grp = getPosGroup(injuredPlayer.pos);
+      if (grp) {
+        const sameGroup = candidates.find(c => getPosGroup(c.player.pos) === grp);
+        if (sameGroup) return sameGroup;
+      }
+      return candidates[0];
+    }
+
+    function jumpToReplacement(teamCode, repKey) {
+      benchOpen = true;
+      expandedKey = repKey;
+      renderMain();
+      setTimeout(() => {
+        const el = document.getElementById('detail-' + CSS.escape(repKey));
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 60);
+    }
+
     let NBA_DATA = { updated: "Demo", teams: {} };
     let currentTeam = '';
     let currentStat = 'pts';
@@ -693,7 +750,7 @@
       return { teamCode, player, games, key, avg, avgMin, line, hits, pct };
     }
 
-    function renderDetailPanel(item) {
+    function renderDetailPanel(item, replacement = null) {
       const { teamCode, player, games, key, avg, avgMin, line, hits, pct } = item;
       const options = getLineOptions(avg);
       const fairOdds = pct > 0 ? `@${(100 / pct).toFixed(2)}` : '—';
@@ -712,6 +769,25 @@
       const slipId = `${teamCode}_${player.name}_${currentStat}_${direction}`;
       const isSaved = slipPicks.some(sp => sp.id === slipId);
       const safeName = player.name.replace(/'/g, "\\'");
+
+      const rep = replacement || (player.injury ? findReplacement(teamCode, player) : null);
+      const isHighImpact = rep && rep.avgMin >= 20;
+      const repHtml = (player.injury && rep) ? `
+        <div class="${isHighImpact ? 'bg-[#d4af37]/15 border-[#d4af37]/60' : 'bg-amber-500/10 border-amber-500/35'} border rounded-xl px-3 py-2 flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="text-[9px] uppercase tracking-wider font-extrabold ${isHighImpact ? 'text-[#f9e29c]' : 'text-amber-300'}">↪ Probabile sostituto (${player.injury})</span>
+              ${isHighImpact ? `<span class="text-[8px] font-black px-1.5 py-0.5 rounded bg-[#d4af37] text-zinc-950">🔥 VALUE 20+ MIN</span>` : ''}
+            </div>
+            <div class="text-xs font-bold text-zinc-100 truncate mt-0.5">
+              ${rep.player.name} <span class="text-zinc-400 font-normal">• ${rep.player.pos} • ${rep.avgMin.toFixed(0)}m • ${rep.avg.toFixed(1)} ${STAT_LABELS[currentStat].label}</span>
+            </div>
+          </div>
+          <button onclick="jumpToReplacement('${teamCode}', '${rep.key.replace(/'/g, "\\'")}')"
+            class="px-2.5 py-1 rounded-lg bg-[#d4af37] text-zinc-950 text-[10px] font-extrabold shrink-0 hover:brightness-110">
+            Grafico →
+          </button>
+        </div>` : '';
 
       return `
         <div id="detail-${key}" class="card-glass border-[#d4af37]/50 rounded-2xl p-3.5 sm:p-4 space-y-3">
@@ -739,6 +815,8 @@
               <button onclick="toggleExpand('${key}')" class="text-zinc-400 hover:text-white text-sm font-bold px-1.5">✕</button>
             </div>
           </div>
+
+          ${repHtml}
 
           <div class="bg-zinc-950/80 border border-white/5 rounded-xl p-2.5 space-y-2">
             <div class="flex items-center justify-between gap-2 flex-wrap">
@@ -965,16 +1043,22 @@
       if (!team) { box.innerHTML = ''; return; }
 
       const allItems = team.players.map(p => buildPlayerData(currentTeam, p)).filter(Boolean);
-      const byMin = [...allItems].sort((a, b) => b.avgMin - a.avgMin || b.avg - a.avg);
-      const guards = byMin.filter(p => ['PG', 'SG', 'G'].includes(p.player.pos)).slice(0, 2);
-      const forwards = byMin.filter(p => ['SF', 'PF', 'F'].includes(p.player.pos)).slice(0, 2);
-      const centers = byMin.filter(p => p.player.pos === 'C').slice(0, 1);
-      const picked = [...guards, ...forwards, ...centers];
-      const pickedKeys = new Set(picked.map(p => p.key));
-      const starters = [...picked, ...byMin.filter(p => !pickedKeys.has(p.key))].slice(0, 5);
+      const starters = getStartersForTeam(currentTeam);
       const starterKeys = new Set(starters.map(s => s.key));
       let bench = allItems.filter(i => !starterKeys.has(i.key));
       if (hotOnly) bench = bench.filter(i => i.pct >= 80);
+
+      const usedRepKeys = new Set();
+      const repMap = {};
+      starters.forEach(s => {
+        if (s.player.injury) {
+          const rep = findReplacement(currentTeam, s.player, usedRepKeys);
+          if (rep) {
+            repMap[s.key] = rep;
+            usedRepKeys.add(rep.key);
+          }
+        }
+      });
 
       const selectedStarter = starters.find(s => s.key === expandedKey);
 
@@ -987,7 +1071,7 @@
                 <h2 class="text-sm sm:text-base font-bold text-[#f9e29c] leading-none truncate">${team.name}</h2>
                 ${team.next_game ? `<span class="text-[10px] font-bold text-emerald-300 bg-emerald-500/15 border border-emerald-500/35 px-2 py-0.5 rounded-full shrink-0">${team.next_game}</span>` : ''}
               </div>
-              <p class="text-[10px] text-zinc-400 mt-0.5">Tocca un titolare • ✚ = infortunio</p>
+              <p class="text-[10px] text-zinc-400 mt-0.5">Tocca un titolare • ✚ = infortunio (apri per il sostituto)</p>
             </div>
           </div>
           <span class="text-[10px] font-bold uppercase tracking-wider text-[#d4af37] bg-[#d4af37]/10 border border-[#d4af37]/25 px-2 py-0.5 rounded-full shrink-0">L${gameRange}</span>
@@ -1012,7 +1096,7 @@
           </div>
         </div>
 
-        ${selectedStarter ? renderDetailPanel(selectedStarter) : ''}
+        ${selectedStarter ? renderDetailPanel(selectedStarter, repMap[selectedStarter.key]) : ''}
 
         <div class="space-y-2">
           <button onclick="toggleBench()"

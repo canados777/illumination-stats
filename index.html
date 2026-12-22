@@ -382,6 +382,19 @@
         onerror="this.outerHTML='<span class=\\'inline-flex items-center justify-center ${size} rounded bg-[#d4af37]/20 text-[#f9e29c] text-[8px] font-extrabold shrink-0\\'>${code.slice(0,2)}</span>'" />`;
     }
 
+    function injuryCross(status, big = false) {
+      if (!status) return '';
+      const s = status.toLowerCase();
+      const isOut = s.includes('out');
+      const cls = isOut
+        ? 'bg-rose-600 text-white border-rose-300 shadow-[0_0_8px_rgba(225,29,72,0.8)]'
+        : 'bg-amber-500 text-zinc-950 border-amber-200 shadow-[0_0_8px_rgba(245,158,11,0.7)]';
+      if (big) {
+        return `<span title="${status}" class="inline-flex items-center justify-center w-5 h-5 rounded-full border text-[11px] font-black leading-none shrink-0 ${cls}">✚</span>`;
+      }
+      return `<span title="${status}" class="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md border text-[9px] font-black leading-none shrink-0 ${cls}">✚ ${isOut ? 'OUT' : status.toUpperCase()}</span>`;
+    }
+
     function getStatVal(game, stat) {
       const p = game.pts || 0, r = game.reb || 0, a = game.ast || 0;
       if (stat === 'pra') return p + r + a;
@@ -708,6 +721,7 @@
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5">
                   <h3 class="text-sm sm:text-base font-bold text-[#f9e29c] truncate">${player.name}</h3>
+                  ${injuryCross(player.injury, false)}
                 </div>
                 <div class="text-[11px] text-zinc-400">
                   ${ROLE_FULL[player.pos] || player.pos} • Media L${games.length}: <strong class="text-zinc-200">${avg.toFixed(1)}</strong>
@@ -806,6 +820,7 @@
       return `
         <button onclick="toggleExpand('${key}')"
           class="relative w-full max-w-[148px] mx-auto rounded-2xl border p-2 sm:p-2.5 text-center transition hover:scale-[1.03] active:scale-[0.98] ${ringCls}">
+          ${player.injury ? `<div class="absolute -top-2 -right-2">${injuryCross(player.injury, true)}</div>` : ''}
           <div class="text-[9px] font-extrabold uppercase tracking-wider text-[#d4af37] leading-none">${player.pos}</div>
           <div class="text-xs sm:text-[13px] font-bold text-zinc-100 truncate mt-0.5">${lastName}</div>
           <div class="text-[10px] text-zinc-400 mt-0.5">${dirLetter} ${line} <span class="text-zinc-600">•</span> ${avg.toFixed(1)}</div>
@@ -839,6 +854,7 @@
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5">
                   <span class="text-xs sm:text-sm font-bold text-zinc-100 truncate">${player.name}</span>
+                  ${injuryCross(player.injury, false)}
                 </div>
                 <div class="text-[11px] text-zinc-400 truncate">
                   <span class="font-bold ${direction === 'over' ? 'text-emerald-400' : 'text-rose-400'}">${dirLetter} ${line}</span>
@@ -966,7 +982,7 @@
                 <h2 class="text-sm sm:text-base font-bold text-[#f9e29c] leading-none truncate">${team.name}</h2>
                 ${team.next_game ? `<span class="text-[10px] font-bold text-emerald-300 bg-emerald-500/15 border border-emerald-500/35 px-2 py-0.5 rounded-full shrink-0">${team.next_game}</span>` : ''}
               </div>
-              <p class="text-[10px] text-zinc-400 mt-0.5">Tocca un titolare per aprire il grafico</p>
+              <p class="text-[10px] text-zinc-400 mt-0.5">Tocca un titolare • ✚ = infortunio</p>
             </div>
           </div>
           <span class="text-[10px] font-bold uppercase tracking-wider text-[#d4af37] bg-[#d4af37]/10 border border-[#d4af37]/25 px-2 py-0.5 rounded-full shrink-0">L${gameRange}</span>

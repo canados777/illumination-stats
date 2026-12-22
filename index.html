@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Illumination Stats • NBA Props Pro</title>
+  <title>Illumination × Profeta 365 • NBA Props</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700;800&display=swap');
@@ -26,6 +26,7 @@
     .card-glass:hover { border-color: rgba(212,175,55,0.35); }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
     input[type=range].gold-slider {
       -webkit-appearance: none;
       width: 100%;
@@ -44,21 +45,139 @@
       box-shadow: 0 0 10px rgba(212,175,55,0.6);
       cursor: pointer;
     }
+
+    /* === INTRO 3D FLIP LOGO === */
+    .flip-scene {
+      perspective: 1100px;
+    }
+    .flip-coin {
+      width: 180px;
+      height: 180px;
+      position: relative;
+      transform-style: preserve-3d;
+      animation: spinCollab 3.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes spinCollab {
+      0%   { transform: rotateY(0deg) scale(0.75); opacity: 0; }
+      15%  { transform: rotateY(0deg) scale(1); opacity: 1; }
+      45%  { transform: rotateY(180deg) scale(1.06); }
+      75%  { transform: rotateY(360deg) scale(1.02); }
+      100% { transform: rotateY(540deg) scale(1); }
+    }
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, #141418 0%, #050507 100%);
+      border: 2px solid rgba(212,175,55,0.75);
+      box-shadow: 0 0 45px rgba(212,175,55,0.38), inset 0 0 25px rgba(212,175,55,0.18);
+      overflow: hidden;
+    }
+    .flip-back {
+      transform: rotateY(180deg);
+    }
+    @keyframes barLoad {
+      0% { width: 0%; }
+      100% { width: 100%; }
+    }
+    .intro-bar {
+      animation: barLoad 3.3s linear forwards;
+    }
+    @keyframes shakeX {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-8px); }
+      40%, 80% { transform: translateX(8px); }
+    }
+    .shake { animation: shakeX 0.35s ease; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col lg:flex-row">
 
-  <!-- SIDEBAR PC -->
+  <!-- ===================== SCHERMATA PASSWORD ===================== -->
+  <div id="lock-screen" class="fixed inset-0 z-50 bg-[#050507] flex items-center justify-center p-4">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.12)_0%,transparent_60%)] pointer-events-none"></div>
+    <div id="lock-card" class="relative w-full max-w-sm card-glass rounded-3xl p-7 text-center border border-[#d4af37]/30 shadow-[0_0_60px_rgba(212,175,55,0.12)]">
+      <div class="flex items-center justify-center gap-3 mb-4">
+        <svg class="w-11 h-11 text-[#d4af37]" viewBox="0 0 64 64" fill="none">
+          <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
+          <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
+          <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
+        </svg>
+        <span class="text-[#d4af37]/70 font-illuminati text-lg">×</span>
+        <img src="profeta365.jpg" alt="Profeta 365"
+          class="w-11 h-11 rounded-full object-cover border border-[#d4af37]/50 bg-black"
+          onerror="this.outerHTML='<div class=\'w-11 h-11 rounded-full border border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-[9px] font-extrabold text-[#f9e29c]\'>P365</div>'" />
+      </div>
+
+      <h2 class="font-illuminati text-xl font-bold tracking-widest gold-text">AREA RISERVATA</h2>
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-1 mb-6">Illumination × Profeta 365</p>
+
+      <form onsubmit="checkPassword(event)" class="space-y-3">
+        <input id="pwd-input" type="password" autocomplete="off" placeholder="Inserisci la password..."
+          class="w-full bg-zinc-950/90 border border-white/15 rounded-xl px-4 py-3 text-center text-sm tracking-widest text-[#f9e29c] placeholder-zinc-600 focus:outline-none focus:border-[#d4af37]" />
+        <p id="pwd-error" class="text-[11px] text-rose-400 font-semibold h-4"></p>
+        <button type="submit"
+          class="w-full py-3 rounded-xl font-illuminati font-bold tracking-widest text-sm text-zinc-950 bg-gradient-to-r from-[#f9e29c] via-[#d4af37] to-[#b58c12] hover:brightness-110 active:scale-[0.98] transition shadow-[0_0_25px_rgba(212,175,55,0.3)]">
+          ENTRA
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== INTRO 3D COLLAB ===================== -->
+  <div id="intro-overlay" class="hidden fixed inset-0 z-40 bg-[#050507] flex flex-col items-center justify-center p-6 transition-opacity duration-700">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.18)_0%,transparent_65%)] pointer-events-none"></div>
+
+    <div class="flip-scene mb-7 relative">
+      <div class="flip-coin">
+        <!-- FACCIA 1: ILLUMINATION STATS -->
+        <div class="flip-face">
+          <svg class="w-24 h-24 text-[#d4af37] drop-shadow-[0_0_15px_rgba(212,175,55,0.7)]" viewBox="0 0 64 64" fill="none">
+            <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.6" fill="rgba(212,175,55,0.12)"/>
+            <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.4"/>
+            <circle cx="32" cy="38" r="5" fill="currentColor"/>
+          </svg>
+        </div>
+        <!-- FACCIA 2: PROFETA 365 -->
+        <div class="flip-face flip-back bg-black">
+          <img src="profeta365.jpg" alt="Profeta 365"
+            class="w-full h-full object-cover scale-105"
+            onerror="this.outerHTML='<div class=\'text-center px-3\'><div class=\'font-illuminati text-2xl font-black gold-text\'>PROFETA</div><div class=\'text-sm font-extrabold tracking-[0.3em] text-white mt-0.5\'>365</div></div>'" />
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center space-y-1.5 relative">
+      <div class="font-illuminati text-2xl sm:text-3xl font-black tracking-[0.18em] gold-text">ILLUMINATION × PROFETA 365</div>
+      <p class="text-[11px] uppercase tracking-[0.35em] text-zinc-400">NBA Props Oracle • Exclusive Collab</p>
+    </div>
+
+    <div class="w-56 h-1 bg-zinc-900 rounded-full overflow-hidden mt-7 border border-white/10">
+      <div class="intro-bar h-full bg-gradient-to-r from-[#9c7408] via-[#d4af37] to-[#fff0b8]"></div>
+    </div>
+  </div>
+
+  <!-- ===================== SIDEBAR PC ===================== -->
   <aside class="hidden lg:flex lg:flex-col lg:w-72 lg:h-screen lg:sticky lg:top-0 border-r border-white/10 bg-[#0b0b0e] p-5 shrink-0">
-    <div class="flex items-center gap-3 mb-5">
-      <svg class="w-9 h-9 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
+    <!-- ENTRAMBI I LOGHI SU PC -->
+    <div class="flex items-center gap-2.5 mb-5">
+      <svg class="w-8 h-8 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
         <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
         <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
         <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
       </svg>
-      <div>
-        <h1 class="font-illuminati text-lg font-bold tracking-widest gold-text leading-none">ILLUMINATION</h1>
-        <p class="text-[10px] uppercase tracking-[0.28em] text-zinc-400 mt-1">Props Terminal Pro</p>
+      <span class="text-[#d4af37]/60 font-illuminati text-xs font-bold">×</span>
+      <img src="profeta365.jpg" alt="Profeta 365"
+        class="w-8 h-8 rounded-full object-cover border border-[#d4af37]/50 bg-black shrink-0"
+        onerror="this.outerHTML='<div class=\'w-8 h-8 rounded-full border border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-[8px] font-extrabold text-[#f9e29c] shrink-0\'>P365</div>'" />
+      <div class="min-w-0">
+        <h1 class="font-illuminati text-sm font-bold tracking-wider gold-text leading-none truncate">ILLUMINATION</h1>
+        <p class="text-[9px] uppercase tracking-[0.2em] text-zinc-400 mt-1 truncate">× Profeta 365</p>
       </div>
     </div>
 
@@ -105,15 +224,20 @@
     <!-- HEADER MOBILE -->
     <header class="lg:hidden sticky top-0 z-30 bg-[#09090b]/95 backdrop-blur border-b border-white/10 px-4 py-3 space-y-2.5">
       <div class="flex items-center justify-between gap-2">
-        <div class="flex items-center gap-2">
-          <svg class="w-7 h-7 text-[#d4af37]" viewBox="0 0 64 64" fill="none">
+        <!-- ENTRAMBI I LOGHI SU TELEFONO -->
+        <div class="flex items-center gap-1.5">
+          <svg class="w-6 h-6 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
             <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
             <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
             <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
           </svg>
-          <div>
-            <h1 class="font-illuminati text-sm font-bold tracking-widest gold-text leading-none">ILLUMINATION</h1>
-            <p class="text-[9px] uppercase tracking-[0.22em] text-zinc-400">Props Pro</p>
+          <span class="text-[#d4af37]/60 text-[10px] font-bold">×</span>
+          <img src="profeta365.jpg" alt="Profeta 365"
+            class="w-6 h-6 rounded-full object-cover border border-[#d4af37]/50 bg-black shrink-0"
+            onerror="this.outerHTML='<div class=\'w-6 h-6 rounded-full border border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-[7px] font-extrabold text-[#f9e29c] shrink-0\'>P365</div>'" />
+          <div class="ml-0.5">
+            <h1 class="font-illuminati text-xs font-bold tracking-wider gold-text leading-none">ILLUMINATION</h1>
+            <p class="text-[8px] uppercase tracking-[0.18em] text-zinc-400">× Profeta 365</p>
           </div>
         </div>
         <div class="flex items-center gap-1.5">
@@ -182,6 +306,42 @@
   </nav>
 
   <script>
+    // === CONFIGURA QUI LA TUA PASSWORD ===
+    const ACCESS_PASSWORD = 'PROFETA365';
+
+    function runIntroAndUnlock() {
+      document.getElementById('lock-screen').classList.add('hidden');
+      const intro = document.getElementById('intro-overlay');
+      intro.classList.remove('hidden');
+      setTimeout(() => {
+        intro.style.opacity = '0';
+        setTimeout(() => intro.classList.add('hidden'), 700);
+      }, 3400);
+    }
+
+    function checkPassword(e) {
+      e.preventDefault();
+      const input = document.getElementById('pwd-input');
+      const err = document.getElementById('pwd-error');
+      const card = document.getElementById('lock-card');
+      if (input.value.trim().toUpperCase() === ACCESS_PASSWORD.toUpperCase()) {
+        sessionStorage.setItem('illum_auth', '1');
+        err.textContent = '';
+        runIntroAndUnlock();
+      } else {
+        err.textContent = 'Password errata. Riprova.';
+        card.classList.remove('shake');
+        void card.offsetWidth;
+        card.classList.add('shake');
+        input.value = '';
+        input.focus();
+      }
+    }
+
+    if (sessionStorage.getItem('illum_auth') === '1') {
+      document.getElementById('lock-screen').classList.add('hidden');
+    }
+
     const STAT_LABELS = {
       pts: { label: 'PTS', full: 'Punti', icon: '🏀' },
       fg3m: { label: '3PT', full: 'Triple', icon: '🎯' },
@@ -673,10 +833,8 @@
               </div>
             </div>
 
-            <!-- GRAFICO A BARRE SISTEMATO (altezze fisse e proporzioni perfette) -->
             <div class="overflow-x-auto no-scrollbar pt-1">
-              <div class="min-w-[${games.length > 5 ? '360px' : '100%'}]">
-                <!-- Numeri sopra -->
+              <div class="${games.length > 5 ? 'min-w-[360px]' : 'w-full'}">
                 <div class="flex gap-1.5 mb-1">
                   ${games.map(g => {
                     const val = getStatVal(g, currentStat);
@@ -684,7 +842,6 @@
                     return `<div class="flex-1 text-center text-[11px] font-extrabold ${isHit ? 'text-emerald-400' : 'text-rose-400'}">${val}</div>`;
                   }).join('')}
                 </div>
-                <!-- Area barre con linea dorata allineata al millimetro -->
                 <div class="relative h-24 flex items-end gap-1.5 border-b border-white/10">
                   <div style="bottom: ${lineBottomPct}%" class="absolute left-0 right-0 border-t-2 border-dashed border-[#d4af37]/80 z-10 pointer-events-none flex justify-end">
                     <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1 rounded -mt-3">${line}</span>
@@ -701,7 +858,6 @@
                       </div>`;
                   }).join('')}
                 </div>
-                <!-- Etichette sotto (avversario + minuti) -->
                 <div class="flex gap-1.5 mt-1.5">
                   ${games.map(g => `
                     <div class="flex-1 text-center leading-tight overflow-hidden">

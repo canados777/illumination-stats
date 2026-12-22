@@ -1,5 +1,5 @@
 {
-  "updated": "21/12/2026 21:01",
+  "updated": "22/12/2026 08:40",
   "teams": {
     "ATL": {
       "name": "Atlanta Hawks",
@@ -646,6 +646,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs POR",
+              "pts": 8,
+              "fg3m": 2,
+              "reb": 10,
+              "ast": 3
+            },
+            {
               "opp": "vs WSH",
               "pts": 5,
               "fg3m": 1,
@@ -672,13 +679,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 0
-            },
-            {
-              "opp": "vs BOS",
-              "pts": 8,
-              "fg3m": 2,
-              "reb": 6,
-              "ast": 4
             }
           ]
         },
@@ -755,6 +755,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs POR",
+              "pts": 19,
+              "fg3m": 3,
+              "reb": 2,
+              "ast": 2
+            },
+            {
               "opp": "vs WSH",
               "pts": 17,
               "fg3m": 5,
@@ -781,13 +788,6 @@
               "fg3m": 2,
               "reb": 0,
               "ast": 4
-            },
-            {
-              "opp": "vs NO",
-              "pts": 5,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 2
             }
           ]
         },
@@ -795,6 +795,13 @@
           "name": "Grant Nelson",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs POR",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 7
+            },
             {
               "opp": "vs WSH",
               "pts": 4,
@@ -822,13 +829,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 0
-            },
-            {
-              "opp": "vs NO",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 5
             }
           ]
         },
@@ -836,6 +836,13 @@
           "name": "Jordan Poole",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs POR",
+              "pts": 17,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 2
+            },
             {
               "opp": "vs WSH",
               "pts": 3,
@@ -861,13 +868,6 @@
               "opp": "@ DET",
               "pts": 10,
               "fg3m": 2,
-              "reb": 1,
-              "ast": 2
-            },
-            {
-              "opp": "vs BOS",
-              "pts": 3,
-              "fg3m": 1,
               "reb": 1,
               "ast": 2
             }
@@ -905,11 +905,11 @@
           "pos": "F",
           "games": [
             {
-              "opp": "vs IND",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 0
+              "opp": "vs POR",
+              "pts": 6,
+              "fg3m": 1,
+              "reb": 9,
+              "ast": 1
             }
           ]
         },
@@ -917,6 +917,13 @@
           "name": "Julius Randle",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs POR",
+              "pts": 10,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 1
+            },
             {
               "opp": "vs WSH",
               "pts": 15,
@@ -944,13 +951,6 @@
               "fg3m": 3,
               "reb": 11,
               "ast": 1
-            },
-            {
-              "opp": "vs BOS",
-              "pts": 26,
-              "fg3m": 2,
-              "reb": 8,
-              "ast": 4
             }
           ]
         },
@@ -958,6 +958,13 @@
           "name": "Keon Ellis",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs POR",
+              "pts": 13,
+              "fg3m": 1,
+              "reb": 2,
+              "ast": 0
+            },
             {
               "opp": "vs WSH",
               "pts": 3,
@@ -985,13 +992,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 2
-            },
-            {
-              "opp": "vs BOS",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -1041,6 +1041,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "vs POR",
+              "pts": 9,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 3
+            },
+            {
               "opp": "vs WSH",
               "pts": 5,
               "fg3m": 0,
@@ -1060,6 +1067,13 @@
           "name": "Noah Clowney",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs POR",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 4,
+              "ast": 4
+            },
             {
               "opp": "vs WSH",
               "pts": 0,
@@ -1087,13 +1101,6 @@
               "fg3m": 2,
               "reb": 4,
               "ast": 1
-            },
-            {
-              "opp": "vs BOS",
-              "pts": 9,
-              "fg3m": 2,
-              "reb": 3,
-              "ast": 2
             }
           ]
         },
@@ -1183,6 +1190,13 @@
           "name": "Tyler Bilodeau",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs POR",
+              "pts": 19,
+              "fg3m": 4,
+              "reb": 6,
+              "ast": 4
+            },
             {
               "opp": "vs BOS",
               "pts": 0,
@@ -1834,6 +1848,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs PHI",
+              "pts": 14,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 3
+            },
+            {
               "opp": "vs POR",
               "pts": 18,
               "fg3m": 2,
@@ -1860,13 +1881,6 @@
               "fg3m": 2,
               "reb": 4,
               "ast": 4
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 25,
-              "fg3m": 4,
-              "reb": 9,
-              "ast": 1
             }
           ]
         },
@@ -1874,6 +1888,13 @@
           "name": "Christian Anderson",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs PHI",
+              "pts": 7,
+              "fg3m": 2,
+              "reb": 4,
+              "ast": 2
+            },
             {
               "opp": "vs POR",
               "pts": 2,
@@ -1901,13 +1922,6 @@
               "fg3m": 4,
               "reb": 3,
               "ast": 2
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 4,
-              "ast": 1
             }
           ]
         },
@@ -1915,6 +1929,13 @@
           "name": "Coby White",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs PHI",
+              "pts": 18,
+              "fg3m": 2,
+              "reb": 0,
+              "ast": 4
+            },
             {
               "opp": "vs POR",
               "pts": 30,
@@ -1942,13 +1963,6 @@
               "fg3m": 2,
               "reb": 2,
               "ast": 8
-            },
-            {
-              "opp": "vs NY",
-              "pts": 21,
-              "fg3m": 4,
-              "reb": 5,
-              "ast": 9
             }
           ]
         },
@@ -1956,6 +1970,13 @@
           "name": "Dennis Schroder",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs PHI",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 3
+            },
             {
               "opp": "vs POR",
               "pts": 2,
@@ -1983,13 +2004,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 4
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 12,
-              "fg3m": 2,
-              "reb": 1,
-              "ast": 2
             }
           ]
         },
@@ -1997,6 +2011,13 @@
           "name": "Grant Williams",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs PHI",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 0
+            },
             {
               "opp": "vs POR",
               "pts": 5,
@@ -2024,13 +2045,6 @@
               "fg3m": 2,
               "reb": 0,
               "ast": 0
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 4
             }
           ]
         },
@@ -2038,6 +2052,13 @@
           "name": "Grayson Allen",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs PHI",
+              "pts": 22,
+              "fg3m": 5,
+              "reb": 6,
+              "ast": 4
+            },
             {
               "opp": "vs POR",
               "pts": 8,
@@ -2065,13 +2086,6 @@
               "fg3m": 4,
               "reb": 0,
               "ast": 2
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 5,
-              "ast": 1
             }
           ]
         },
@@ -2209,6 +2223,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs PHI",
+              "pts": 3,
+              "fg3m": 0,
+              "reb": 7,
+              "ast": 4
+            },
+            {
               "opp": "vs POR",
               "pts": 5,
               "fg3m": 0,
@@ -2235,13 +2256,6 @@
               "fg3m": 0,
               "reb": 16,
               "ast": 2
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 11,
-              "fg3m": 0,
-              "reb": 10,
-              "ast": 1
             }
           ]
         },
@@ -2249,6 +2263,13 @@
           "name": "Naz Reid",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs PHI",
+              "pts": 17,
+              "fg3m": 2,
+              "reb": 16,
+              "ast": 3
+            },
             {
               "opp": "vs POR",
               "pts": 28,
@@ -2276,13 +2297,6 @@
               "fg3m": 0,
               "reb": 9,
               "ast": 3
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 8,
-              "fg3m": 2,
-              "reb": 14,
-              "ast": 1
             }
           ]
         },
@@ -2352,6 +2366,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "vs PHI",
+              "pts": 10,
+              "fg3m": 0,
+              "reb": 7,
+              "ast": 2
+            },
+            {
               "opp": "vs POR",
               "pts": 4,
               "fg3m": 0,
@@ -2378,13 +2399,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 3
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 0
             }
           ]
         },
@@ -2434,6 +2448,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs PHI",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 0
+            },
+            {
               "opp": "vs POR",
               "pts": 6,
               "fg3m": 2,
@@ -2460,13 +2481,6 @@
               "fg3m": 3,
               "reb": 2,
               "ast": 0
-            },
-            {
-              "opp": "@ TOR",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 0
             }
           ]
         }
@@ -2479,6 +2493,13 @@
           "name": "Buddy Hield",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ MIA",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 2
+            },
             {
               "opp": "@ DAL",
               "pts": 3,
@@ -2505,13 +2526,6 @@
               "pts": 6,
               "fg3m": 2,
               "reb": 2,
-              "ast": 1
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 14,
-              "fg3m": 4,
-              "reb": 3,
               "ast": 1
             }
           ]
@@ -2602,6 +2616,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ MIA",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 1
+            },
+            {
               "opp": "@ DAL",
               "pts": 2,
               "fg3m": 0,
@@ -2627,13 +2648,6 @@
               "pts": 12,
               "fg3m": 0,
               "reb": 4,
-              "ast": 2
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 18,
-              "fg3m": 3,
-              "reb": 7,
               "ast": 2
             }
           ]
@@ -2738,6 +2752,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ MIA",
+              "pts": 14,
+              "fg3m": 2,
+              "reb": 10,
+              "ast": 14
+            },
+            {
               "opp": "@ DAL",
               "pts": 2,
               "fg3m": 0,
@@ -2764,13 +2785,6 @@
               "fg3m": 2,
               "reb": 8,
               "ast": 7
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 9,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 11
             }
           ]
         },
@@ -2778,6 +2792,13 @@
           "name": "Leonard Miller",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ MIA",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
             {
               "opp": "@ DAL",
               "pts": 15,
@@ -2813,6 +2834,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ MIA",
+              "pts": 14,
+              "fg3m": 2,
+              "reb": 8,
+              "ast": 4
+            },
+            {
               "opp": "@ DAL",
               "pts": 19,
               "fg3m": 3,
@@ -2839,13 +2867,6 @@
               "fg3m": 0,
               "reb": 5,
               "ast": 0
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 18,
-              "fg3m": 3,
-              "reb": 8,
-              "ast": 2
             }
           ]
         },
@@ -2853,6 +2874,13 @@
           "name": "Nic Claxton",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ MIA",
+              "pts": 17,
+              "fg3m": 0,
+              "reb": 9,
+              "ast": 3
+            },
             {
               "opp": "@ DAL",
               "pts": 6,
@@ -2880,13 +2908,6 @@
               "fg3m": 0,
               "reb": 6,
               "ast": 3
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 15,
-              "fg3m": 0,
-              "reb": 5,
-              "ast": 0
             }
           ]
         },
@@ -2894,6 +2915,13 @@
           "name": "Noa Essengue",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ MIA",
+              "pts": 9,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 0
+            },
             {
               "opp": "vs UTAH",
               "pts": 3,
@@ -2921,13 +2949,6 @@
               "fg3m": 1,
               "reb": 2,
               "ast": 0
-            },
-            {
-              "opp": "vs BKN",
-              "pts": 6,
-              "fg3m": 2,
-              "reb": 3,
-              "ast": 1
             }
           ]
         },
@@ -2935,6 +2956,13 @@
           "name": "Norman Powell",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ MIA",
+              "pts": 40,
+              "fg3m": 3,
+              "reb": 2,
+              "ast": 3
+            },
             {
               "opp": "@ DAL",
               "pts": 16,
@@ -2962,13 +2990,6 @@
               "fg3m": 5,
               "reb": 3,
               "ast": 2
-            },
-            {
-              "opp": "@ ORL",
-              "pts": 14,
-              "fg3m": 1,
-              "reb": 1,
-              "ast": 2
             }
           ]
         },
@@ -2976,6 +2997,13 @@
           "name": "Patrick Williams",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ MIA",
+              "pts": 9,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 0
+            },
             {
               "opp": "@ DAL",
               "pts": 8,
@@ -3003,13 +3031,6 @@
               "fg3m": 2,
               "reb": 5,
               "ast": 0
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 3,
-              "fg3m": 1,
-              "reb": 0,
-              "ast": 2
             }
           ]
         },
@@ -3030,6 +3051,13 @@
           "name": "Tre Jones",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ MIA",
+              "pts": 12,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 4
+            },
             {
               "opp": "@ DAL",
               "pts": 23,
@@ -3057,13 +3085,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 4
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 11,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 5
             }
           ]
         },
@@ -3071,6 +3092,13 @@
           "name": "Zach Collins",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ MIA",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
             {
               "opp": "@ DAL",
               "pts": 6,
@@ -3111,6 +3139,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs NY",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 8,
+              "ast": 3
+            },
+            {
               "opp": "vs UTAH",
               "pts": 6,
               "fg3m": 1,
@@ -3137,13 +3172,6 @@
               "fg3m": 0,
               "reb": 0,
               "ast": 0
-            },
-            {
-              "opp": "@ CHI",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 1
             }
           ]
         },
@@ -3151,6 +3179,13 @@
           "name": "Donovan Mitchell",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs NY",
+              "pts": 18,
+              "fg3m": 2,
+              "reb": 4,
+              "ast": 7
+            },
             {
               "opp": "vs UTAH",
               "pts": 28,
@@ -3178,13 +3213,6 @@
               "fg3m": 2,
               "reb": 6,
               "ast": 7
-            },
-            {
-              "opp": "vs GS",
-              "pts": 38,
-              "fg3m": 6,
-              "reb": 4,
-              "ast": 4
             }
           ]
         },
@@ -3205,6 +3233,13 @@
           "name": "Evan Mobley",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs NY",
+              "pts": 22,
+              "fg3m": 4,
+              "reb": 12,
+              "ast": 3
+            },
             {
               "opp": "vs UTAH",
               "pts": 13,
@@ -3232,13 +3267,6 @@
               "fg3m": 2,
               "reb": 8,
               "ast": 4
-            },
-            {
-              "opp": "vs GS",
-              "pts": 25,
-              "fg3m": 1,
-              "reb": 10,
-              "ast": 4
             }
           ]
         },
@@ -3246,6 +3274,13 @@
           "name": "James Harden",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs NY",
+              "pts": 17,
+              "fg3m": 3,
+              "reb": 2,
+              "ast": 7
+            },
             {
               "opp": "vs UTAH",
               "pts": 22,
@@ -3273,13 +3308,6 @@
               "fg3m": 3,
               "reb": 5,
               "ast": 9
-            },
-            {
-              "opp": "vs GS",
-              "pts": 16,
-              "fg3m": 3,
-              "reb": 3,
-              "ast": 9
             }
           ]
         },
@@ -3287,6 +3315,13 @@
           "name": "Jarrett Allen",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs NY",
+              "pts": 11,
+              "fg3m": 0,
+              "reb": 11,
+              "ast": 5
+            },
             {
               "opp": "vs UTAH",
               "pts": 11,
@@ -3314,13 +3349,6 @@
               "fg3m": 0,
               "reb": 12,
               "ast": 2
-            },
-            {
-              "opp": "vs GS",
-              "pts": 4,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 0
             }
           ]
         },
@@ -3424,6 +3452,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs NY",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 4,
+              "ast": 3
+            },
+            {
               "opp": "vs UTAH",
               "pts": 5,
               "fg3m": 1,
@@ -3450,13 +3485,6 @@
               "fg3m": 2,
               "reb": 2,
               "ast": 1
-            },
-            {
-              "opp": "vs GS",
-              "pts": 6,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 2
             }
           ]
         },
@@ -3484,6 +3512,13 @@
           "name": "Norchad Omier",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs NY",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
             {
               "opp": "@ ORL",
               "pts": 2,
@@ -3560,6 +3595,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs NY",
+              "pts": 26,
+              "fg3m": 8,
+              "reb": 2,
+              "ast": 2
+            },
+            {
               "opp": "vs UTAH",
               "pts": 6,
               "fg3m": 2,
@@ -3586,13 +3628,6 @@
               "fg3m": 4,
               "reb": 2,
               "ast": 2
-            },
-            {
-              "opp": "vs GS",
-              "pts": 6,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 2
             }
           ]
         },
@@ -3600,6 +3635,13 @@
           "name": "Thomas Bryant",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs NY",
+              "pts": 8,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 0
+            },
             {
               "opp": "vs UTAH",
               "pts": 12,
@@ -3626,13 +3668,6 @@
               "pts": 6,
               "fg3m": 1,
               "reb": 3,
-              "ast": 0
-            },
-            {
-              "opp": "@ CHI",
-              "pts": 7,
-              "fg3m": 1,
-              "reb": 6,
               "ast": 0
             }
           ]
@@ -4402,6 +4437,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ LAC",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 2,
+              "ast": 0
+            },
+            {
               "opp": "@ UTAH",
               "pts": 0,
               "fg3m": 0,
@@ -4483,6 +4525,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ LAC",
+              "pts": 12,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 1
+            },
+            {
               "opp": "vs LAL",
               "pts": 14,
               "fg3m": 2,
@@ -4509,13 +4558,6 @@
               "fg3m": 2,
               "reb": 5,
               "ast": 8
-            },
-            {
-              "opp": "@ GS",
-              "pts": 13,
-              "fg3m": 3,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -4523,6 +4565,13 @@
           "name": "Christian Braun",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 1
+            },
             {
               "opp": "vs LAL",
               "pts": 9,
@@ -4550,13 +4599,6 @@
               "fg3m": 3,
               "reb": 2,
               "ast": 2
-            },
-            {
-              "opp": "@ GS",
-              "pts": 10,
-              "fg3m": 1,
-              "reb": 4,
-              "ast": 4
             }
           ]
         },
@@ -4599,6 +4641,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ LAC",
+              "pts": 9,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 2
+            },
+            {
               "opp": "vs LAL",
               "pts": 4,
               "fg3m": 0,
@@ -4625,13 +4674,6 @@
               "fg3m": 0,
               "reb": 1,
               "ast": 4
-            },
-            {
-              "opp": "@ GS",
-              "pts": 15,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 3
             }
           ]
         },
@@ -4639,6 +4681,13 @@
           "name": "Derrick Jones Jr.",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 9,
+              "fg3m": 1,
+              "reb": 11,
+              "ast": 0
+            },
             {
               "opp": "vs LAL",
               "pts": 12,
@@ -4666,13 +4715,6 @@
               "fg3m": 0,
               "reb": 6,
               "ast": 3
-            },
-            {
-              "opp": "@ MIN",
-              "pts": 9,
-              "fg3m": 0,
-              "reb": 5,
-              "ast": 1
             }
           ]
         },
@@ -4680,6 +4722,13 @@
           "name": "Jamal Murray",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 15,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 5
+            },
             {
               "opp": "vs LAL",
               "pts": 29,
@@ -4707,13 +4756,6 @@
               "fg3m": 5,
               "reb": 5,
               "ast": 4
-            },
-            {
-              "opp": "@ GS",
-              "pts": 17,
-              "fg3m": 1,
-              "reb": 2,
-              "ast": 7
             }
           ]
         },
@@ -4721,6 +4763,13 @@
           "name": "Julian Strawther",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 13,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 1
+            },
             {
               "opp": "vs LAL",
               "pts": 0,
@@ -4748,13 +4797,6 @@
               "fg3m": 2,
               "reb": 5,
               "ast": 1
-            },
-            {
-              "opp": "@ GS",
-              "pts": 17,
-              "fg3m": 3,
-              "reb": 5,
-              "ast": 2
             }
           ]
         },
@@ -4762,6 +4804,13 @@
           "name": "Kris Dunn",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 4,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 7
+            },
             {
               "opp": "vs LAL",
               "pts": 5,
@@ -4789,13 +4838,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 4
-            },
-            {
-              "opp": "@ MIN",
-              "pts": 5,
-              "fg3m": 1,
-              "reb": 6,
-              "ast": 2
             }
           ]
         },
@@ -4803,6 +4845,13 @@
           "name": "Marvin Bagley III",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 13,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 1
+            },
             {
               "opp": "vs LAL",
               "pts": 6,
@@ -4830,13 +4879,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 0
-            },
-            {
-              "opp": "@ GS",
-              "pts": 5,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 0
             }
           ]
         },
@@ -4844,6 +4886,13 @@
           "name": "Nikola Jokic",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 13,
+              "fg3m": 1,
+              "reb": 8,
+              "ast": 12
+            },
             {
               "opp": "vs LAL",
               "pts": 18,
@@ -4871,13 +4920,6 @@
               "fg3m": 0,
               "reb": 5,
               "ast": 10
-            },
-            {
-              "opp": "@ GS",
-              "pts": 18,
-              "fg3m": 2,
-              "reb": 4,
-              "ast": 7
             }
           ]
         },
@@ -4885,6 +4927,13 @@
           "name": "Rui Hachimura",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 23,
+              "fg3m": 4,
+              "reb": 4,
+              "ast": 2
+            },
             {
               "opp": "vs LAL",
               "pts": 9,
@@ -4912,13 +4961,6 @@
               "fg3m": 3,
               "reb": 11,
               "ast": 0
-            },
-            {
-              "opp": "@ MIN",
-              "pts": 7,
-              "fg3m": 1,
-              "reb": 2,
-              "ast": 0
             }
           ]
         },
@@ -4926,6 +4968,13 @@
           "name": "Ryan Nembhard",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 4
+            },
             {
               "opp": "vs ATL",
               "pts": 0,
@@ -4953,13 +5002,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 2
-            },
-            {
-              "opp": "vs SAC",
-              "pts": 11,
-              "fg3m": 1,
-              "reb": 1,
-              "ast": 3
             }
           ]
         },
@@ -4968,39 +5010,11 @@
           "pos": "F",
           "games": [
             {
-              "opp": "@ TOR",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
+              "opp": "@ LAC",
+              "pts": 6,
+              "fg3m": 2,
+              "reb": 0,
               "ast": 0
-            },
-            {
-              "opp": "@ UTAH",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 0
-            },
-            {
-              "opp": "vs DAL",
-              "pts": 7,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 1
-            },
-            {
-              "opp": "@ CHI",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 0
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 3,
-              "fg3m": 1,
-              "reb": 1,
-              "ast": 1
             }
           ]
         },
@@ -5049,6 +5063,13 @@
           "name": "Tyus Jones",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAC",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
             {
               "opp": "@ UTAH",
               "pts": 0,
@@ -6955,6 +6976,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ LAL",
+              "pts": 23,
+              "fg3m": 4,
+              "reb": 4,
+              "ast": 5
+            },
+            {
               "opp": "@ LAC",
               "pts": 16,
               "fg3m": 3,
@@ -6981,13 +7009,6 @@
               "fg3m": 6,
               "reb": 6,
               "ast": 3
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 6,
-              "ast": 4
             }
           ]
         },
@@ -6995,6 +7016,13 @@
           "name": "Andrew Nembhard",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAL",
+              "pts": 12,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 9
+            },
             {
               "opp": "@ LAC",
               "pts": 21,
@@ -7022,13 +7050,6 @@
               "fg3m": 3,
               "reb": 3,
               "ast": 10
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 4,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 4
             }
           ]
         },
@@ -7049,6 +7070,13 @@
           "name": "Blake Wesley",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAL",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 6
+            },
             {
               "opp": "@ LAC",
               "pts": 7,
@@ -7097,6 +7125,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "@ LAL",
+              "pts": 8,
+              "fg3m": 0,
+              "reb": 9,
+              "ast": 0
+            },
+            {
               "opp": "@ LAC",
               "pts": 16,
               "fg3m": 0,
@@ -7123,13 +7158,6 @@
               "fg3m": 0,
               "reb": 16,
               "ast": 3
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 14,
-              "fg3m": 0,
-              "reb": 13,
-              "ast": 1
             }
           ]
         },
@@ -7137,6 +7165,13 @@
           "name": "Jalen Slawson",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ LAL",
+              "pts": 6,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 2
+            },
             {
               "opp": "@ LAC",
               "pts": 0,
@@ -7164,13 +7199,6 @@
               "fg3m": 1,
               "reb": 2,
               "ast": 0
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 3,
-              "fg3m": 1,
-              "reb": 0,
-              "ast": 2
             }
           ]
         },
@@ -7206,6 +7234,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "@ LAL",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
+            {
               "opp": "vs POR",
               "pts": 0,
               "fg3m": 0,
@@ -7232,13 +7267,6 @@
               "fg3m": 3,
               "reb": 5,
               "ast": 1
-            },
-            {
-              "opp": "vs MIA",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 1
             }
           ]
         },
@@ -7246,6 +7274,13 @@
           "name": "Johnny Furphy",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAL",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
             {
               "opp": "@ LAC",
               "pts": 0,
@@ -7259,6 +7294,13 @@
           "name": "Kelly Oubre Jr.",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ LAL",
+              "pts": 11,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 0
+            },
             {
               "opp": "@ LAC",
               "pts": 12,
@@ -7286,13 +7328,6 @@
               "fg3m": 2,
               "reb": 4,
               "ast": 2
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 14,
-              "fg3m": 2,
-              "reb": 7,
-              "ast": 0
             }
           ]
         },
@@ -7313,6 +7348,13 @@
           "name": "Larry Nance Jr.",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ LAL",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 0
+            },
             {
               "opp": "@ LAC",
               "pts": 7,
@@ -7340,13 +7382,6 @@
               "fg3m": 1,
               "reb": 4,
               "ast": 1
-            },
-            {
-              "opp": "@ ATL",
-              "pts": 6,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 0
             }
           ]
         },
@@ -7354,6 +7389,13 @@
           "name": "Obi Toppin",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ LAL",
+              "pts": 12,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 3
+            },
             {
               "opp": "@ LAC",
               "pts": 16,
@@ -7381,13 +7423,6 @@
               "fg3m": 1,
               "reb": 4,
               "ast": 3
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 9,
-              "fg3m": 1,
-              "reb": 5,
-              "ast": 0
             }
           ]
         },
@@ -7395,6 +7430,13 @@
           "name": "Pascal Siakam",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ LAL",
+              "pts": 22,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 2
+            },
             {
               "opp": "@ LAC",
               "pts": 24,
@@ -7421,13 +7463,6 @@
               "pts": 19,
               "fg3m": 2,
               "reb": 5,
-              "ast": 3
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 20,
-              "fg3m": 4,
-              "reb": 6,
               "ast": 3
             }
           ]
@@ -7537,6 +7572,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs DEN",
+              "pts": 13,
+              "fg3m": 0,
+              "reb": 7,
+              "ast": 1
+            },
+            {
               "opp": "@ POR",
               "pts": 8,
               "fg3m": 0,
@@ -7563,13 +7605,6 @@
               "fg3m": 1,
               "reb": 7,
               "ast": 4
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 3,
-              "fg3m": 1,
-              "reb": 2,
-              "ast": 2
             }
           ]
         },
@@ -7577,6 +7612,13 @@
           "name": "Baba Miller",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 7,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 4
+            },
             {
               "opp": "vs IND",
               "pts": 15,
@@ -7603,13 +7645,6 @@
               "pts": 0,
               "fg3m": 0,
               "reb": 0,
-              "ast": 0
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 16,
-              "fg3m": 0,
-              "reb": 2,
               "ast": 0
             }
           ]
@@ -7646,6 +7681,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs DEN",
+              "pts": 6,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 0
+            },
+            {
               "opp": "vs IND",
               "pts": 22,
               "fg3m": 3,
@@ -7672,13 +7714,6 @@
               "fg3m": 1,
               "reb": 6,
               "ast": 6
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 18,
-              "fg3m": 2,
-              "reb": 4,
-              "ast": 8
             }
           ]
         },
@@ -7686,6 +7721,13 @@
           "name": "Brook Lopez",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 12,
+              "fg3m": 4,
+              "reb": 0,
+              "ast": 1
+            },
             {
               "opp": "vs IND",
               "pts": 21,
@@ -7713,13 +7755,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 2
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 7,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 1
             }
           ]
         },
@@ -7727,6 +7762,13 @@
           "name": "Cam Christie",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 11,
+              "fg3m": 3,
+              "reb": 3,
+              "ast": 1
+            },
             {
               "opp": "@ MIA",
               "pts": 7,
@@ -7781,6 +7823,13 @@
           "name": "Gradey Dick",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 11,
+              "ast": 3
+            },
             {
               "opp": "vs IND",
               "pts": 5,
@@ -7857,6 +7906,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs DEN",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 0,
+              "ast": 5
+            },
+            {
               "opp": "@ MIA",
               "pts": 8,
               "fg3m": 2,
@@ -7882,6 +7938,13 @@
           "name": "Keaton Wagler",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 7,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 2
+            },
             {
               "opp": "vs IND",
               "pts": 9,
@@ -7909,13 +7972,6 @@
               "fg3m": 1,
               "reb": 2,
               "ast": 3
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 10,
-              "fg3m": 1,
-              "reb": 8,
-              "ast": 1
             }
           ]
         },
@@ -7923,6 +7979,13 @@
           "name": "Kobe Sanders",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 2
+            },
             {
               "opp": "vs IND",
               "pts": 9,
@@ -7950,13 +8013,6 @@
               "fg3m": 2,
               "reb": 3,
               "ast": 1
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 6,
-              "fg3m": 2,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -7964,6 +8020,13 @@
           "name": "Max Strus",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 4,
+              "ast": 1
+            },
             {
               "opp": "vs IND",
               "pts": 25,
@@ -7991,13 +8054,6 @@
               "fg3m": 1,
               "reb": 9,
               "ast": 1
-            },
-            {
-              "opp": "vs HOU",
-              "pts": 5,
-              "fg3m": 1,
-              "reb": 4,
-              "ast": 1
             }
           ]
         },
@@ -8005,6 +8061,13 @@
           "name": "Nick Martinelli",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 0
+            },
             {
               "opp": "@ MIA",
               "pts": 4,
@@ -8025,6 +8088,13 @@
           "name": "Yanic Konan Niederhauser",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs DEN",
+              "pts": 10,
+              "fg3m": 1,
+              "reb": 6,
+              "ast": 0
+            },
             {
               "opp": "@ MIA",
               "pts": 9,
@@ -8139,6 +8209,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs IND",
+              "pts": 16,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 6
+            },
+            {
               "opp": "@ DEN",
               "pts": 27,
               "fg3m": 4,
@@ -8165,13 +8242,6 @@
               "fg3m": 1,
               "reb": 3,
               "ast": 10
-            },
-            {
-              "opp": "vs UTAH",
-              "pts": 34,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 7
             }
           ]
         },
@@ -8267,6 +8337,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs IND",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 1,
+              "ast": 1
+            },
+            {
               "opp": "@ DEN",
               "pts": 14,
               "fg3m": 0,
@@ -8293,13 +8370,6 @@
               "fg3m": 3,
               "reb": 1,
               "ast": 4
-            },
-            {
-              "opp": "vs UTAH",
-              "pts": 16,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 2
             }
           ]
         },
@@ -8349,6 +8419,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs IND",
+              "pts": 9,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 1
+            },
+            {
               "opp": "@ DEN",
               "pts": 13,
               "fg3m": 2,
@@ -8375,13 +8452,6 @@
               "fg3m": 2,
               "reb": 8,
               "ast": 3
-            },
-            {
-              "opp": "vs UTAH",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 3
             }
           ]
         },
@@ -8389,6 +8459,13 @@
           "name": "Jarred Vanderbilt",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs IND",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 1
+            },
             {
               "opp": "@ DEN",
               "pts": 0,
@@ -8444,6 +8521,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs IND",
+              "pts": 39,
+              "fg3m": 5,
+              "reb": 6,
+              "ast": 7
+            },
+            {
               "opp": "@ MIN",
               "pts": 42,
               "fg3m": 6,
@@ -8478,6 +8562,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs IND",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 3
+            },
+            {
               "opp": "@ MIN",
               "pts": 0,
               "fg3m": 0,
@@ -8504,13 +8595,6 @@
               "fg3m": 1,
               "reb": 5,
               "ast": 3
-            },
-            {
-              "opp": "@ OKC",
-              "pts": 3,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 2
             }
           ]
         },
@@ -8518,6 +8602,13 @@
           "name": "Quentin Grimes",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs IND",
+              "pts": 3,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 0
+            },
             {
               "opp": "@ DEN",
               "pts": 25,
@@ -8545,13 +8636,6 @@
               "fg3m": 5,
               "reb": 8,
               "ast": 5
-            },
-            {
-              "opp": "vs UTAH",
-              "pts": 24,
-              "fg3m": 2,
-              "reb": 2,
-              "ast": 3
             }
           ]
         },
@@ -8559,6 +8643,13 @@
           "name": "Sandro Mamukelashvili",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs IND",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 2,
+              "ast": 0
+            },
             {
               "opp": "@ DEN",
               "pts": 6,
@@ -8586,13 +8677,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 1
-            },
-            {
-              "opp": "vs UTAH",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -8600,6 +8684,13 @@
           "name": "Walker Kessler",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs IND",
+              "pts": 17,
+              "fg3m": 0,
+              "reb": 20,
+              "ast": 3
+            },
             {
               "opp": "@ DEN",
               "pts": 12,
@@ -8627,13 +8718,6 @@
               "fg3m": 0,
               "reb": 10,
               "ast": 2
-            },
-            {
-              "opp": "vs UTAH",
-              "pts": 12,
-              "fg3m": 0,
-              "reb": 12,
-              "ast": 4
             }
           ]
         },
@@ -8641,6 +8725,13 @@
           "name": "Ziaire Williams",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs IND",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 1
+            },
             {
               "opp": "@ DEN",
               "pts": 14,
@@ -8668,13 +8759,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 3
-            },
-            {
-              "opp": "vs UTAH",
-              "pts": 5,
-              "fg3m": 1,
-              "reb": 2,
-              "ast": 0
             }
           ]
         }
@@ -8687,6 +8771,13 @@
           "name": "Cam Spencer",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ NO",
+              "pts": 14,
+              "fg3m": 3,
+              "reb": 3,
+              "ast": 7
+            },
             {
               "opp": "vs PHX",
               "pts": 11,
@@ -8714,13 +8805,6 @@
               "fg3m": 3,
               "reb": 1,
               "ast": 6
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 25,
-              "fg3m": 5,
-              "reb": 3,
-              "ast": 8
             }
           ]
         },
@@ -8729,39 +8813,11 @@
           "pos": "F",
           "games": [
             {
-              "opp": "vs GS",
-              "pts": 16,
+              "opp": "@ NO",
+              "pts": 11,
               "fg3m": 0,
               "reb": 6,
-              "ast": 5
-            },
-            {
-              "opp": "@ CLE",
-              "pts": 18,
-              "fg3m": 1,
-              "reb": 8,
-              "ast": 5
-            },
-            {
-              "opp": "@ WSH",
-              "pts": 29,
-              "fg3m": 7,
-              "reb": 7,
-              "ast": 7
-            },
-            {
-              "opp": "vs BKN",
-              "pts": 15,
-              "fg3m": 0,
-              "reb": 8,
-              "ast": 5
-            },
-            {
-              "opp": "@ NO",
-              "pts": 12,
-              "fg3m": 1,
-              "reb": 10,
-              "ast": 3
+              "ast": 2
             }
           ]
         },
@@ -8769,6 +8825,13 @@
           "name": "Cedric Coward",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ NO",
+              "pts": 18,
+              "fg3m": 4,
+              "reb": 9,
+              "ast": 6
+            },
             {
               "opp": "vs PHX",
               "pts": 31,
@@ -8796,13 +8859,6 @@
               "fg3m": 4,
               "reb": 6,
               "ast": 6
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 25,
-              "fg3m": 6,
-              "reb": 11,
-              "ast": 7
             }
           ]
         },
@@ -8852,6 +8908,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "@ NO",
+              "pts": 12,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 0
+            },
+            {
               "opp": "vs PHX",
               "pts": 14,
               "fg3m": 0,
@@ -8878,13 +8941,6 @@
               "fg3m": 2,
               "reb": 8,
               "ast": 1
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 10,
-              "fg3m": 1,
-              "reb": 4,
-              "ast": 0
             }
           ]
         },
@@ -8934,6 +8990,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ NO",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 4,
+              "ast": 1
+            },
+            {
               "opp": "vs PHX",
               "pts": 4,
               "fg3m": 0,
@@ -8960,13 +9023,6 @@
               "fg3m": 1,
               "reb": 1,
               "ast": 7
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 17,
-              "fg3m": 3,
-              "reb": 5,
-              "ast": 9
             }
           ]
         },
@@ -8974,6 +9030,13 @@
           "name": "Jaylen Wells",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ NO",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 2,
+              "ast": 0
+            },
             {
               "opp": "vs PHX",
               "pts": 6,
@@ -9001,13 +9064,6 @@
               "fg3m": 1,
               "reb": 0,
               "ast": 2
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 8,
-              "fg3m": 2,
-              "reb": 4,
-              "ast": 3
             }
           ]
         },
@@ -9015,6 +9071,13 @@
           "name": "Jerami Grant",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ NO",
+              "pts": 9,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 2
+            },
             {
               "opp": "vs PHX",
               "pts": 9,
@@ -9041,13 +9104,6 @@
               "pts": 18,
               "fg3m": 4,
               "reb": 3,
-              "ast": 2
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 7,
-              "fg3m": 1,
-              "reb": 1,
               "ast": 2
             }
           ]
@@ -9098,6 +9154,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ NO",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 7,
+              "ast": 6
+            },
+            {
               "opp": "vs PHX",
               "pts": 8,
               "fg3m": 2,
@@ -9124,13 +9187,6 @@
               "fg3m": 0,
               "reb": 5,
               "ast": 4
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 8,
-              "fg3m": 1,
-              "reb": 9,
-              "ast": 3
             }
           ]
         },
@@ -9138,6 +9194,13 @@
           "name": "Olivier-Maxence Prosper",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ NO",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 1
+            },
             {
               "opp": "vs HOU",
               "pts": 6,
@@ -9165,13 +9228,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 0
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 2
             }
           ]
         },
@@ -9207,6 +9263,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ NO",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 2
+            },
+            {
               "opp": "vs PHX",
               "pts": 5,
               "fg3m": 1,
@@ -9233,13 +9296,6 @@
               "fg3m": 2,
               "reb": 0,
               "ast": 1
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 6,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 3
             }
           ]
         },
@@ -9247,6 +9303,13 @@
           "name": "Taylor Hendricks",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ NO",
+              "pts": 3,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
             {
               "opp": "vs PHX",
               "pts": 2,
@@ -9272,13 +9335,6 @@
               "opp": "vs GS",
               "pts": 6,
               "fg3m": 1,
-              "reb": 2,
-              "ast": 0
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 6,
-              "fg3m": 0,
               "reb": 2,
               "ast": 0
             }
@@ -9316,6 +9372,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "@ NO",
+              "pts": 11,
+              "fg3m": 0,
+              "reb": 8,
+              "ast": 1
+            },
+            {
               "opp": "vs PHX",
               "pts": 6,
               "fg3m": 0,
@@ -9342,13 +9405,6 @@
               "fg3m": 0,
               "reb": 6,
               "ast": 2
-            },
-            {
-              "opp": "vs MIL",
-              "pts": 19,
-              "fg3m": 0,
-              "reb": 8,
-              "ast": 2
             }
           ]
         }
@@ -9361,6 +9417,13 @@
           "name": "Andrew Wiggins",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs CHI",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 3
+            },
             {
               "opp": "@ MEM",
               "pts": 3,
@@ -9388,13 +9451,6 @@
               "fg3m": 2,
               "reb": 3,
               "ast": 3
-            },
-            {
-              "opp": "@ IND",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 5,
-              "ast": 2
             }
           ]
         },
@@ -9402,6 +9458,13 @@
           "name": "Bam Adebayo",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs CHI",
+              "pts": 24,
+              "fg3m": 0,
+              "reb": 8,
+              "ast": 0
+            },
             {
               "opp": "vs SAC",
               "pts": 30,
@@ -9429,13 +9492,6 @@
               "fg3m": 2,
               "reb": 7,
               "ast": 1
-            },
-            {
-              "opp": "vs NY",
-              "pts": 11,
-              "fg3m": 0,
-              "reb": 14,
-              "ast": 2
             }
           ]
         },
@@ -9443,6 +9499,13 @@
           "name": "Bobby Portis",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs CHI",
+              "pts": 8,
+              "fg3m": 2,
+              "reb": 4,
+              "ast": 1
+            },
             {
               "opp": "vs SAC",
               "pts": 6,
@@ -9470,13 +9533,6 @@
               "fg3m": 1,
               "reb": 4,
               "ast": 0
-            },
-            {
-              "opp": "vs NY",
-              "pts": 12,
-              "fg3m": 4,
-              "reb": 7,
-              "ast": 0
             }
           ]
         },
@@ -9484,6 +9540,13 @@
           "name": "Davion Mitchell",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs CHI",
+              "pts": 14,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 9
+            },
             {
               "opp": "vs SAC",
               "pts": 9,
@@ -9511,13 +9574,6 @@
               "fg3m": 1,
               "reb": 1,
               "ast": 7
-            },
-            {
-              "opp": "vs CLE",
-              "pts": 7,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 5
             }
           ]
         },
@@ -9567,6 +9623,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs CHI",
+              "pts": 24,
+              "fg3m": 1,
+              "reb": 9,
+              "ast": 4
+            },
+            {
               "opp": "vs SAC",
               "pts": 33,
               "fg3m": 1,
@@ -9593,13 +9656,6 @@
               "fg3m": 0,
               "reb": 13,
               "ast": 10
-            },
-            {
-              "opp": "vs NY",
-              "pts": 23,
-              "fg3m": 1,
-              "reb": 17,
-              "ast": 7
             }
           ]
         },
@@ -9620,6 +9676,13 @@
           "name": "Klay Thompson",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs CHI",
+              "pts": 18,
+              "fg3m": 4,
+              "reb": 1,
+              "ast": 2
+            },
             {
               "opp": "vs SAC",
               "pts": 11,
@@ -9647,13 +9710,6 @@
               "fg3m": 4,
               "reb": 3,
               "ast": 3
-            },
-            {
-              "opp": "vs NY",
-              "pts": 15,
-              "fg3m": 3,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -9661,6 +9717,13 @@
           "name": "Myron Gardner",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs CHI",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
             {
               "opp": "vs LAC",
               "pts": 3,
@@ -9687,13 +9750,6 @@
               "pts": 6,
               "fg3m": 0,
               "reb": 4,
-              "ast": 0
-            },
-            {
-              "opp": "vs WSH",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 0,
               "ast": 0
             }
           ]
@@ -9730,6 +9786,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs CHI",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 4
+            },
+            {
               "opp": "vs SAC",
               "pts": 15,
               "fg3m": 3,
@@ -9756,13 +9819,6 @@
               "fg3m": 4,
               "reb": 2,
               "ast": 0
-            },
-            {
-              "opp": "vs NY",
-              "pts": 6,
-              "fg3m": 2,
-              "reb": 4,
-              "ast": 1
             }
           ]
         },
@@ -9770,6 +9826,13 @@
           "name": "Pelle Larsson",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs CHI",
+              "pts": 20,
+              "fg3m": 2,
+              "reb": 10,
+              "ast": 2
+            },
             {
               "opp": "vs SAC",
               "pts": 8,
@@ -9797,13 +9860,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 3
-            },
-            {
-              "opp": "vs CLE",
-              "pts": 10,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 1
             }
           ]
         },
@@ -9811,6 +9867,13 @@
           "name": "Ryan Conwell",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs CHI",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 4
+            },
             {
               "opp": "vs SAC",
               "pts": 3,
@@ -9838,13 +9901,6 @@
               "fg3m": 2,
               "reb": 0,
               "ast": 2
-            },
-            {
-              "opp": "vs NY",
-              "pts": 17,
-              "fg3m": 4,
-              "reb": 4,
-              "ast": 0
             }
           ]
         },
@@ -9952,6 +10008,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ SA",
+              "pts": 15,
+              "fg3m": 5,
+              "reb": 4,
+              "ast": 1
+            },
+            {
               "opp": "vs GS",
               "pts": 1,
               "fg3m": 0,
@@ -9978,13 +10041,6 @@
               "fg3m": 2,
               "reb": 2,
               "ast": 1
-            },
-            {
-              "opp": "@ MEM",
-              "pts": 6,
-              "fg3m": 2,
-              "reb": 1,
-              "ast": 2
             }
           ]
         },
@@ -9993,18 +10049,11 @@
           "pos": "F",
           "games": [
             {
-              "opp": "vs LAL",
+              "opp": "@ SA",
               "pts": 0,
               "fg3m": 0,
-              "reb": 0,
+              "reb": 1,
               "ast": 0
-            },
-            {
-              "opp": "@ NY",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 1
             }
           ]
         },
@@ -10012,6 +10061,13 @@
           "name": "Brayden Burries",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ SA",
+              "pts": 18,
+              "fg3m": 3,
+              "reb": 5,
+              "ast": 1
+            },
             {
               "opp": "vs GS",
               "pts": 4,
@@ -10038,13 +10094,6 @@
               "pts": 21,
               "fg3m": 3,
               "reb": 6,
-              "ast": 4
-            },
-            {
-              "opp": "@ MEM",
-              "pts": 14,
-              "fg3m": 2,
-              "reb": 1,
               "ast": 4
             }
           ]
@@ -10088,6 +10137,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ SA",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            },
+            {
               "opp": "vs GS",
               "pts": 5,
               "fg3m": 1,
@@ -10114,6 +10170,13 @@
           "name": "Gary Trent Jr.",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ SA",
+              "pts": 9,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 1
+            },
             {
               "opp": "vs GS",
               "pts": 26,
@@ -10175,6 +10238,13 @@
           "name": "Jericho Sims",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ SA",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 8,
+              "ast": 0
+            },
             {
               "opp": "@ HOU",
               "pts": 4,
@@ -10278,6 +10348,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "@ SA",
+              "pts": 12,
+              "fg3m": 1,
+              "reb": 10,
+              "ast": 2
+            },
+            {
               "opp": "vs GS",
               "pts": 20,
               "fg3m": 2,
@@ -10304,13 +10381,6 @@
               "fg3m": 2,
               "reb": 8,
               "ast": 3
-            },
-            {
-              "opp": "@ MEM",
-              "pts": 13,
-              "fg3m": 1,
-              "reb": 9,
-              "ast": 0
             }
           ]
         },
@@ -10401,6 +10471,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ SA",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 4
+            },
+            {
               "opp": "@ DAL",
               "pts": 19,
               "fg3m": 3,
@@ -10427,13 +10504,6 @@
               "fg3m": 0,
               "reb": 0,
               "ast": 1
-            },
-            {
-              "opp": "vs NY",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -10441,6 +10511,13 @@
           "name": "Ousmane Dieng",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ SA",
+              "pts": 12,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 6
+            },
             {
               "opp": "vs GS",
               "pts": 9,
@@ -10468,13 +10545,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 4
-            },
-            {
-              "opp": "@ MEM",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 5
             }
           ]
         },
@@ -10482,6 +10552,13 @@
           "name": "Pete Nance",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ SA",
+              "pts": 5,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 2
+            },
             {
               "opp": "vs GS",
               "pts": 4,
@@ -10509,13 +10586,6 @@
               "fg3m": 1,
               "reb": 1,
               "ast": 2
-            },
-            {
-              "opp": "@ MEM",
-              "pts": 12,
-              "fg3m": 4,
-              "reb": 3,
-              "ast": 3
             }
           ]
         },
@@ -10523,6 +10593,13 @@
           "name": "Ryan Rollins",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ SA",
+              "pts": 20,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 6
+            },
             {
               "opp": "vs GS",
               "pts": 24,
@@ -10550,13 +10627,6 @@
               "fg3m": 1,
               "reb": 3,
               "ast": 4
-            },
-            {
-              "opp": "@ MEM",
-              "pts": 5,
-              "fg3m": 1,
-              "reb": 2,
-              "ast": 2
             }
           ]
         },
@@ -10645,6 +10715,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs PHX",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 2,
+              "ast": 1
+            },
+            {
               "opp": "vs LAL",
               "pts": 16,
               "fg3m": 2,
@@ -10671,13 +10748,6 @@
               "fg3m": 4,
               "reb": 2,
               "ast": 8
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 21,
-              "fg3m": 1,
-              "reb": 5,
-              "ast": 2
             }
           ]
         },
@@ -10808,6 +10878,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs PHX",
+              "pts": 13,
+              "fg3m": 1,
+              "reb": 4,
+              "ast": 0
+            },
+            {
               "opp": "vs LAL",
               "pts": 24,
               "fg3m": 2,
@@ -10834,13 +10911,6 @@
               "fg3m": 1,
               "reb": 4,
               "ast": 4
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 7,
-              "fg3m": 0,
-              "reb": 5,
-              "ast": 7
             }
           ]
         },
@@ -10848,6 +10918,13 @@
           "name": "Jaylen Clark",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs PHX",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 1
+            },
             {
               "opp": "vs LAL",
               "pts": 5,
@@ -10903,6 +10980,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs PHX",
+              "pts": 7,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 3
+            },
+            {
               "opp": "vs LAL",
               "pts": 20,
               "fg3m": 3,
@@ -10929,13 +11013,6 @@
               "fg3m": 5,
               "reb": 6,
               "ast": 2
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 9,
-              "fg3m": 1,
-              "reb": 4,
-              "ast": 2
             }
           ]
         },
@@ -10943,6 +11020,13 @@
           "name": "LaMelo Ball",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs PHX",
+              "pts": 39,
+              "fg3m": 6,
+              "reb": 4,
+              "ast": 7
+            },
             {
               "opp": "vs LAL",
               "pts": 28,
@@ -10984,6 +11068,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "vs PHX",
+              "pts": 13,
+              "fg3m": 0,
+              "reb": 14,
+              "ast": 6
+            },
+            {
               "opp": "vs LAL",
               "pts": 13,
               "fg3m": 0,
@@ -11010,13 +11101,6 @@
               "fg3m": 0,
               "reb": 9,
               "ast": 6
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 11,
-              "fg3m": 0,
-              "reb": 13,
-              "ast": 1
             }
           ]
         },
@@ -11024,6 +11108,13 @@
           "name": "Terrence Shannon Jr.",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs PHX",
+              "pts": 16,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 2
+            },
             {
               "opp": "@ SAC",
               "pts": 13,
@@ -11059,6 +11150,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs PHX",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 1
+            },
+            {
               "opp": "vs LAL",
               "pts": 2,
               "fg3m": 0,
@@ -11085,13 +11183,6 @@
               "fg3m": 0,
               "reb": 6,
               "ast": 0
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 7,
-              "ast": 1
             }
           ]
         },
@@ -11099,6 +11190,13 @@
           "name": "Zyon Pullin",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs PHX",
+              "pts": 7,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 4
+            },
             {
               "opp": "vs LAL",
               "pts": 0,
@@ -11126,13 +11224,6 @@
               "fg3m": 1,
               "reb": 1,
               "ast": 4
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 12,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 1
             }
           ]
         }
@@ -11228,6 +11319,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs MEM",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 1
+            },
+            {
               "opp": "vs SA",
               "pts": 13,
               "fg3m": 1,
@@ -11254,13 +11352,6 @@
               "fg3m": 2,
               "reb": 2,
               "ast": 3
-            },
-            {
-              "opp": "vs GS",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -11281,6 +11372,13 @@
           "name": "Derik Queen",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs MEM",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 3
+            },
             {
               "opp": "vs SA",
               "pts": 8,
@@ -11308,13 +11406,6 @@
               "fg3m": 0,
               "reb": 7,
               "ast": 3
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 14,
-              "fg3m": 0,
-              "reb": 10,
-              "ast": 5
             }
           ]
         },
@@ -11322,6 +11413,13 @@
           "name": "Herbert Jones",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs MEM",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 2
+            },
             {
               "opp": "vs SA",
               "pts": 0,
@@ -11349,13 +11447,6 @@
               "fg3m": 0,
               "reb": 1,
               "ast": 1
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 8,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 1
             }
           ]
         },
@@ -11363,6 +11454,13 @@
           "name": "Jalen Green",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs MEM",
+              "pts": 16,
+              "fg3m": 2,
+              "reb": 4,
+              "ast": 5
+            },
             {
               "opp": "vs SA",
               "pts": 15,
@@ -11390,13 +11488,6 @@
               "fg3m": 0,
               "reb": 6,
               "ast": 4
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 4,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 2
             }
           ]
         },
@@ -11446,6 +11537,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs MEM",
+              "pts": 16,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 5
+            },
+            {
               "opp": "vs SA",
               "pts": 12,
               "fg3m": 2,
@@ -11472,13 +11570,6 @@
               "fg3m": 2,
               "reb": 1,
               "ast": 5
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 12,
-              "fg3m": 2,
-              "reb": 5,
-              "ast": 4
             }
           ]
         },
@@ -11589,6 +11680,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs MEM",
+              "pts": 11,
+              "fg3m": 2,
+              "reb": 10,
+              "ast": 4
+            },
+            {
               "opp": "vs SA",
               "pts": 12,
               "fg3m": 0,
@@ -11615,13 +11713,6 @@
               "fg3m": 3,
               "reb": 2,
               "ast": 1
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 28,
-              "fg3m": 3,
-              "reb": 7,
-              "ast": 1
             }
           ]
         },
@@ -11629,6 +11720,13 @@
           "name": "Saddiq Bey",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs MEM",
+              "pts": 13,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 1
+            },
             {
               "opp": "vs SA",
               "pts": 8,
@@ -11656,13 +11754,6 @@
               "fg3m": 1,
               "reb": 3,
               "ast": 1
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 7,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 2
             }
           ]
         },
@@ -11698,6 +11789,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs MEM",
+              "pts": 12,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 0
+            },
+            {
               "opp": "vs SAC",
               "pts": 4,
               "fg3m": 1,
@@ -11724,13 +11822,6 @@
               "fg3m": 1,
               "reb": 3,
               "ast": 1
-            },
-            {
-              "opp": "@ BKN",
-              "pts": 4,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 0
             }
           ]
         },
@@ -11738,6 +11829,13 @@
           "name": "Yves Missi",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs MEM",
+              "pts": 7,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 0
+            },
             {
               "opp": "vs SA",
               "pts": 9,
@@ -11765,13 +11863,6 @@
               "fg3m": 0,
               "reb": 8,
               "ast": 1
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 8,
-              "fg3m": 0,
-              "reb": 10,
-              "ast": 2
             }
           ]
         },
@@ -11779,6 +11870,13 @@
           "name": "Zion Williamson",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs MEM",
+              "pts": 8,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 0
+            },
             {
               "opp": "vs SA",
               "pts": 17,
@@ -11805,13 +11903,6 @@
               "pts": 24,
               "fg3m": 2,
               "reb": 5,
-              "ast": 3
-            },
-            {
-              "opp": "@ SAC",
-              "pts": 23,
-              "fg3m": 0,
-              "reb": 3,
               "ast": 3
             }
           ]
@@ -11853,6 +11944,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ CLE",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 0
+            },
+            {
               "opp": "@ WSH",
               "pts": 3,
               "fg3m": 1,
@@ -11887,7 +11985,7 @@
           "pos": "G",
           "games": [
             {
-              "opp": "vs DET",
+              "opp": "@ CLE",
               "pts": 0,
               "fg3m": 0,
               "reb": 0,
@@ -11941,6 +12039,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "@ CLE",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
+            {
               "opp": "@ WSH",
               "pts": 4,
               "fg3m": 0,
@@ -11966,13 +12071,6 @@
               "pts": 1,
               "fg3m": 0,
               "reb": 3,
-              "ast": 0
-            },
-            {
-              "opp": "vs WSH",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
               "ast": 0
             }
           ]
@@ -12023,6 +12121,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ CLE",
+              "pts": 10,
+              "fg3m": 2,
+              "reb": 3,
+              "ast": 5
+            },
+            {
               "opp": "@ WSH",
               "pts": 8,
               "fg3m": 2,
@@ -12049,13 +12154,6 @@
               "fg3m": 1,
               "reb": 0,
               "ast": 2
-            },
-            {
-              "opp": "vs WSH",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 0
             }
           ]
         },
@@ -12063,6 +12161,13 @@
           "name": "Josh Hart",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ CLE",
+              "pts": 9,
+              "fg3m": 2,
+              "reb": 8,
+              "ast": 4
+            },
             {
               "opp": "@ WSH",
               "pts": 5,
@@ -12090,13 +12195,6 @@
               "fg3m": 0,
               "reb": 5,
               "ast": 1
-            },
-            {
-              "opp": "@ CHA",
-              "pts": 11,
-              "fg3m": 1,
-              "reb": 2,
-              "ast": 5
             }
           ]
         },
@@ -12104,6 +12202,13 @@
           "name": "Karl-Anthony Towns",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ CLE",
+              "pts": 22,
+              "fg3m": 2,
+              "reb": 19,
+              "ast": 6
+            },
             {
               "opp": "@ WSH",
               "pts": 23,
@@ -12131,13 +12236,6 @@
               "fg3m": 0,
               "reb": 15,
               "ast": 1
-            },
-            {
-              "opp": "@ CHA",
-              "pts": 33,
-              "fg3m": 3,
-              "reb": 10,
-              "ast": 6
             }
           ]
         },
@@ -12187,6 +12285,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ CLE",
+              "pts": 14,
+              "fg3m": 2,
+              "reb": 6,
+              "ast": 5
+            },
+            {
               "opp": "@ WSH",
               "pts": 18,
               "fg3m": 4,
@@ -12213,13 +12318,6 @@
               "fg3m": 4,
               "reb": 7,
               "ast": 4
-            },
-            {
-              "opp": "@ CHA",
-              "pts": 20,
-              "fg3m": 1,
-              "reb": 4,
-              "ast": 2
             }
           ]
         },
@@ -12303,6 +12401,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ CLE",
+              "pts": 15,
+              "fg3m": 3,
+              "reb": 5,
+              "ast": 3
+            },
+            {
               "opp": "@ WSH",
               "pts": 10,
               "fg3m": 1,
@@ -12329,13 +12434,6 @@
               "fg3m": 7,
               "reb": 8,
               "ast": 1
-            },
-            {
-              "opp": "@ MIL",
-              "pts": 20,
-              "fg3m": 3,
-              "reb": 12,
-              "ast": 7
             }
           ]
         },
@@ -12343,6 +12441,13 @@
           "name": "Pacome Dadiet",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ CLE",
+              "pts": 12,
+              "fg3m": 3,
+              "reb": 0,
+              "ast": 1
+            },
             {
               "opp": "@ WSH",
               "pts": 0,
@@ -12378,6 +12483,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ CLE",
+              "pts": 13,
+              "fg3m": 3,
+              "reb": 1,
+              "ast": 2
+            },
+            {
               "opp": "@ WSH",
               "pts": 6,
               "fg3m": 2,
@@ -12404,13 +12516,6 @@
               "fg3m": 1,
               "reb": 1,
               "ast": 4
-            },
-            {
-              "opp": "@ CHI",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 3
             }
           ]
         },
@@ -13055,6 +13160,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs SAC",
+              "pts": 5,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 1
+            },
+            {
               "opp": "vs CLE",
               "pts": 0,
               "fg3m": 0,
@@ -13074,6 +13186,13 @@
           "name": "Anthony Black",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs SAC",
+              "pts": 11,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 4
+            },
             {
               "opp": "@ ATL",
               "pts": 4,
@@ -13101,13 +13220,6 @@
               "fg3m": 5,
               "reb": 3,
               "ast": 8
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 8,
-              "ast": 6
             }
           ]
         },
@@ -13115,6 +13227,13 @@
           "name": "Colin Castleton",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs SAC",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 1
+            },
             {
               "opp": "vs CLE",
               "pts": 3,
@@ -13135,6 +13254,13 @@
           "name": "Desmond Bane",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs SAC",
+              "pts": 30,
+              "fg3m": 7,
+              "reb": 2,
+              "ast": 2
+            },
             {
               "opp": "@ ATL",
               "pts": 22,
@@ -13161,13 +13287,6 @@
               "pts": 18,
               "fg3m": 4,
               "reb": 3,
-              "ast": 4
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 20,
-              "fg3m": 4,
-              "reb": 4,
               "ast": 4
             }
           ]
@@ -13252,6 +13371,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs SAC",
+              "pts": 22,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 11
+            },
+            {
               "opp": "@ ATL",
               "pts": 21,
               "fg3m": 2,
@@ -13278,13 +13404,6 @@
               "fg3m": 3,
               "reb": 10,
               "ast": 7
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 22,
-              "fg3m": 5,
-              "reb": 5,
-              "ast": 4
             }
           ]
         },
@@ -13292,6 +13411,13 @@
           "name": "Jamal Cain",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs SAC",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 5,
+              "ast": 0
+            },
             {
               "opp": "vs CLE",
               "pts": 1,
@@ -13327,6 +13453,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs SAC",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 0,
+              "ast": 3
+            },
+            {
               "opp": "vs CLE",
               "pts": 4,
               "fg3m": 0,
@@ -13361,6 +13494,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs SAC",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 1
+            },
+            {
               "opp": "@ BKN",
               "pts": 2,
               "fg3m": 0,
@@ -13387,13 +13527,6 @@
               "fg3m": 0,
               "reb": 0,
               "ast": 1
-            },
-            {
-              "opp": "vs CHI",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 0
             }
           ]
         },
@@ -13429,6 +13562,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs SAC",
+              "pts": 12,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 2
+            },
+            {
               "opp": "@ ATL",
               "pts": 13,
               "fg3m": 0,
@@ -13455,13 +13595,6 @@
               "fg3m": 2,
               "reb": 5,
               "ast": 0
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 14,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 2
             }
           ]
         },
@@ -13469,6 +13602,13 @@
           "name": "Nikola Vucevic",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs SAC",
+              "pts": 18,
+              "fg3m": 2,
+              "reb": 7,
+              "ast": 3
+            },
             {
               "opp": "@ ATL",
               "pts": 3,
@@ -13496,13 +13636,6 @@
               "fg3m": 0,
               "reb": 5,
               "ast": 2
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 1
             }
           ]
         },
@@ -13544,6 +13677,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "vs SAC",
+              "pts": 13,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 2
+            },
+            {
               "opp": "@ ATL",
               "pts": 17,
               "fg3m": 3,
@@ -13570,13 +13710,6 @@
               "fg3m": 3,
               "reb": 5,
               "ast": 5
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 15,
-              "fg3m": 5,
-              "reb": 3,
-              "ast": 2
             }
           ]
         },
@@ -13584,6 +13717,13 @@
           "name": "Wendell Carter Jr.",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs SAC",
+              "pts": 15,
+              "fg3m": 0,
+              "reb": 7,
+              "ast": 2
+            },
             {
               "opp": "@ ATL",
               "pts": 7,
@@ -13611,13 +13751,6 @@
               "fg3m": 0,
               "reb": 10,
               "ast": 1
-            },
-            {
-              "opp": "vs CHI",
-              "pts": 18,
-              "fg3m": 0,
-              "reb": 11,
-              "ast": 0
             }
           ]
         }
@@ -13630,6 +13763,13 @@
           "name": "Adem Bona",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ CHA",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 0
+            },
             {
               "opp": "vs DAL",
               "pts": 0,
@@ -13657,13 +13797,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 1
-            },
-            {
-              "opp": "@ ATL",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 0
             }
           ]
         },
@@ -13671,6 +13804,13 @@
           "name": "Anfernee Simons",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ CHA",
+              "pts": 5,
+              "fg3m": 1,
+              "reb": 0,
+              "ast": 0
+            },
             {
               "opp": "vs DAL",
               "pts": 2,
@@ -13698,13 +13838,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 1
-            },
-            {
-              "opp": "@ ATL",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 2
             }
           ]
         },
@@ -13753,6 +13886,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ CHA",
+              "pts": 6,
+              "fg3m": 2,
+              "reb": 1,
+              "ast": 1
+            },
+            {
               "opp": "vs DAL",
               "pts": 3,
               "fg3m": 1,
@@ -13765,6 +13905,13 @@
           "name": "Dominick Barlow",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ CHA",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
             {
               "opp": "vs DAL",
               "pts": 2,
@@ -13792,13 +13939,6 @@
               "fg3m": 0,
               "reb": 5,
               "ast": 2
-            },
-            {
-              "opp": "@ ATL",
-              "pts": 8,
-              "fg3m": 0,
-              "reb": 5,
-              "ast": 0
             }
           ]
         },
@@ -13806,6 +13946,13 @@
           "name": "Jabari Walker",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ CHA",
+              "pts": 1,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 0
+            },
             {
               "opp": "@ ORL",
               "pts": 3,
@@ -13833,13 +13980,6 @@
               "fg3m": 0,
               "reb": 4,
               "ast": 0
-            },
-            {
-              "opp": "vs DEN",
-              "pts": 6,
-              "fg3m": 0,
-              "reb": 7,
-              "ast": 1
             }
           ]
         },
@@ -13847,6 +13987,13 @@
           "name": "Jaylen Brown",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ CHA",
+              "pts": 25,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 2
+            },
             {
               "opp": "vs DAL",
               "pts": 6,
@@ -13936,6 +14083,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ CHA",
+              "pts": 3,
+              "fg3m": 1,
+              "reb": 3,
+              "ast": 1
+            },
+            {
               "opp": "vs DAL",
               "pts": 0,
               "fg3m": 0,
@@ -13962,13 +14116,6 @@
               "fg3m": 1,
               "reb": 1,
               "ast": 1
-            },
-            {
-              "opp": "@ ATL",
-              "pts": 4,
-              "fg3m": 1,
-              "reb": 0,
-              "ast": 0
             }
           ]
         },
@@ -14018,6 +14165,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ CHA",
+              "pts": 21,
+              "fg3m": 5,
+              "reb": 5,
+              "ast": 9
+            },
+            {
               "opp": "vs DAL",
               "pts": 21,
               "fg3m": 3,
@@ -14043,13 +14197,6 @@
               "pts": 12,
               "fg3m": 1,
               "reb": 8,
-              "ast": 4
-            },
-            {
-              "opp": "@ ATL",
-              "pts": 28,
-              "fg3m": 5,
-              "reb": 4,
               "ast": 4
             }
           ]
@@ -14106,6 +14253,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ CHA",
+              "pts": 18,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 3
+            },
+            {
               "opp": "vs DAL",
               "pts": 31,
               "fg3m": 5,
@@ -14132,13 +14286,6 @@
               "fg3m": 0,
               "reb": 4,
               "ast": 4
-            },
-            {
-              "opp": "@ ATL",
-              "pts": 15,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 4
             }
           ]
         },
@@ -14146,6 +14293,13 @@
           "name": "VJ Edgecombe",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ CHA",
+              "pts": 9,
+              "fg3m": 0,
+              "reb": 7,
+              "ast": 5
+            },
             {
               "opp": "vs DAL",
               "pts": 16,
@@ -14173,13 +14327,6 @@
               "fg3m": 1,
               "reb": 3,
               "ast": 3
-            },
-            {
-              "opp": "@ ATL",
-              "pts": 15,
-              "fg3m": 2,
-              "reb": 6,
-              "ast": 6
             }
           ]
         }
@@ -14234,6 +14381,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ MIN",
+              "pts": 18,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 5
+            },
+            {
               "opp": "@ MEM",
               "pts": 15,
               "fg3m": 1,
@@ -14260,13 +14414,6 @@
               "fg3m": 1,
               "reb": 2,
               "ast": 1
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 8,
-              "fg3m": 0,
-              "reb": 6,
-              "ast": 4
             }
           ]
         },
@@ -14274,6 +14421,13 @@
           "name": "Devin Booker",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ MIN",
+              "pts": 40,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 7
+            },
             {
               "opp": "@ MEM",
               "pts": 35,
@@ -14301,13 +14455,6 @@
               "fg3m": 4,
               "reb": 1,
               "ast": 2
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 22,
-              "fg3m": 1,
-              "reb": 0,
-              "ast": 3
             }
           ]
         },
@@ -14397,6 +14544,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ MIN",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 4
+            },
+            {
               "opp": "@ MEM",
               "pts": 5,
               "fg3m": 1,
@@ -14423,13 +14577,6 @@
               "fg3m": 0,
               "reb": 1,
               "ast": 2
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 7,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 1
             }
           ]
         },
@@ -14437,6 +14584,13 @@
           "name": "Jordan Goodwin",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ MIN",
+              "pts": 9,
+              "fg3m": 2,
+              "reb": 6,
+              "ast": 2
+            },
             {
               "opp": "@ MEM",
               "pts": 12,
@@ -14464,13 +14618,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 3
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 10,
-              "fg3m": 2,
-              "reb": 2,
-              "ast": 2
             }
           ]
         },
@@ -14478,6 +14625,13 @@
           "name": "Khaman Maluach",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ MIN",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 7,
+              "ast": 1
+            },
             {
               "opp": "@ MEM",
               "pts": 4,
@@ -14505,13 +14659,6 @@
               "fg3m": 0,
               "reb": 10,
               "ast": 3
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 5,
-              "ast": 0
             }
           ]
         },
@@ -14553,6 +14700,13 @@
           "name": "Luke Kennard",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ MIN",
+              "pts": 12,
+              "fg3m": 2,
+              "reb": 2,
+              "ast": 2
+            },
             {
               "opp": "@ MEM",
               "pts": 2,
@@ -14601,6 +14755,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ MIN",
+              "pts": 23,
+              "fg3m": 3,
+              "reb": 4,
+              "ast": 1
+            },
+            {
               "opp": "@ MEM",
               "pts": 19,
               "fg3m": 2,
@@ -14627,13 +14788,6 @@
               "fg3m": 2,
               "reb": 8,
               "ast": 2
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 26,
-              "fg3m": 2,
-              "reb": 6,
-              "ast": 2
             }
           ]
         },
@@ -14641,6 +14795,13 @@
           "name": "Oso Ighodaro",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ MIN",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 9,
+              "ast": 3
+            },
             {
               "opp": "@ MEM",
               "pts": 6,
@@ -14668,13 +14829,6 @@
               "fg3m": 0,
               "reb": 7,
               "ast": 2
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 1
             }
           ]
         },
@@ -14717,6 +14871,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ MIN",
+              "pts": 1,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 0
+            },
+            {
               "opp": "@ MEM",
               "pts": 5,
               "fg3m": 1,
@@ -14743,13 +14904,6 @@
               "fg3m": 0,
               "reb": 0,
               "ast": 0
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 0
             }
           ]
         },
@@ -14757,6 +14911,13 @@
           "name": "Ryan Dunn",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ MIN",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 0
+            },
             {
               "opp": "@ MEM",
               "pts": 2,
@@ -14784,13 +14945,6 @@
               "fg3m": 0,
               "reb": 3,
               "ast": 0
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 2
             }
           ]
         }
@@ -14803,6 +14957,13 @@
           "name": "Branden Carlson",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ BKN",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
             {
               "opp": "vs DEN",
               "pts": 3,
@@ -14920,6 +15081,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ BKN",
+              "pts": 12,
+              "fg3m": 0,
+              "reb": 6,
+              "ast": 6
+            },
+            {
               "opp": "@ CHA",
               "pts": 16,
               "fg3m": 2,
@@ -14946,13 +15114,6 @@
               "fg3m": 3,
               "reb": 8,
               "ast": 11
-            },
-            {
-              "opp": "@ DAL",
-              "pts": 27,
-              "fg3m": 3,
-              "reb": 9,
-              "ast": 4
             }
           ]
         },
@@ -14960,6 +15121,13 @@
           "name": "Donovan Clingan",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ BKN",
+              "pts": 13,
+              "fg3m": 0,
+              "reb": 8,
+              "ast": 0
+            },
             {
               "opp": "@ CHA",
               "pts": 4,
@@ -14987,13 +15155,6 @@
               "fg3m": 0,
               "reb": 12,
               "ast": 3
-            },
-            {
-              "opp": "@ DAL",
-              "pts": 6,
-              "fg3m": 0,
-              "reb": 10,
-              "ast": 3
             }
           ]
         },
@@ -15001,6 +15162,13 @@
           "name": "Ja Morant",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ BKN",
+              "pts": 11,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 5
+            },
             {
               "opp": "@ CHA",
               "pts": 31,
@@ -15028,13 +15196,6 @@
               "fg3m": 2,
               "reb": 1,
               "ast": 7
-            },
-            {
-              "opp": "@ DAL",
-              "pts": 12,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 0
             }
           ]
         },
@@ -15042,6 +15203,13 @@
           "name": "Jayson Kent",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ BKN",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 0
+            },
             {
               "opp": "@ CHA",
               "pts": 6,
@@ -15068,13 +15236,6 @@
               "pts": 14,
               "fg3m": 4,
               "reb": 4,
-              "ast": 0
-            },
-            {
-              "opp": "@ DAL",
-              "pts": 3,
-              "fg3m": 1,
-              "reb": 1,
               "ast": 0
             }
           ]
@@ -15111,6 +15272,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ BKN",
+              "pts": 14,
+              "fg3m": 3,
+              "reb": 3,
+              "ast": 6
+            },
+            {
               "opp": "@ CHA",
               "pts": 9,
               "fg3m": 1,
@@ -15138,6 +15306,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "@ BKN",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 0
+            },
+            {
               "opp": "vs DEN",
               "pts": 0,
               "fg3m": 0,
@@ -15164,13 +15339,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 1
-            },
-            {
-              "opp": "vs UTAH",
-              "pts": 3,
-              "fg3m": 0,
-              "reb": 5,
-              "ast": 3
             }
           ]
         },
@@ -15178,6 +15346,13 @@
           "name": "Robert Williams III",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ BKN",
+              "pts": 4,
+              "fg3m": 0,
+              "reb": 3,
+              "ast": 0
+            },
             {
               "opp": "@ CHA",
               "pts": 10,
@@ -15205,13 +15380,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 1
-            },
-            {
-              "opp": "@ DAL",
-              "pts": 3,
-              "fg3m": 0,
-              "reb": 10,
-              "ast": 0
             }
           ]
         },
@@ -15219,6 +15387,13 @@
           "name": "Scoot Henderson",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ BKN",
+              "pts": 11,
+              "fg3m": 3,
+              "reb": 3,
+              "ast": 0
+            },
             {
               "opp": "@ CHA",
               "pts": 18,
@@ -15246,13 +15421,6 @@
               "fg3m": 5,
               "reb": 3,
               "ast": 2
-            },
-            {
-              "opp": "@ DAL",
-              "pts": 9,
-              "fg3m": 1,
-              "reb": 3,
-              "ast": 3
             }
           ]
         },
@@ -15302,6 +15470,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ BKN",
+              "pts": 1,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 2
+            },
+            {
               "opp": "@ CHA",
               "pts": 2,
               "fg3m": 0,
@@ -15328,13 +15503,6 @@
               "fg3m": 0,
               "reb": 7,
               "ast": 5
-            },
-            {
-              "opp": "@ DAL",
-              "pts": 14,
-              "fg3m": 4,
-              "reb": 2,
-              "ast": 3
             }
           ]
         },
@@ -15342,6 +15510,13 @@
           "name": "Toumani Camara",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ BKN",
+              "pts": 13,
+              "fg3m": 3,
+              "reb": 5,
+              "ast": 1
+            },
             {
               "opp": "@ CHA",
               "pts": 23,
@@ -15369,13 +15544,6 @@
               "fg3m": 4,
               "reb": 4,
               "ast": 2
-            },
-            {
-              "opp": "@ DAL",
-              "pts": 17,
-              "fg3m": 4,
-              "reb": 4,
-              "ast": 3
             }
           ]
         },
@@ -15404,39 +15572,11 @@
           "pos": "C",
           "games": [
             {
-              "opp": "vs SA",
-              "pts": 0,
+              "opp": "@ BKN",
+              "pts": 4,
               "fg3m": 0,
               "reb": 2,
-              "ast": 1
-            },
-            {
-              "opp": "@ PHI",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 1
-            },
-            {
-              "opp": "@ MIL",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 1
-            },
-            {
-              "opp": "@ MIN",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 3
-            },
-            {
-              "opp": "vs OKC",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 0
+              "ast": 2
             }
           ]
         }
@@ -15449,6 +15589,13 @@
           "name": "Carter Bryant",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 19,
+              "fg3m": 4,
+              "reb": 8,
+              "ast": 1
+            },
             {
               "opp": "@ NO",
               "pts": 5,
@@ -15476,13 +15623,6 @@
               "fg3m": 1,
               "reb": 3,
               "ast": 3
-            },
-            {
-              "opp": "vs LAC",
-              "pts": 6,
-              "fg3m": 1,
-              "reb": 6,
-              "ast": 2
             }
           ]
         },
@@ -15490,6 +15630,13 @@
           "name": "David Jones Garcia",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 4,
+              "ast": 3
+            },
             {
               "opp": "@ NO",
               "pts": 0,
@@ -15593,6 +15740,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "vs MIL",
+              "pts": 30,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 7
+            },
+            {
               "opp": "@ NO",
               "pts": 13,
               "fg3m": 0,
@@ -15619,13 +15773,6 @@
               "fg3m": 0,
               "reb": 4,
               "ast": 7
-            },
-            {
-              "opp": "@ MEM",
-              "pts": 5,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -15633,6 +15780,13 @@
           "name": "Harrison Barnes",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 0,
+              "fg3m": 0,
+              "reb": 0,
+              "ast": 0
+            },
             {
               "opp": "@ NO",
               "pts": 3,
@@ -15660,13 +15814,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 1
-            },
-            {
-              "opp": "vs BOS",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 0
             }
           ]
         },
@@ -15674,6 +15821,13 @@
           "name": "Ja'Kobi Gillespie",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 1
+            },
             {
               "opp": "@ NO",
               "pts": 0,
@@ -15701,13 +15855,6 @@
               "fg3m": 0,
               "reb": 1,
               "ast": 2
-            },
-            {
-              "opp": "vs LAC",
-              "pts": 17,
-              "fg3m": 5,
-              "reb": 1,
-              "ast": 2
             }
           ]
         },
@@ -15715,6 +15862,13 @@
           "name": "Jordan McLaughlin",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 4,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 1
+            },
             {
               "opp": "@ NO",
               "pts": 0,
@@ -15742,13 +15896,6 @@
               "fg3m": 1,
               "reb": 1,
               "ast": 4
-            },
-            {
-              "opp": "vs LAC",
-              "pts": 1,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 3
             }
           ]
         },
@@ -15756,6 +15903,13 @@
           "name": "Julian Champagnie",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 8,
+              "fg3m": 2,
+              "reb": 7,
+              "ast": 4
+            },
             {
               "opp": "@ NO",
               "pts": 24,
@@ -15783,13 +15937,6 @@
               "fg3m": 1,
               "reb": 4,
               "ast": 2
-            },
-            {
-              "opp": "vs LAC",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 0
             }
           ]
         },
@@ -15825,6 +15972,13 @@
           "pos": "C",
           "games": [
             {
+              "opp": "vs MIL",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 5,
+              "ast": 3
+            },
+            {
               "opp": "@ NO",
               "pts": 0,
               "fg3m": 0,
@@ -15851,13 +16005,6 @@
               "fg3m": 0,
               "reb": 2,
               "ast": 0
-            },
-            {
-              "opp": "vs TOR",
-              "pts": 4,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 0
             }
           ]
         },
@@ -15878,6 +16025,13 @@
           "name": "Stephon Castle",
           "pos": "G",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 25,
+              "fg3m": 4,
+              "reb": 3,
+              "ast": 6
+            },
             {
               "opp": "@ NO",
               "pts": 16,
@@ -15905,13 +16059,6 @@
               "fg3m": 3,
               "reb": 6,
               "ast": 14
-            },
-            {
-              "opp": "vs LAC",
-              "pts": 17,
-              "fg3m": 1,
-              "reb": 6,
-              "ast": 6
             }
           ]
         },
@@ -15919,6 +16066,13 @@
           "name": "Tarris Reed Jr.",
           "pos": "C",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 6,
+              "fg3m": 0,
+              "reb": 9,
+              "ast": 2
+            },
             {
               "opp": "@ NO",
               "pts": 0,
@@ -15946,13 +16100,6 @@
               "fg3m": 0,
               "reb": 4,
               "ast": 0
-            },
-            {
-              "opp": "vs LAC",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -15960,6 +16107,13 @@
           "name": "Tobias Harris",
           "pos": "F",
           "games": [
+            {
+              "opp": "vs MIL",
+              "pts": 16,
+              "fg3m": 3,
+              "reb": 3,
+              "ast": 2
+            },
             {
               "opp": "vs CHI",
               "pts": 10,
@@ -16088,6 +16242,13 @@
           "pos": "G",
           "games": [
             {
+              "opp": "@ ORL",
+              "pts": 1,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
+            {
               "opp": "@ MIA",
               "pts": 0,
               "fg3m": 0,
@@ -16114,13 +16275,6 @@
               "fg3m": 1,
               "reb": 1,
               "ast": 0
-            },
-            {
-              "opp": "@ PHX",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 1
             }
           ]
         },
@@ -16128,6 +16282,13 @@
           "name": "Darius Acuff Jr.",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 17,
+              "fg3m": 2,
+              "reb": 1,
+              "ast": 6
+            },
             {
               "opp": "@ MIA",
               "pts": 25,
@@ -16155,13 +16316,6 @@
               "fg3m": 7,
               "reb": 5,
               "ast": 5
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 29,
-              "fg3m": 4,
-              "reb": 8,
-              "ast": 7
             }
           ]
         },
@@ -16169,6 +16323,13 @@
           "name": "De'Andre Hunter",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 18,
+              "fg3m": 2,
+              "reb": 5,
+              "ast": 1
+            },
             {
               "opp": "@ MIA",
               "pts": 18,
@@ -16196,13 +16357,6 @@
               "fg3m": 3,
               "reb": 2,
               "ast": 1
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 25,
-              "fg3m": 3,
-              "reb": 4,
-              "ast": 1
             }
           ]
         },
@@ -16210,6 +16364,13 @@
           "name": "Domantas Sabonis",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 9,
+              "fg3m": 0,
+              "reb": 9,
+              "ast": 2
+            },
             {
               "opp": "@ MIA",
               "pts": 20,
@@ -16237,13 +16398,6 @@
               "fg3m": 0,
               "reb": 7,
               "ast": 1
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 5,
-              "fg3m": 0,
-              "reb": 13,
-              "ast": 1
             }
           ]
         },
@@ -16251,6 +16405,13 @@
           "name": "Dylan Cardwell",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 10,
+              "fg3m": 0,
+              "reb": 9,
+              "ast": 0
+            },
             {
               "opp": "@ MIA",
               "pts": 0,
@@ -16278,13 +16439,6 @@
               "fg3m": 0,
               "reb": 1,
               "ast": 0
-            },
-            {
-              "opp": "@ PHX",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -16292,6 +16446,13 @@
           "name": "Emanuel Sharp",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 3,
+              "fg3m": 0,
+              "reb": 2,
+              "ast": 1
+            },
             {
               "opp": "@ MIA",
               "pts": 2,
@@ -16319,13 +16480,6 @@
               "fg3m": 0,
               "reb": 1,
               "ast": 1
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 9,
-              "fg3m": 1,
-              "reb": 1,
-              "ast": 0
             }
           ]
         },
@@ -16333,6 +16487,13 @@
           "name": "Gabe Vincent",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 8,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 1
+            },
             {
               "opp": "@ MIA",
               "pts": 5,
@@ -16360,13 +16521,6 @@
               "fg3m": 0,
               "reb": 4,
               "ast": 1
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 0,
-              "ast": 3
             }
           ]
         },
@@ -16422,6 +16576,13 @@
           "pos": "F",
           "games": [
             {
+              "opp": "@ ORL",
+              "pts": 2,
+              "fg3m": 0,
+              "reb": 1,
+              "ast": 0
+            },
+            {
               "opp": "@ MIA",
               "pts": 0,
               "fg3m": 0,
@@ -16448,13 +16609,6 @@
               "fg3m": 0,
               "reb": 4,
               "ast": 4
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 2,
-              "fg3m": 0,
-              "reb": 2,
-              "ast": 0
             }
           ]
         },
@@ -16462,6 +16616,13 @@
           "name": "Malik Monk",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 12,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 4
+            },
             {
               "opp": "@ MIA",
               "pts": 6,
@@ -16489,13 +16650,6 @@
               "fg3m": 0,
               "reb": 0,
               "ast": 0
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 4,
-              "fg3m": 0,
-              "reb": 1,
-              "ast": 1
             }
           ]
         },
@@ -16503,6 +16657,13 @@
           "name": "Maxime Raynaud",
           "pos": "C",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 9,
+              "fg3m": 0,
+              "reb": 7,
+              "ast": 4
+            },
             {
               "opp": "@ MIA",
               "pts": 4,
@@ -16530,13 +16691,6 @@
               "fg3m": 2,
               "reb": 6,
               "ast": 5
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 11,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 2
             }
           ]
         },
@@ -16544,6 +16698,13 @@
           "name": "Precious Achiuwa",
           "pos": "F",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 2,
+              "ast": 3
+            },
             {
               "opp": "@ MIA",
               "pts": 8,
@@ -16571,13 +16732,6 @@
               "fg3m": 0,
               "reb": 6,
               "ast": 0
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 9,
-              "fg3m": 0,
-              "reb": 7,
-              "ast": 1
             }
           ]
         },
@@ -16612,6 +16766,13 @@
           "name": "Zach LaVine",
           "pos": "G",
           "games": [
+            {
+              "opp": "@ ORL",
+              "pts": 7,
+              "fg3m": 1,
+              "reb": 1,
+              "ast": 2
+            },
             {
               "opp": "@ MIA",
               "pts": 19,

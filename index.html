@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Illumination × Profeta 365 • NBA Props</title>
-  <!-- Icona per iPhone (Schermata Home) e Browser -->
+  <!-- Icona SOLO per iPhone (Schermata Home) e Browser -->
   <link rel="apple-touch-icon" href="illuminationprofeta.png" />
   <link rel="icon" type="image/png" href="illuminationprofeta.png" />
   <meta name="apple-mobile-web-app-title" content="Illumination Stats" />
@@ -113,9 +113,15 @@
     <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.12)_0%,transparent_60%)] pointer-events-none"></div>
     <div id="lock-card" class="relative w-full max-w-sm card-glass rounded-3xl p-7 text-center border border-[#d4af37]/30 shadow-[0_0_60px_rgba(212,175,55,0.12)]">
       <div class="flex items-center justify-center gap-3 mb-4">
-        <img src="illuminationprofeta.png" alt="Illumination × Profeta 365"
-          class="w-24 h-24 rounded-full object-contain border-2 border-[#d4af37]/60 bg-black p-1 shadow-[0_0_25px_rgba(212,175,55,0.28)]"
-          onerror="this.outerHTML='<div class=\'w-20 h-20 rounded-full border-2 border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-xs font-extrabold text-[#f9e29c]\'>I × P365</div>'" />
+        <svg class="w-11 h-11 text-[#d4af37]" viewBox="0 0 64 64" fill="none">
+          <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
+          <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
+          <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
+        </svg>
+        <span class="text-[#d4af37]/70 font-illuminati text-lg">×</span>
+        <img src="profeta365.png" alt="Profeta 365"
+          class="w-11 h-11 rounded-full object-contain border border-[#d4af37]/50 bg-black p-0.5"
+          onerror="this.outerHTML='<div class=\'w-11 h-11 rounded-full border border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-[9px] font-extrabold text-[#f9e29c]\'>P365</div>'" />
       </div>
 
       <h2 class="font-illuminati text-xl font-bold tracking-widest gold-text">AREA RISERVATA</h2>
@@ -140,12 +146,14 @@
     <div class="flip-scene mb-7 relative">
       <div class="flip-coin">
         <div class="flip-face">
-          <img src="illuminationprofeta.png" alt="Illumination × Profeta 365"
-            class="w-full h-full object-contain rounded-full"
-            onerror="this.outerHTML='<div class=\'text-center px-3\'><div class=\'font-illuminati text-2xl font-black gold-text\'>ILLUMINATION</div><div class=\'text-xs font-extrabold tracking-[0.25em] text-white mt-0.5\'>STATS</div></div>'" />
+          <svg class="w-24 h-24 text-[#d4af37] drop-shadow-[0_0_15px_rgba(212,175,55,0.7)]" viewBox="0 0 64 64" fill="none">
+            <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.6" fill="rgba(212,175,55,0.12)"/>
+            <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.4"/>
+            <circle cx="32" cy="38" r="5" fill="currentColor"/>
+          </svg>
         </div>
         <div class="flip-face flip-back">
-          <img src="illuminationprofeta.png" alt="Illumination × Profeta 365"
+          <img src="profeta365.png" alt="Profeta 365"
             class="w-full h-full object-contain rounded-full"
             onerror="this.outerHTML='<div class=\'text-center px-3\'><div class=\'font-illuminati text-2xl font-black gold-text\'>PROFETA</div><div class=\'text-sm font-extrabold tracking-[0.3em] text-white mt-0.5\'>365</div></div>'" />
         </div>
@@ -165,9 +173,15 @@
   <!-- ===================== SIDEBAR PC ===================== -->
   <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:h-screen lg:sticky lg:top-0 border-r border-white/10 bg-[#0b0b0e] p-4 shrink-0">
     <div class="flex items-center gap-2.5 mb-4">
-      <img src="illuminationprofeta.png" alt="Illumination × Profeta 365"
-        class="w-10 h-10 rounded-full object-contain border border-[#d4af37]/60 bg-black p-0.5 shrink-0"
-        onerror="this.outerHTML='<div class=\'w-10 h-10 rounded-full border border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-[8px] font-extrabold text-[#f9e29c] shrink-0\'>I×P</div>'" />
+      <svg class="w-8 h-8 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
+        <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
+        <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
+        <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
+      </svg>
+      <span class="text-[#d4af37]/60 font-illuminati text-xs font-bold">×</span>
+      <img src="profeta365.png" alt="Profeta 365"
+        class="w-8 h-8 rounded-full object-contain border border-[#d4af37]/50 bg-black p-0.5 shrink-0"
+        onerror="this.outerHTML='<div class=\'w-8 h-8 rounded-full border border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-[8px] font-extrabold text-[#f9e29c] shrink-0\'>P365</div>'" />
       <div class="min-w-0">
         <h1 class="font-illuminati text-sm font-bold tracking-wider gold-text leading-none truncate">ILLUMINATION</h1>
         <p class="text-[9px] uppercase tracking-[0.2em] text-zinc-400 mt-1 truncate">× Profeta 365</p>
@@ -217,11 +231,17 @@
     <!-- HEADER MOBILE CON STRISCIA LOGHI -->
     <header class="lg:hidden sticky top-0 z-30 bg-[#09090b]/95 backdrop-blur border-b border-white/10 px-3 py-2 space-y-2">
       <div class="flex items-center justify-between gap-2">
-        <div class="flex items-center gap-2">
-          <img src="illuminationprofeta.png" alt="Illumination × Profeta 365"
-            class="w-8 h-8 rounded-full object-contain border border-[#d4af37]/60 bg-black p-0.5 shrink-0"
-            onerror="this.outerHTML='<div class=\'w-8 h-8 rounded-full border border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-[7px] font-extrabold text-[#f9e29c] shrink-0\'>I×P</div>'" />
-          <div>
+        <div class="flex items-center gap-1.5">
+          <svg class="w-6 h-6 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
+            <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
+            <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
+            <circle cx="32" cy="38" r="4.5" fill="currentColor"/>
+          </svg>
+          <span class="text-[#d4af37]/60 text-[10px] font-bold">×</span>
+          <img src="profeta365.png" alt="Profeta 365"
+            class="w-6 h-6 rounded-full object-contain border border-[#d4af37]/50 bg-black p-0.5 shrink-0"
+            onerror="this.outerHTML='<div class=\'w-6 h-6 rounded-full border border-[#d4af37]/50 bg-zinc-950 flex items-center justify-center text-[7px] font-extrabold text-[#f9e29c] shrink-0\'>P365</div>'" />
+          <div class="ml-0.5">
             <h1 class="font-illuminati text-xs font-bold tracking-wider gold-text leading-none">ILLUMINATION</h1>
             <p class="text-[8px] uppercase tracking-[0.18em] text-zinc-400">× Profeta 365</p>
           </div>
@@ -270,7 +290,7 @@
         </button>
       </div>
 
-      <!-- AREA PRINCIPALE DINAMICA -->
+      <!-- AREA PRINCIPALE DINAMICA (CAMPO QUINTETTO + PANCHINARI / TOP / MULTIPLA / RICERCA) -->
       <section id="main-content" class="space-y-3.5"></section>
 
     </main>

@@ -20,7 +20,7 @@
       -webkit-text-fill-color: transparent;
     }
     .card-glass {
-      background: linear-gradient(180deg, rgba(24,24,28,0.9) 0%, rgba(13,13,17,0.95) 100%);
+      background: linear-gradient(180deg, rgba(24,24,28,0.92) 0%, rgba(13,13,17,0.96) 100%);
       border: 1px solid rgba(255,255,255,0.08);
     }
     .card-glass:hover { border-color: rgba(212,175,55,0.35); }
@@ -50,7 +50,7 @@
 
   <!-- SIDEBAR PC -->
   <aside class="hidden lg:flex lg:flex-col lg:w-72 lg:h-screen lg:sticky lg:top-0 border-r border-white/10 bg-[#0b0b0e] p-5 shrink-0">
-    <div class="flex items-center gap-3 mb-6">
+    <div class="flex items-center gap-3 mb-5">
       <svg class="w-9 h-9 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
         <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
         <path d="M18 38C22 32 27 29 32 29C37 29 42 32 46 38C42 44 37 47 32 47C27 47 22 44 18 38Z" stroke="currentColor" stroke-width="2.2"/>
@@ -62,20 +62,20 @@
       </div>
     </div>
 
-    <div class="space-y-1.5 mb-5">
+    <div class="space-y-1.5 mb-4">
       <button id="mode-top-desktop" onclick="setViewMode('top')"
-        class="w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition bg-zinc-900 border-white/10 text-zinc-200 flex items-center justify-between">
+        class="w-full py-2 px-3 rounded-xl text-xs font-bold border transition bg-zinc-900 border-white/10 text-zinc-200 flex items-center justify-between">
         <span>🔥 Top Picks NBA</span>
         <span class="text-[10px] opacity-70">80%+</span>
       </button>
       <button id="mode-fav-desktop" onclick="setViewMode('fav')"
-        class="w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition bg-zinc-900 border-white/10 text-[#f9e29c] flex items-center justify-between">
+        class="w-full py-2 px-3 rounded-xl text-xs font-bold border transition bg-zinc-900 border-white/10 text-[#f9e29c] flex items-center justify-between">
         <span>🎫 La mia Multipla</span>
         <span id="fav-count-desktop" class="px-2 py-0.5 rounded-full bg-[#d4af37] text-zinc-950 text-[10px] font-extrabold">0</span>
       </button>
     </div>
 
-    <div class="mb-5">
+    <div class="mb-4">
       <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Direzione</p>
       <div class="grid grid-cols-2 gap-1.5 bg-zinc-950 p-1 rounded-xl border border-white/10">
         <button id="dir-over-desktop" onclick="setDirection('over')" class="py-1.5 rounded-lg text-xs font-bold transition">OVER</button>
@@ -83,9 +83,9 @@
       </div>
     </div>
 
-    <div class="mb-5">
-      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Mercato</p>
-      <div id="stat-selector-desktop" class="grid grid-cols-3 gap-1.5"></div>
+    <div class="mb-4">
+      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Mercato / Combo</p>
+      <div id="stat-selector-desktop" class="grid grid-cols-4 gap-1.5"></div>
     </div>
 
     <div class="flex-1 overflow-y-auto no-scrollbar pr-1">
@@ -138,14 +138,31 @@
 
     <main class="max-w-5xl mx-auto px-4 lg:px-8 pt-5 space-y-4">
 
-      <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
+      <!-- BARRA FILTRI (Ricerca + L5/L10 + Casa/Trasferta + Hot) -->
+      <div class="flex flex-col md:flex-row gap-2 items-stretch md:items-center">
         <input id="search-player" type="text" placeholder="Cerca giocatore..."
           oninput="renderPlayers()"
-          class="flex-1 bg-zinc-900/90 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-[#d4af37]/60" />
-        <button id="hot-toggle" onclick="toggleHotOnly()"
-          class="py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40">
-          🔥 Solo Hot (≥ 80%)
-        </button>
+          class="flex-1 bg-zinc-900/90 border border-white/10 rounded-xl px-4 py-2 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-[#d4af37]/60" />
+
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <!-- L5 / L10 -->
+          <div class="flex bg-zinc-950 p-1 rounded-xl border border-white/10 shrink-0">
+            <button id="win-5" onclick="setWindowSize(5)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">L5</button>
+            <button id="win-10" onclick="setWindowSize(10)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">L10</button>
+          </div>
+
+          <!-- Split Casa/Trasferta -->
+          <div class="flex bg-zinc-950 p-1 rounded-xl border border-white/10 shrink-0">
+            <button id="split-all" onclick="setSplit('all')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Tutte</button>
+            <button id="split-home" onclick="setSplit('home')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Casa</button>
+            <button id="split-away" onclick="setSplit('away')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Fuori</button>
+          </div>
+
+          <button id="hot-toggle" onclick="toggleHotOnly()"
+            class="py-2 px-3 rounded-xl text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40">
+            🔥 Hot 80%+
+          </button>
+        </div>
       </div>
 
       <!-- QUINTETTO / BANNER / MULTIPLA -->
@@ -153,7 +170,7 @@
 
       <div class="flex items-center justify-between text-xs text-zinc-400 px-1">
         <span id="results-count">0 giocatori</span>
-        <span class="text-[11px] text-zinc-500">Tocca ☆ per aggiungere alla Multipla</span>
+        <span class="text-[11px] text-zinc-500">Tocca ☆ per salvare la giocata esatta nella Multipla</span>
       </div>
 
       <section id="players-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></section>
@@ -161,18 +178,21 @@
     </main>
   </div>
 
-  <!-- BOTTOM BAR MOBILE -->
+  <!-- BOTTOM BAR MOBILE (scorrimento orizzontale per 8 mercati) -->
   <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-30 bg-[#0b0b0e]/95 backdrop-blur border-t border-white/10 px-2 py-2">
-    <div id="stat-selector-mobile" class="grid grid-cols-5 gap-1"></div>
+    <div id="stat-selector-mobile" class="flex gap-1.5 overflow-x-auto no-scrollbar"></div>
   </nav>
 
   <script>
     const STAT_LABELS = {
-      pts: { label: 'Punti', icon: '🏀' },
-      fg3m: { label: 'Triple', icon: '🎯' },
-      reb: { label: 'Rimbalzi', icon: '💪' },
-      ast: { label: 'Assist', icon: '⚡' },
-      pra: { label: 'PRA', icon: '🔥' }
+      pts: { label: 'PTS', full: 'Punti', icon: '🏀' },
+      fg3m: { label: '3PT', full: 'Triple', icon: '🎯' },
+      reb: { label: 'REB', full: 'Rimbalzi', icon: '💪' },
+      ast: { label: 'AST', full: 'Assist', icon: '⚡' },
+      pra: { label: 'PRA', full: 'P+R+A', icon: '🔥' },
+      pa:  { label: 'PA',  full: 'P+A', icon: '⚔️' },
+      pr:  { label: 'PR',  full: 'P+R', icon: '🛡️' },
+      ra:  { label: 'RA',  full: 'R+A', icon: '🤝' }
     };
 
     const ROLE_FULL = {
@@ -201,8 +221,19 @@
     }
 
     function getStatVal(game, stat) {
-      if (stat === 'pra') return (game.pts || 0) + (game.reb || 0) + (game.ast || 0);
+      const p = game.pts || 0, r = game.reb || 0, a = game.ast || 0;
+      if (stat === 'pra') return p + r + a;
+      if (stat === 'pa') return p + a;
+      if (stat === 'pr') return p + r;
+      if (stat === 'ra') return r + a;
       return game[stat] || 0;
+    }
+
+    function getFilteredGames(games) {
+      let arr = games;
+      if (splitMode === 'home') arr = arr.filter(g => g.home === true || (g.opp && g.opp.startsWith('vs')));
+      if (splitMode === 'away') arr = arr.filter(g => g.home === false || (g.opp && g.opp.startsWith('@')));
+      return arr.slice(0, windowSize);
     }
 
     let NBA_DATA = { updated: "Demo", teams: {} };
@@ -210,35 +241,66 @@
     let currentStat = 'pts';
     let direction = 'over';
     let viewMode = 'team';
+    let windowSize = 5;   // 5 o 10
+    let splitMode = 'all'; // 'all' | 'home' | 'away'
     let hotOnly = false;
     let playerLines = {};
     let bookOdds = {};
-    let favorites = JSON.parse(localStorage.getItem('illum_favs') || '[]');
+    let stakeAmount = 10;
 
-    function saveFavs() {
-      localStorage.setItem('illum_favs', JSON.stringify(favorites));
-      document.getElementById('fav-count-desktop').textContent = favorites.length;
-      document.getElementById('fav-count-mobile').textContent = favorites.length;
+    // Multipla che salva la giocata esatta: { id, teamCode, player, stat, dir, line, odd }
+    let slipPicks = JSON.parse(localStorage.getItem('illum_slip_v2') || '[]');
+
+    function saveSlip() {
+      localStorage.setItem('illum_slip_v2', JSON.stringify(slipPicks));
+      document.getElementById('fav-count-desktop').textContent = slipPicks.length;
+      document.getElementById('fav-count-mobile').textContent = slipPicks.length;
     }
 
-    function toggleFav(favId) {
-      if (favorites.includes(favId)) favorites = favorites.filter(id => id !== favId);
-      else favorites.push(favId);
-      saveFavs();
+    function toggleSlipPick(teamCode, playerName, stat, dir, line, oddVal) {
+      const id = `${teamCode}_${playerName}_${stat}_${dir}`;
+      const exists = slipPicks.find(p => p.id === id);
+      if (exists) {
+        slipPicks = slipPicks.filter(p => p.id !== id);
+      } else {
+        slipPicks.push({
+          id, teamCode, player: playerName, stat, dir,
+          line: Number(line),
+          odd: parseFloat(oddVal) || 0
+        });
+      }
+      saveSlip();
       renderLineup();
       renderPlayers();
     }
 
-    function clearFavs() {
-      favorites = [];
-      saveFavs();
+    function removeSlipPick(id) {
+      slipPicks = slipPicks.filter(p => p.id !== id);
+      saveSlip();
       renderLineup();
       renderPlayers();
+    }
+
+    function clearSlip() {
+      slipPicks = [];
+      saveSlip();
+      renderLineup();
+      renderPlayers();
+    }
+
+    function updateStake(val) {
+      stakeAmount = Math.max(0, parseFloat(val) || 0);
+      renderLineup();
     }
 
     function getAvg(games, stat) {
       if (!games.length) return 0;
       return games.reduce((a, g) => a + getStatVal(g, stat), 0) / games.length;
+    }
+
+    function getAvgMin(games) {
+      if (!games.length) return 0;
+      return games.reduce((a, g) => a + (g.min || 0), 0) / games.length;
     }
 
     function getLineOptions(avg) {
@@ -249,13 +311,11 @@
 
     function setLine(key, val) {
       playerLines[key] = Math.max(0.5, Number(Number(val).toFixed(1)));
-      renderLineup();
       renderPlayers();
     }
 
     function setBookOdds(key, val) {
       bookOdds[key] = val;
-      renderLineup();
       renderPlayers();
     }
 
@@ -263,6 +323,18 @@
       direction = dir;
       updateDirectionUI();
       renderLineup();
+      renderPlayers();
+    }
+
+    function setWindowSize(n) {
+      windowSize = n;
+      updateFilterUI();
+      renderPlayers();
+    }
+
+    function setSplit(mode) {
+      splitMode = mode;
+      updateFilterUI();
       renderPlayers();
     }
 
@@ -295,9 +367,19 @@
       hotOnly = !hotOnly;
       const btn = document.getElementById('hot-toggle');
       btn.className = hotOnly
-        ? 'py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-emerald-500/15 border-emerald-500/50 text-emerald-300'
-        : 'py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40';
+        ? 'py-2 px-3 rounded-xl text-[11px] font-bold shrink-0 border transition bg-emerald-500/15 border-emerald-500/50 text-emerald-300'
+        : 'py-2 px-3 rounded-xl text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40';
       renderPlayers();
+    }
+
+    function updateFilterUI() {
+      const on = 'px-2.5 py-1 rounded-lg text-[11px] font-bold bg-[#d4af37] text-zinc-950 transition';
+      const off = 'px-2.5 py-1 rounded-lg text-[11px] font-bold text-zinc-400 hover:text-zinc-200 transition';
+      document.getElementById('win-5').className = windowSize === 5 ? on : off;
+      document.getElementById('win-10').className = windowSize === 10 ? on : off;
+      document.getElementById('split-all').className = splitMode === 'all' ? on : off;
+      document.getElementById('split-home').className = splitMode === 'home' ? on : off;
+      document.getElementById('split-away').className = splitMode === 'away' ? on : off;
     }
 
     function updateDirectionUI() {
@@ -315,8 +397,8 @@
       const favActive = viewMode === 'fav';
       const activeCls = 'bg-[#d4af37] text-zinc-950 border-[#d4af37]';
       const inactiveCls = 'bg-zinc-900 border-white/10 text-zinc-200 hover:border-[#d4af37]/40';
-      document.getElementById('mode-top-desktop').className = `w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-between ${topActive ? activeCls : inactiveCls}`;
-      document.getElementById('mode-fav-desktop').className = `w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-between ${favActive ? activeCls : inactiveCls}`;
+      document.getElementById('mode-top-desktop').className = `w-full py-2 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-between ${topActive ? activeCls : inactiveCls}`;
+      document.getElementById('mode-fav-desktop').className = `w-full py-2 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-between ${favActive ? activeCls : inactiveCls}`;
       document.getElementById('mode-top-mobile').className = `px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition ${topActive ? activeCls : inactiveCls}`;
       document.getElementById('mode-fav-mobile').className = `px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition ${favActive ? activeCls : inactiveCls}`;
     }
@@ -353,11 +435,11 @@
       document.getElementById('stat-selector-desktop').innerHTML = Object.entries(STAT_LABELS).map(([k, info]) => {
         const active = k === currentStat;
         return `
-          <button onclick="selectStat('${k}')"
-            class="py-2 px-1 rounded-xl text-[10px] font-semibold flex flex-col items-center gap-0.5 border transition ${
+          <button onclick="selectStat('${k}')" title="${info.full}"
+            class="py-2 px-1 rounded-xl text-[10px] font-bold flex flex-col items-center gap-0.5 border transition ${
               active ? 'bg-[#d4af37]/15 text-[#f9e29c] border-[#d4af37]/70' : 'bg-zinc-900 text-zinc-400 border-white/10 hover:text-zinc-200'
             }">
-            <span class="text-sm leading-none">${info.icon}</span>
+            <span class="text-xs leading-none">${info.icon}</span>
             <span>${info.label}</span>
           </button>`;
       }).join('');
@@ -366,10 +448,10 @@
         const active = k === currentStat;
         return `
           <button onclick="selectStat('${k}')"
-            class="py-1.5 rounded-xl text-[10px] font-semibold flex flex-col items-center gap-0.5 transition ${
-              active ? 'bg-[#d4af37]/20 text-[#f9e29c]' : 'text-zinc-400'
+            class="px-3.5 py-1.5 rounded-xl text-[10px] font-bold flex flex-col items-center gap-0.5 shrink-0 transition ${
+              active ? 'bg-[#d4af37]/20 text-[#f9e29c]' : 'text-zinc-400 bg-zinc-900/60'
             }">
-            <span class="text-base leading-none">${info.icon}</span>
+            <span class="text-sm leading-none">${info.icon}</span>
             <span>${info.label}</span>
           </button>`;
       }).join('');
@@ -380,29 +462,61 @@
       if (viewMode === 'top') {
         box.innerHTML = `
           <div>
-            <h2 class="text-base font-bold text-[#f9e29c]">🔥 Top Picks NBA — ${STAT_LABELS[currentStat].label} (${direction.toUpperCase()})</h2>
+            <h2 class="text-base font-bold text-[#f9e29c]">🔥 Top Picks NBA — ${STAT_LABELS[currentStat].full} (${direction.toUpperCase()} • L${windowSize})</h2>
             <p class="text-xs text-zinc-400 mt-0.5">I migliori giocatori di tutte le 30 squadre con Hit Rate ≥ 80%</p>
           </div>`;
         return;
       }
+
       if (viewMode === 'fav') {
         let totalQuota = 1;
         let hasOdds = false;
-        favorites.forEach(favId => {
-          const [code, name] = favId.split('_');
-          const key = `${code}_${name}_${currentStat}`;
-          const o = parseFloat(bookOdds[key]);
-          if (!isNaN(o) && o > 1) { totalQuota *= o; hasOdds = true; }
+        slipPicks.forEach(p => {
+          if (p.odd > 1) { totalQuota *= p.odd; hasOdds = true; }
         });
+        const win = hasOdds ? (totalQuota * stakeAmount).toFixed(2) : '—';
+
         box.innerHTML = `
-          <div class="flex items-center justify-between gap-2 flex-wrap">
-            <div>
-              <h2 class="text-base font-bold text-[#f9e29c]">🎫 La mia Multipla (${favorites.length})</h2>
-              <p class="text-xs text-zinc-400 mt-0.5">
-                ${hasOdds ? `Quota totale stimata: <strong class="text-emerald-400 text-sm">@${totalQuota.toFixed(2)}</strong>` : 'Inserisci la quota nei box qui sotto per calcolare la quota totale!'}
-              </p>
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div>
+                <h2 class="text-base font-bold text-[#f9e29c]">🎫 La mia Multipla (${slipPicks.length} giocate)</h2>
+                <p class="text-xs text-zinc-400">Salva le linee esatte toccando ☆ sulle schede</p>
+              </div>
+              ${slipPicks.length ? `<button onclick="clearSlip()" class="text-[11px] font-bold px-3 py-1 rounded-lg bg-rose-500/15 text-rose-300 border border-rose-500/30 hover:bg-rose-500/25">Svuota</button>` : ''}
             </div>
-            ${favorites.length ? `<button onclick="clearFavs()" class="text-[11px] font-bold px-3 py-1.5 rounded-lg bg-rose-500/15 text-rose-300 border border-rose-500/30 hover:bg-rose-500/25">Svuota</button>` : ''}
+
+            ${slipPicks.length ? `
+              <div class="space-y-1.5">
+                ${slipPicks.map(p => `
+                  <div class="flex items-center justify-between bg-zinc-950/80 border border-white/10 rounded-xl px-3 py-2 text-xs">
+                    <div class="flex items-center gap-2 min-w-0">
+                      ${logoHtml(p.teamCode, 'w-4 h-4')}
+                      <span class="font-bold text-zinc-100 truncate">${p.player}</span>
+                      <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${p.dir === 'over' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-rose-500/20 text-rose-300'}">
+                        ${p.dir.toUpperCase()} ${p.line} ${STAT_LABELS[p.stat]?.label || p.stat}
+                      </span>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                      <span class="text-[#f9e29c] font-bold">${p.odd > 1 ? '@' + p.odd.toFixed(2) : 'No quota'}</span>
+                      <button onclick="removeSlipPick('${p.id}')" class="text-zinc-500 hover:text-rose-400 font-bold">✕</button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+
+              <div class="flex items-center justify-between gap-3 flex-wrap pt-2 border-t border-white/10 text-xs">
+                <div class="flex items-center gap-2">
+                  <span class="text-zinc-400">Puntata €:</span>
+                  <input type="number" min="1" step="1" value="${stakeAmount}" onchange="updateStake(this.value)"
+                    class="w-20 bg-zinc-900 border border-white/10 rounded-lg px-2 py-1 text-center font-bold text-[#f9e29c]" />
+                </div>
+                <div class="flex items-center gap-4">
+                  <span>Quota Tot: <strong class="text-[#f9e29c] text-sm">${hasOdds ? '@' + totalQuota.toFixed(2) : '—'}</strong></span>
+                  <span>Vincita: <strong class="text-emerald-400 text-sm">${hasOdds ? '€' + win : '—'}</strong></span>
+                </div>
+              </div>
+            ` : `<p class="text-xs text-zinc-500 py-2">Nessuna giocata salvata al momento.</p>`}
           </div>`;
         return;
       }
@@ -410,7 +524,7 @@
       const team = NBA_DATA.teams[currentTeam];
       if (!team) { box.innerHTML = ''; return; }
       const starters = [...team.players]
-        .sort((a, b) => getAvg(b.games, 'pts') - getAvg(a.games, 'pts'))
+        .sort((a, b) => getAvg(b.games.slice(0,5), 'pts') - getAvg(a.games.slice(0,5), 'pts'))
         .slice(0, 5);
 
       box.innerHTML = `
@@ -419,7 +533,7 @@
             ${logoHtml(currentTeam, 'w-8 h-8')}
             <div>
               <h2 class="text-sm sm:text-base font-bold text-[#f9e29c]">${team.name}</h2>
-              <p class="text-[11px] text-zinc-400">Quintetto probabile (Top 5 PPG L5)</p>
+              <p class="text-[11px] text-zinc-400">Quintetto probabile (Top 5 PPG)</p>
             </div>
           </div>
           <span class="text-[10px] font-bold uppercase tracking-wider text-[#d4af37] bg-[#d4af37]/10 border border-[#d4af37]/25 px-2.5 py-1 rounded-full">Starting 5</span>
@@ -433,7 +547,7 @@
               </div>
               <div class="text-xs font-semibold text-zinc-100 mt-1.5 truncate">${p.name}</div>
               <div class="text-[10px] text-zinc-500">${ROLE_FULL[p.pos] || p.pos}</div>
-              <div class="text-[11px] text-zinc-300 font-semibold mt-1">${getAvg(p.games, 'pts').toFixed(1)} PPG</div>
+              <div class="text-[11px] text-zinc-300 font-semibold mt-1">${getAvg(p.games.slice(0,5), 'pts').toFixed(1)} PPG</div>
             </div>`).join('')}
         </div>`;
     }
@@ -446,47 +560,53 @@
       if (viewMode === 'team') {
         const team = NBA_DATA.teams[currentTeam];
         if (team) pool = team.players.map(p => ({ teamCode: currentTeam, player: p }));
+      } else if (viewMode === 'fav') {
+        slipPicks.forEach(sp => {
+          const team = NBA_DATA.teams[sp.teamCode];
+          const p = team?.players?.find(x => x.name === sp.player);
+          if (p) pool.push({ teamCode: sp.teamCode, player: p });
+        });
       } else {
         Object.entries(NBA_DATA.teams).forEach(([code, team]) => {
-          team.players.forEach(p => {
-            const favId = `${code}_${p.name}`;
-            if (viewMode === 'fav' && !favorites.includes(favId)) return;
-            pool.push({ teamCode: code, player: p });
-          });
+          team.players.forEach(p => pool.push({ teamCode: code, player: p }));
         });
       }
 
       let list = pool
         .filter(({ player }) => player.name.toLowerCase().includes(q))
         .map(({ teamCode, player }) => {
-          const favId = `${teamCode}_${player.name}`;
+          const games = getFilteredGames(player.games);
+          if (!games.length) return null;
           const key = `${teamCode}_${player.name}_${currentStat}`;
-          const avg = getAvg(player.games, currentStat);
+          const avg = getAvg(games, currentStat);
+          const avgMin = getAvgMin(games);
           if (playerLines[key] === undefined) {
             playerLines[key] = Math.max(0.5, Math.floor(avg) + 0.5);
           }
           const line = playerLines[key];
-          const hits = player.games.filter(g => {
+          const hits = games.filter(g => {
             const v = getStatVal(g, currentStat);
             return direction === 'over' ? v > line : v < line;
           }).length;
-          const pct = Math.round((hits / player.games.length) * 100);
-          return { teamCode, player, favId, key, avg, line, hits, pct };
-        });
+          const pct = Math.round((hits / games.length) * 100);
+          return { teamCode, player, games, key, avg, avgMin, line, hits, pct };
+        })
+        .filter(Boolean);
 
       if (hotOnly || viewMode === 'top') list = list.filter(item => item.pct >= 80);
       list.sort((a, b) => b.pct - a.pct || b.avg - a.avg);
       if (viewMode === 'top') list = list.slice(0, 20);
 
-      document.getElementById('results-count').textContent = `${list.length} giocatori trovati`;
+      document.getElementById('results-count').textContent = `${list.length} giocatori (${windowSize === 10 ? 'Ultime 10' : 'Ultime 5'})`;
 
       if (!list.length) {
-        container.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-zinc-500 card-glass rounded-2xl">${viewMode === 'fav' ? 'La tua Multipla è vuota! Tocca la stellina ☆ su un giocatore per aggiungerlo.' : 'Nessun giocatore corrisponde al filtro attuale.'}</div>`;
+        container.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-zinc-500 card-glass rounded-2xl">Nessun giocatore trovato per questi filtri.</div>`;
         return;
       }
 
-      container.innerHTML = list.map(({ teamCode, player, favId, key, avg, line, hits, pct }) => {
-        const isFav = favorites.includes(favId);
+      container.innerHTML = list.map(({ teamCode, player, games, key, avg, avgMin, line, hits, pct }) => {
+        const slipId = `${teamCode}_${player.name}_${currentStat}_${direction}`;
+        const isSaved = slipPicks.some(sp => sp.id === slipId);
         const options = getLineOptions(avg);
         const fairOdds = pct > 0 ? `@${(100 / pct).toFixed(2)}` : '—';
         const userOdd = parseFloat(bookOdds[key]);
@@ -495,7 +615,7 @@
           const ev = ((userOdd * (pct / 100)) - 1) * 100;
           evBadge = ev > 0
             ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">+EV ${ev.toFixed(0)}%</span>`
-            : `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 border border-rose-500/40">NO VAL (${ev.toFixed(0)}%)</span>`;
+            : `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 border border-rose-500/40">NO VAL</span>`;
         }
 
         const badgeCls = pct >= 80
@@ -503,18 +623,21 @@
           : pct <= 20
             ? 'text-rose-400 bg-rose-500/10 border-rose-500/35'
             : 'text-[#f9e29c] bg-[#d4af37]/10 border-[#d4af37]/30';
-        const maxVal = Math.max(line * 1.25, ...player.games.map(g => getStatVal(g, currentStat)), 1);
-        const lineBottomPct = Math.min(92, Math.max(8, (line / maxVal) * 100));
+        const maxVal = Math.max(line * 1.25, ...games.map(g => getStatVal(g, currentStat)), 1);
+        const lineBottomPct = Math.min(92, Math.max(12, (line / maxVal) * 100));
         const sliderMin = Math.max(0.5, Math.floor(avg) - 4.5);
         const sliderMax = Math.ceil(avg) + 4.5;
+        const safeName = player.name.replace(/'/g, "\\'");
 
         return `
           <article class="card-glass rounded-2xl p-4 flex flex-col justify-between transition">
             <div>
               <div class="flex items-start justify-between gap-2 mb-3">
                 <div class="flex items-start gap-2 min-w-0">
-                  <button onclick="toggleFav('${favId}')" class="text-lg leading-none mt-0.5 shrink-0 ${isFav ? 'text-[#d4af37]' : 'text-zinc-600 hover:text-zinc-400'}">
-                    ${isFav ? '★' : '☆'}
+                  <button onclick="toggleSlipPick('${teamCode}','${safeName}','${currentStat}','${direction}',${line},'${bookOdds[key] || 0}')"
+                    class="text-lg leading-none mt-0.5 shrink-0 ${isSaved ? 'text-[#d4af37]' : 'text-zinc-600 hover:text-zinc-400'}"
+                    title="Salva nella Multipla">
+                    ${isSaved ? '★' : '☆'}
                   </button>
                   <div class="min-w-0">
                     <div class="flex items-center gap-1.5 flex-wrap">
@@ -524,15 +647,15 @@
                       ${injuryBadge(player.injury)}
                     </div>
                     <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-zinc-400 mt-0.5">
-                      <span>Media L5: <strong class="text-zinc-200">${avg.toFixed(1)}</strong></span>
-                      <span>•</span>
-                      <span>Equa: <strong class="text-[#f9e29c]">${fairOdds}</strong></span>
+                      <span>Media: <strong class="text-zinc-200">${avg.toFixed(1)}</strong></span>
+                      ${avgMin > 0 ? `<span>• <strong class="text-zinc-300">${avgMin.toFixed(0)}m</strong></span>` : ''}
+                      <span>• Equa: <strong class="text-[#f9e29c]">${fairOdds}</strong></span>
                       ${evBadge}
                     </div>
                   </div>
                 </div>
                 <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg border ${badgeCls} shrink-0">
-                  ${pct}% <span class="opacity-75 font-semibold">(${hits}/${player.games.length})</span>
+                  ${pct}% <span class="opacity-75 font-semibold">(${hits}/${games.length})</span>
                 </span>
               </div>
 
@@ -564,21 +687,22 @@
             </div>
 
             <div class="relative pt-3">
-              <div style="bottom: calc(${lineBottomPct}% + 22px)" class="absolute left-0 right-0 border-t border-dashed border-[#d4af37]/75 z-10 pointer-events-none flex justify-end">
+              <div style="bottom: calc(${lineBottomPct}% + 28px)" class="absolute left-0 right-0 border-t border-dashed border-[#d4af37]/75 z-10 pointer-events-none flex justify-end">
                 <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1 rounded -mt-2.5">${line}</span>
               </div>
-              <div class="grid grid-cols-5 gap-2 items-end h-28">
-                ${player.games.map(g => {
+              <div class="flex gap-1.5 items-end h-32 overflow-x-auto no-scrollbar">
+                ${games.map(g => {
                   const val = getStatVal(g, currentStat);
                   const isHit = direction === 'over' ? val > line : val < line;
                   const hPct = Math.max(8, Math.round((val / maxVal) * 100));
                   return `
-                    <div class="flex flex-col items-center justify-end h-full">
-                      <span class="text-xs font-extrabold mb-1 ${isHit ? 'text-emerald-400' : 'text-rose-400'}">${val}</span>
-                      <div style="height: ${hPct}%" class="w-full max-w-[36px] rounded-t-md transition-all duration-300 ${
+                    <div class="flex flex-col items-center justify-end h-full flex-1 min-w-[32px]">
+                      <span class="text-[11px] font-extrabold mb-1 ${isHit ? 'text-emerald-400' : 'text-rose-400'}">${val}</span>
+                      <div style="height: ${hPct}%" class="w-full max-w-[34px] rounded-t-md transition-all duration-300 ${
                         isHit ? 'bg-emerald-500/85' : 'bg-rose-500/80'
                       }"></div>
-                      <span class="text-[9px] text-zinc-500 mt-1.5 truncate w-full text-center">${g.opp}</span>
+                      <span class="text-[8px] text-zinc-400 mt-1 truncate w-full text-center leading-tight">${g.opp}</span>
+                      <span class="text-[8px] text-zinc-500 font-semibold leading-tight">${g.min ? g.min + 'm' : ''}</span>
                     </div>`;
                 }).join('')}
               </div>
@@ -606,7 +730,8 @@
         document.getElementById('last-update-mobile').textContent = 'Demo';
       });
 
-    saveFavs();
+    saveSlip();
+    updateFilterUI();
     updateDirectionUI();
     updateModeUI();
     renderStatSelectors();

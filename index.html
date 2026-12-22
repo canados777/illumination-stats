@@ -214,13 +214,19 @@
       <div id="stat-selector-desktop" class="grid grid-cols-4 gap-1"></div>
     </div>
 
+    <div class="flex items-center justify-between mb-1.5">
+      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold">Squadre NBA</p>
+      <button id="tonight-toggle-desktop" onclick="toggleTonightOnly()"
+        class="text-[9px] font-extrabold px-2 py-0.5 rounded-full border transition border-white/10 text-zinc-400">
+        🏀 Stanotte
+      </button>
+    </div>
     <div class="flex-1 overflow-y-auto no-scrollbar pr-1">
-      <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Squadre NBA</p>
       <div id="team-selector-desktop" class="space-y-1"></div>
     </div>
 
     <div class="pt-3 mt-3 border-t border-white/10 text-[11px] text-zinc-500 flex items-center justify-between">
-      <span>Dati L5</span>
+      <span id="range-badge-desktop">Dati L5</span>
       <span id="last-update-desktop" class="text-[#f9e29c] font-medium">Caricamento...</span>
     </div>
   </aside>
@@ -262,15 +268,20 @@
 
     <main class="max-w-5xl mx-auto px-3.5 lg:px-7 pt-3.5 space-y-3.5">
 
-      <!-- BARRA RICERCA GLOBALE -->
+      <!-- BARRA RICERCA GLOBALE + TOGGLE L5/L10 -->
       <div class="flex gap-2 items-center">
         <input id="search-player" type="text" placeholder="Cerca giocatore in tutta l'NBA..."
           oninput="renderMain()"
           class="flex-1 min-w-0 bg-zinc-900/90 border border-white/10 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-[#d4af37]/60" />
 
+        <div class="flex bg-zinc-900 p-1 rounded-xl border border-white/10 shrink-0">
+          <button id="range-5" onclick="setGameRange(5)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">L5</button>
+          <button id="range-10" onclick="setGameRange(10)" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">L10</button>
+        </div>
+
         <button onclick="toggleFiltersPanel()"
           class="px-3 py-2 rounded-xl text-xs font-bold border border-white/10 bg-zinc-900 text-zinc-200 hover:border-[#d4af37]/50 shrink-0">
-          ⚙️ Filtri
+          ⚙️
         </button>
       </div>
 
@@ -284,13 +295,19 @@
             <button id="split-away" onclick="setSplit('away')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition">Fuori</button>
           </div>
         </div>
-        <button id="hot-toggle" onclick="toggleHotOnly()"
-          class="py-1.5 px-3 rounded-xl text-[11px] font-bold border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40">
-          🔥 Solo Hot 80%+
-        </button>
+        <div class="flex items-center gap-2">
+          <button id="tonight-toggle-mobile" onclick="toggleTonightOnly()"
+            class="py-1.5 px-3 rounded-xl text-[11px] font-bold border transition bg-zinc-900 border-white/10 text-zinc-300">
+            🏀 Solo stanotte
+          </button>
+          <button id="hot-toggle" onclick="toggleHotOnly()"
+            class="py-1.5 px-3 rounded-xl text-[11px] font-bold border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40">
+            🔥 Hot 80%+
+          </button>
+        </div>
       </div>
 
-      <!-- AREA PRINCIPALE DINAMICA (CAMPO QUINTETTO + PANCHINARI / TOP / MULTIPLA / RICERCA) -->
+      <!-- AREA PRINCIPALE DINAMICA -->
       <section id="main-content" class="space-y-3.5"></section>
 
     </main>
@@ -390,7 +407,7 @@
       let arr = games;
       if (splitMode === 'home') arr = arr.filter(g => g.home === true || (g.opp && g.opp.startsWith('vs')));
       if (splitMode === 'away') arr = arr.filter(g => g.home === false || (g.opp && g.opp.startsWith('@')));
-      return arr.slice(0, 5);
+      return arr.slice(0, gameRange);
     }
 
     function getPosGroup(pos) {
@@ -410,7 +427,6 @@
       const sortedAll = [...allItems].sort((a, b) => b.avgMin - a.avgMin || b.avg - a.avg);
       const starterKeys = new Set(sortedAll.slice(0, 5).map(s => s.key));
 
-      // Panchinari sani (non infortunati e non già titolari / già assegnati)
       const candidates = sortedAll.filter(i =>
         !starterKeys.has(i.key) &&
         !i.player.injury &&
@@ -419,19 +435,13 @@
       );
 
       if (!candidates.length) return null;
-
-      // 1) Stesso ruolo esatto
       const exact = candidates.find(c => c.player.pos && c.player.pos === injuredPlayer.pos);
       if (exact) return exact;
-
-      // 2) Stesso reparto (Guardia/Ala/Centro)
       const grp = getPosGroup(injuredPlayer.pos);
       if (grp) {
         const sameGroup = candidates.find(c => getPosGroup(c.player.pos) === grp);
         if (sameGroup) return sameGroup;
       }
-
-      // 3) Miglior panchinaro sano per minutaggio
       return candidates[0];
     }
 
@@ -451,6 +461,8 @@
     let direction = 'over';
     let viewMode = 'team';
     let splitMode = 'all';
+    let gameRange = 5;
+    let tonightOnly = false;
     let hotOnly = false;
     let benchOpen = false;
     let expandedKey = null;
@@ -458,6 +470,43 @@
     let bookOdds = {};
     let stakeAmount = 10;
     let slipPicks = JSON.parse(localStorage.getItem('illum_slip_v2') || '[]');
+
+    function getVisibleTeamCodes() {
+      const all = Object.keys(NBA_DATA.teams);
+      if (!tonightOnly) return all;
+      const playing = all.filter(c => Boolean(NBA_DATA.teams[c].next_game));
+      return playing.length ? playing : all;
+    }
+
+    function toggleTonightOnly() {
+      tonightOnly = !tonightOnly;
+      const dBtn = document.getElementById('tonight-toggle-desktop');
+      const mBtn = document.getElementById('tonight-toggle-mobile');
+      if (dBtn) {
+        dBtn.className = tonightOnly
+          ? 'text-[9px] font-extrabold px-2 py-0.5 rounded-full border transition bg-[#d4af37] text-zinc-950 border-[#d4af37]'
+          : 'text-[9px] font-extrabold px-2 py-0.5 rounded-full border transition border-white/10 text-zinc-400';
+      }
+      if (mBtn) {
+        mBtn.className = tonightOnly
+          ? 'py-1.5 px-3 rounded-xl text-[11px] font-bold border transition bg-[#d4af37] text-zinc-950 border-[#d4af37]'
+          : 'py-1.5 px-3 rounded-xl text-[11px] font-bold border transition bg-zinc-900 border-white/10 text-zinc-300';
+      }
+      const visible = getVisibleTeamCodes();
+      if (visible.length && !visible.includes(currentTeam)) currentTeam = visible[0];
+      renderTeamSelectors();
+      renderMain();
+    }
+
+    function setGameRange(r) {
+      gameRange = r;
+      const on = 'px-2.5 py-1 rounded-lg text-[11px] font-bold bg-[#d4af37] text-zinc-950 transition';
+      const off = 'px-2.5 py-1 rounded-lg text-[11px] font-bold text-zinc-400 hover:text-zinc-200 transition';
+      document.getElementById('range-5').className = r === 5 ? on : off;
+      document.getElementById('range-10').className = r === 10 ? on : off;
+      document.getElementById('range-badge-desktop').textContent = `Dati L${r}`;
+      renderMain();
+    }
 
     function toggleFiltersPanel() {
       document.getElementById('filters-panel').classList.toggle('hidden');
@@ -609,27 +658,35 @@
     }
 
     function renderTeamSelectors() {
-      const codes = Object.keys(NBA_DATA.teams);
+      const codes = getVisibleTeamCodes();
       document.getElementById('team-selector-desktop').innerHTML = codes.map(code => {
         const active = viewMode === 'team' && code === currentTeam;
+        const ng = NBA_DATA.teams[code].next_game;
         return `
           <button onclick="selectTeam('${code}')"
             class="w-full text-left px-2.5 py-1.5 rounded-xl flex items-center gap-2 transition ${
               active ? 'bg-[#d4af37] text-zinc-950 font-bold' : 'text-zinc-300 hover:bg-zinc-900'
             }">
             ${logoHtml(code, 'w-5 h-5')}
-            <span class="text-xs font-bold tracking-wide shrink-0">${code}</span>
-            <span class="text-[11px] truncate ${active ? 'text-zinc-900/80' : 'text-zinc-500'}">${NBA_DATA.teams[code].name}</span>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center justify-between gap-1">
+                <span class="text-xs font-bold tracking-wide">${code}</span>
+                ${ng ? `<span class="text-[9px] font-bold ${active ? 'text-zinc-900' : 'text-emerald-400'}">●</span>` : ''}
+              </div>
+              <div class="text-[10px] truncate ${active ? 'text-zinc-900/80' : 'text-zinc-500'}">${ng || NBA_DATA.teams[code].name}</div>
+            </div>
           </button>`;
       }).join('');
 
       document.getElementById('team-selector-mobile').innerHTML = codes.map(code => {
         const active = viewMode === 'team' && code === currentTeam;
+        const ng = NBA_DATA.teams[code].next_game;
         return `
           <button onclick="selectTeam('${code}')"
-            class="flex flex-col items-center justify-center min-w-[46px] px-1.5 py-1.5 rounded-xl shrink-0 border transition ${
+            class="relative flex flex-col items-center justify-center min-w-[46px] px-1.5 py-1.5 rounded-xl shrink-0 border transition ${
               active ? 'bg-[#d4af37]/20 border-[#d4af37] shadow-[0_0_12px_rgba(212,175,55,0.25)]' : 'bg-zinc-900/90 border-white/10'
             }">
+            ${ng ? `<span class="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-emerald-400"></span>` : ''}
             ${logoHtml(code, 'w-7 h-7')}
             <span class="text-[8px] font-extrabold mt-0.5 ${active ? 'text-[#f9e29c]' : 'text-zinc-400'}">${code}</span>
           </button>`;
@@ -701,17 +758,21 @@
       const safeName = player.name.replace(/'/g, "\\'");
 
       const rep = replacement || (player.injury ? findReplacement(teamCode, player) : null);
+      const isHighImpact = rep && rep.avgMin >= 20;
       const repHtml = (player.injury && rep) ? `
-        <div class="bg-amber-500/10 border border-amber-500/35 rounded-xl px-3 py-2 flex items-center justify-between gap-2">
+        <div class="${isHighImpact ? 'bg-[#d4af37]/15 border-[#d4af37]/60' : 'bg-amber-500/10 border-amber-500/35'} border rounded-xl px-3 py-2 flex items-center justify-between gap-2">
           <div class="min-w-0">
-            <div class="text-[9px] uppercase tracking-wider font-extrabold text-amber-300">↪ Probabile sostituto (${player.injury})</div>
-            <div class="text-xs font-bold text-zinc-100 truncate">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="text-[9px] uppercase tracking-wider font-extrabold ${isHighImpact ? 'text-[#f9e29c]' : 'text-amber-300'}">↪ Probabile sostituto (${player.injury})</span>
+              ${isHighImpact ? `<span class="text-[8px] font-black px-1.5 py-0.5 rounded bg-[#d4af37] text-zinc-950">🔥 VALUE 20+ MIN</span>` : ''}
+            </div>
+            <div class="text-xs font-bold text-zinc-100 truncate mt-0.5">
               ${rep.player.name} <span class="text-zinc-400 font-normal">• ${rep.player.pos} • ${rep.avgMin.toFixed(0)}m • ${rep.avg.toFixed(1)} ${STAT_LABELS[currentStat].label}</span>
             </div>
           </div>
           <button onclick="jumpToReplacement('${teamCode}', '${rep.key.replace(/'/g, "\\'")}')"
             class="px-2.5 py-1 rounded-lg bg-[#d4af37] text-zinc-950 text-[10px] font-extrabold shrink-0 hover:brightness-110">
-            Vedi grafico →
+            Grafico →
           </button>
         </div>` : '';
 
@@ -726,7 +787,7 @@
                   ${injuryCross(player.injury, false)}
                 </div>
                 <div class="text-[11px] text-zinc-400">
-                  ${ROLE_FULL[player.pos] || player.pos} • Media <strong class="text-zinc-200">${avg.toFixed(1)}</strong>
+                  ${ROLE_FULL[player.pos] || player.pos} • Media L${games.length}: <strong class="text-zinc-200">${avg.toFixed(1)}</strong>
                   ${avgMin > 0 ? ` • <strong class="text-zinc-300">${avgMin.toFixed(0)}m</strong>` : ''}
                   • Equa: <strong class="text-[#f9e29c]">${fairOdds}</strong>
                 </div>
@@ -770,43 +831,45 @@
             </div>
           </div>
 
-          <div class="pt-1">
-            <div class="flex gap-2 mb-1">
-              ${games.map(g => {
-                const val = getStatVal(g, currentStat);
-                const isHit = direction === 'over' ? val > line : val < line;
-                return `<div class="flex-1 text-center text-xs font-extrabold ${isHit ? 'text-emerald-400' : 'text-rose-400'}">${val}</div>`;
-              }).join('')}
-            </div>
-            <div class="relative h-24 flex items-end gap-2 border-b border-white/10">
-              <div style="bottom: ${lineBottomPct}%" class="absolute left-0 right-0 border-t-2 border-dashed border-[#d4af37]/80 z-10 pointer-events-none flex justify-end">
-                <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1 rounded -mt-3">${line}</span>
+          <div class="pt-1 overflow-x-auto no-scrollbar">
+            <div class="min-w-[280px]">
+              <div class="flex gap-1.5 mb-1">
+                ${games.map(g => {
+                  const val = getStatVal(g, currentStat);
+                  const isHit = direction === 'over' ? val > line : val < line;
+                  return `<div class="flex-1 text-center text-[11px] font-extrabold ${isHit ? 'text-emerald-400' : 'text-rose-400'}">${val}</div>`;
+                }).join('')}
               </div>
-              ${games.map(g => {
-                const val = getStatVal(g, currentStat);
-                const isHit = direction === 'over' ? val > line : val < line;
-                const hPct = Math.max(6, Math.min(100, Math.round((val / maxVal) * 100)));
-                return `
-                  <div class="flex-1 flex justify-center h-full items-end">
-                    <div style="height: ${hPct}%" class="w-full max-w-[46px] rounded-t-md transition-all duration-300 ${
-                      isHit ? 'bg-emerald-500/85' : 'bg-rose-500/80'
-                    }"></div>
-                  </div>`;
-              }).join('')}
-            </div>
-            <div class="flex gap-2 mt-1.5">
-              ${games.map(g => `
-                <div class="flex-1 text-center leading-tight overflow-hidden">
-                  <div class="text-[9px] text-zinc-400 truncate">${g.opp}</div>
-                  <div class="text-[9px] text-zinc-500 font-semibold">${g.min ? g.min + 'm' : ''}</div>
-                </div>`).join('')}
+              <div class="relative h-24 flex items-end gap-1.5 border-b border-white/10">
+                <div style="bottom: ${lineBottomPct}%" class="absolute left-0 right-0 border-t-2 border-dashed border-[#d4af37]/80 z-10 pointer-events-none flex justify-end">
+                  <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1 rounded -mt-3">${line}</span>
+                </div>
+                ${games.map(g => {
+                  const val = getStatVal(g, currentStat);
+                  const isHit = direction === 'over' ? val > line : val < line;
+                  const hPct = Math.max(6, Math.min(100, Math.round((val / maxVal) * 100)));
+                  return `
+                    <div class="flex-1 flex justify-center h-full items-end">
+                      <div style="height: ${hPct}%" class="w-full max-w-[42px] rounded-t-md transition-all duration-300 ${
+                        isHit ? 'bg-emerald-500/85' : 'bg-rose-500/80'
+                      }"></div>
+                    </div>`;
+                }).join('')}
+              </div>
+              <div class="flex gap-1.5 mt-1.5">
+                ${games.map(g => `
+                  <div class="flex-1 text-center leading-tight overflow-hidden">
+                    <div class="text-[8px] text-zinc-400 truncate">${g.opp}</div>
+                    <div class="text-[8px] text-zinc-500 font-semibold">${g.min ? g.min + 'm' : ''}</div>
+                  </div>`).join('')}
+              </div>
             </div>
           </div>
         </div>`;
     }
 
     function courtPlayerToken(item, replacement = null) {
-      const { teamCode, player, key, avg, line, hits, pct } = item;
+      const { player, key, avg, line, hits, pct } = item;
       const isSelected = expandedKey === key;
       const ringCls = isSelected
         ? 'border-[#d4af37] ring-2 ring-[#d4af37]/40 bg-zinc-900'
@@ -818,6 +881,7 @@
       const pctColor = pct >= 80 ? 'text-emerald-400' : pct <= 20 ? 'text-rose-400' : 'text-[#f9e29c]';
       const lastName = player.name.split(' ').slice(-1)[0];
       const repLast = replacement ? replacement.player.name.split(' ').slice(-1)[0] : '';
+      const isHighImpact = replacement && replacement.avgMin >= 20;
       const dirLetter = direction === 'over' ? 'O' : 'U';
 
       return `
@@ -828,7 +892,7 @@
           <div class="text-xs sm:text-[13px] font-bold text-zinc-100 truncate mt-0.5">${lastName}</div>
           <div class="text-[10px] text-zinc-400 mt-0.5">${dirLetter} ${line} <span class="text-zinc-600">•</span> ${avg.toFixed(1)}</div>
           <div class="text-xs font-extrabold mt-0.5 ${pctColor}">${pct}% <span class="text-[10px] opacity-75">(${hits}/${item.games.length})</span></div>
-          ${repLast ? `<div class="text-[9px] font-bold text-amber-300 mt-1 truncate">↪ ${repLast}</div>` : ''}
+          ${repLast ? `<div class="text-[9px] font-extrabold mt-1 truncate ${isHighImpact ? 'text-[#f9e29c]' : 'text-amber-300'}">${isHighImpact ? '🔥 ' : ''}↪ ${repLast}</div>` : ''}
         </button>`;
     }
 
@@ -945,7 +1009,8 @@
 
       if (viewMode === 'top') {
         let list = [];
-        Object.entries(NBA_DATA.teams).forEach(([code, team]) => {
+        getVisibleTeamCodes().forEach(code => {
+          const team = NBA_DATA.teams[code];
           team.players.forEach(p => {
             const item = buildPlayerData(code, p);
             if (item && item.pct >= 80) list.push(item);
@@ -955,8 +1020,8 @@
         list = list.slice(0, 24);
         box.innerHTML = `
           <div class="card-glass rounded-2xl px-4 py-3 flex items-center justify-between">
-            <h2 class="text-sm font-bold text-[#f9e29c]">🔥 Top Picks NBA — ${STAT_LABELS[currentStat].full} (${direction.toUpperCase()})</h2>
-            <span class="text-[11px] text-emerald-400 font-bold">80%+ Hit</span>
+            <h2 class="text-sm font-bold text-[#f9e29c]">🔥 Top Picks ${tonightOnly ? 'Stanotte' : 'NBA'} — ${STAT_LABELS[currentStat].full} (${direction.toUpperCase()})</h2>
+            <span class="text-[11px] text-emerald-400 font-bold">L${gameRange} • 80%+</span>
           </div>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 items-start">
             ${list.map(compactRow).join('')}
@@ -974,7 +1039,6 @@
       let bench = allItems.filter(i => !starterKeys.has(i.key));
       if (hotOnly) bench = bench.filter(i => i.pct >= 80);
 
-      // Assegna un sostituto unico per ciascun titolare infortunato o day-to-day
       const usedRepKeys = new Set();
       const repMap = {};
       starters.forEach(s => {
@@ -990,15 +1054,18 @@
       const selectedStarter = starters.find(s => s.key === expandedKey);
 
       box.innerHTML = `
-        <div class="flex items-center justify-between px-1">
-          <div class="flex items-center gap-2">
+        <div class="flex items-center justify-between px-1 gap-2">
+          <div class="flex items-center gap-2 min-w-0">
             ${logoHtml(currentTeam, 'w-7 h-7')}
-            <div>
-              <h2 class="text-sm sm:text-base font-bold text-[#f9e29c] leading-none">${team.name}</h2>
-              <p class="text-[10px] text-zinc-400 mt-0.5">Tocca un titolare • ✚ = infortunio • ↪ = probabile sostituto</p>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h2 class="text-sm sm:text-base font-bold text-[#f9e29c] leading-none truncate">${team.name}</h2>
+                ${team.next_game ? `<span class="text-[10px] font-bold text-emerald-300 bg-emerald-500/15 border border-emerald-500/35 px-2 py-0.5 rounded-full shrink-0">${team.next_game}</span>` : ''}
+              </div>
+              <p class="text-[10px] text-zinc-400 mt-0.5">Tocca un titolare • ✚ = infortunio • 🔥↪ = sostituto 20+ min</p>
             </div>
           </div>
-          <span class="text-[10px] font-bold uppercase tracking-wider text-[#d4af37] bg-[#d4af37]/10 border border-[#d4af37]/25 px-2 py-0.5 rounded-full">L5</span>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-[#d4af37] bg-[#d4af37]/10 border border-[#d4af37]/25 px-2 py-0.5 rounded-full shrink-0">L${gameRange}</span>
         </div>
 
         <div class="court-bg rounded-3xl p-4 sm:p-6 relative overflow-hidden space-y-5">
@@ -1054,6 +1121,7 @@
       });
 
     saveSlip();
+    setGameRange(5);
     updateFilterUI();
     updateDirectionUI();
     updateModeUI();

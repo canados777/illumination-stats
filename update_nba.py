@@ -1,167 +1,189 @@
-import json
 import datetime
+import json
+import time
 import urllib.request
-import urllib.error
+from concurrent.futures import ThreadPoolExecutor
 
-HEADERS = {"User-Agent": "Mozilla/5.0"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+}
+
+SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
+TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams"
+ROSTER_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}/roster"
+GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{athlete_id}/gamelog"
+
 
 def fetch_json(url):
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=15) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
-# 1. Recupera le partite di oggi (orario USA/ET) dal calendario ESPN
+
 def get_today_matchups():
+    """Restituisce solo le partite in programma stanotte con orario italiano."""
     matchups = {}
+    now = datetime.datetime.utcnow()
+    # Solo la data di oggi (turno NBA di stanotte in ora italiana)
+    date_str = now.strftime("%Y%m%d")
+
     try:
-        # Controlla oggi e domani (per coprire la notte italiana)
-        now = datetime.datetime.utcnow()
-        dates = [now.strftime("%Y%m%d"), (now + datetime.timedelta(days=1)).strftime("%Y%m%d")]
-        for d in dates:
-            url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d}"
-            data = fetch_json(url)
-            for ev in data.get("events", []):
-                comp = ev.get("competitions", [{}])[0]
-                competitors = comp.get("competitors", [])
-                if len(competitors) < 2:
-                    continue
-                t_iso = ev.get("date", "")
-                time_label = ""
-                if t_iso:
-                    try:
-                        dt = datetime.datetime.fromisoformat(t_iso.replace("Z", "+00:00"))
-                        # Converte approssimativamente in ora italiana (CET +1)
-                        dt_it = dt + datetime.timedelta(hours=1)
-                        time_label = dt_it.strftime("%H:%M")
-                    except Exception:
-                        pass
-                home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
-                away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
-                h_abbr = home["team"]["abbreviation"]
-                a_abbr = away["team"]["abbreviation"]
-                if h_abbr not in matchups:
-                    matchups[h_abbr] = f"vs {a_abbr}" + (f" • {time_label}" if time_label else "")
-                if a_abbr not in matchups:
-                    matchups[a_abbr] = f"@ {h_abbr}" + (f" • {time_label}" if time_label else "")
+        data = fetch_json(f"{SCOREBOARD_URL}?dates={date_str}")
+        for event in data.get("events", []):
+            ev_date_str = event.get("date", "")
+            time_it = ""
+            if ev_date_str:
+                dt_utc = datetime.datetime.strptime(ev_date_str[:16], "%Y-%m-%dT%H:%M")
+                dt_it = dt_utc + datetime.timedelta(hours=1)
+                time_it = dt_it.strftime("%H:%M")
+
+            comps = event.get("competitions", [])
+            if not comps:
+                continue
+            competitors = comps[0].get("competitors", [])
+            if len(competitors) != 2:
+                continue
+
+            home = next((c for c in competitors if c.get("homeAway") == "home"), None)
+            away = next((c for c in competitors if c.get("homeAway") == "away"), None)
+            if not home or not away:
+                continue
+
+            h_abbr = home["team"]["abbreviation"]
+            a_abbr = away["team"]["abbreviation"]
+
+            suffix = f" • {time_it}" if time_it else ""
+            matchups[h_abbr] = f"vs {a_abbr}{suffix}"
+            matchups[a_abbr] = f"@ {h_abbr}{suffix}"
     except Exception as e:
-        print("Avviso scoreboard:", e)
+        print(f"Errore scoreboard: {e}")
+
     return matchups
 
-# 2. Recupera tutte le squadre NBA
-def main():
-    matchups = get_today_matchups()
-    teams_url = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams"
-    teams_data = fetch_json(teams_url)
-    teams_list = teams_data["sports"][0]["leagues"][0]["teams"]
 
-    output = {
-        "updated": datetime.datetime.now().strftime("%d/%m %H:%M"),
-        "teams": {}
+def get_player_gamelog(athlete_id):
+    """Scarica le ultime 10 partite del giocatore."""
+    try:
+        data = fetch_json(GAMELOG_URL.format(athlete_id=athlete_id))
+        events = data.get("events", {})
+        labels = data.get("labels", [])
+
+        idx_min = labels.index("MIN") if "MIN" in labels else -1
+        idx_pts = labels.index("PTS") if "PTS" in labels else -1
+        idx_reb = labels.index("REB") if "REB" in labels else -1
+        idx_ast = labels.index("AST") if "AST" in labels else -1
+        idx_3pt = labels.index("3PT") if "3PT" in labels else -1
+
+        games = []
+        for st in data.get("seasonTypes", []):
+            for cat in st.get("categories", []):
+                if cat.get("type") != "event":
+                    continue
+                for ev in cat.get("events", []):
+                    ev_id = ev.get("eventId")
+                    stats = ev.get("stats", [])
+                    if not stats or ev_id not in events:
+                        continue
+
+                    ev_info = events[ev_id]
+                    at_vs = ev_info.get("atVs", "vs")
+                    opp_abbr = ev_info.get("opponent", {}).get("abbreviation", "")
+                    is_home = at_vs == "vs"
+
+                    def safe_int(idx):
+                        if idx < 0 or idx >= len(stats):
+                            return 0
+                        val = str(stats[idx]).split("-")[0]
+                        try:
+                            return int(float(val))
+                        except ValueError:
+                            return 0
+
+                    games.append({
+                        "opp": f"{at_vs} {opp_abbr}",
+                        "home": is_home,
+                        "min": safe_int(idx_min),
+                        "pts": safe_int(idx_pts),
+                        "reb": safe_int(idx_reb),
+                        "ast": safe_int(idx_ast),
+                        "fg3m": safe_int(idx_3pt),
+                    })
+                    if len(games) >= 10:
+                        return games
+        return games
+    except Exception:
+        return []
+
+
+def process_player(athlete):
+    athlete_id = athlete.get("id")
+    name = athlete.get("displayName", "")
+    pos = athlete.get("position", {}).get("abbreviation", "F")
+    if pos in ("PG", "SG"):
+        pos = "G"
+    elif pos in ("SF", "PF"):
+        pos = "F"
+
+    injuries = athlete.get("injuries", [])
+    injury_status = injuries[0].get("status", "") if injuries else ""
+
+    games = get_player_gamelog(athlete_id)
+    if not games:
+        return None
+
+    return {
+        "name": name,
+        "pos": pos,
+        "injury": injury_status,
+        "games": games,
     }
 
-    for item in teams_list:
-        t = item["team"]
+
+def main():
+    matchups = get_today_matchups()
+    teams_data = fetch_json(TEAMS_URL)
+    raw_teams = teams_data["sports"][0]["leagues"][0]["teams"]
+
+    output = {
+        "updated": (datetime.datetime.utcnow() + datetime.timedelta(hours=1)).strftime("%d/%m %H:%M"),
+        "teams": {},
+    }
+
+    for entry in raw_teams:
+        t = entry["team"]
         t_id = t["id"]
         abbr = t["abbreviation"]
         name = t["displayName"]
-        print(f"Elaborazione {abbr}...")
+        print(f"Aggiorno {abbr} ({name})...")
 
-        # Roster + Infortuni
-        roster_url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{t_id}/roster"
         try:
-            r_data = fetch_json(roster_url)
-        except Exception:
-            continue
+            roster = fetch_json(ROSTER_URL.format(team_id=t_id))
+            athletes = []
+            for group in roster.get("athletes", []):
+                if "items" in group:
+                    athletes.extend(group["items"])
+                else:
+                    athletes.append(group)
 
-        athletes = r_data.get("athletes", [])
-        players_out = []
+            with ThreadPoolExecutor(max_workers=6) as ex:
+                players = [p for p in ex.map(process_player, athletes) if p is not None]
 
-        for a in athletes:
-            p_id = a.get("id")
-            p_name = a.get("displayName", "")
-            pos = a.get("position", {}).get("abbreviation", "G")
-            injuries = a.get("injuries", [])
-            injury_status = injuries[0].get("status", "") if injuries else ""
+            players.sort(key=lambda x: x["name"])
+            output["teams"][abbr] = {
+                "name": name,
+                "next_game": matchups.get(abbr, ""),
+                "players": players,
+            }
+        except Exception as e:
+            print(f"Errore su {abbr}: {e}")
 
-            # Ultime 10 partite (gamelog)
-            games = []
-            try:
-                gl_url = f"https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{p_id}/gamelog"
-                gl_data = fetch_json(gl_url)
-                names = gl_data.get("names", [])
-                events_meta = gl_data.get("events", {})
-
-                def idx(col):
-                    return names.index(col) if col in names else -1
-
-                i_min = idx("minutes")
-                i_pts = idx("points")
-                i_reb = idx("totalRebounds")
-                i_ast = idx("assists")
-                i_3pt = idx("threePointFieldGoalsMade-threePointFieldGoalsAttempted")
-
-                for st in gl_data.get("seasonTypes", []):
-                    for cat in st.get("categories", []):
-                        for ev in cat.get("events", []):
-                            ev_id = ev.get("eventId")
-                            stats = ev.get("stats", [])
-                            if not stats:
-                                continue
-                            meta = events_meta.get(ev_id, {})
-                            at_vs = meta.get("atVs", "")
-                            opp_abbr = meta.get("opponent", {}).get("abbreviation", "")
-                            opp_str = f"{at_vs} {opp_abbr}".strip()
-                            is_home = (at_vs == "vs")
-
-                            min_val = 0
-                            if i_min >= 0 and i_min < len(stats):
-                                m_raw = str(stats[i_min]).split(":")[0]
-                                min_val = int(m_raw) if m_raw.isdigit() else 0
-
-                            pts_val = int(stats[i_pts]) if i_pts >= 0 and i_pts < len(stats) and str(stats[i_pts]).isdigit() else 0
-                            reb_val = int(stats[i_reb]) if i_reb >= 0 and i_reb < len(stats) and str(stats[i_reb]).isdigit() else 0
-                            ast_val = int(stats[i_ast]) if i_ast >= 0 and i_ast < len(stats) and str(stats[i_ast]).isdigit() else 0
-
-                            fg3m = 0
-                            if i_3pt >= 0 and i_3pt < len(stats):
-                                fg3m_raw = str(stats[i_3pt]).split("-")[0]
-                                fg3m = int(fg3m_raw) if fg3m_raw.isdigit() else 0
-
-                            games.append({
-                                "opp": opp_str,
-                                "home": is_home,
-                                "min": min_val,
-                                "pts": pts_val,
-                                "reb": reb_val,
-                                "ast": ast_val,
-                                "fg3m": fg3m
-                            })
-                            if len(games) >= 10:
-                                break
-                        if len(games) >= 10:
-                            break
-                    if len(games) >= 10:
-                        break
-            except Exception:
-                pass
-
-            if games:
-                players_out.append({
-                    "name": p_name,
-                    "pos": pos,
-                    "injury": injury_status,
-                    "games": games[:10]
-                })
-
-        output["teams"][abbr] = {
-            "name": name,
-            "next_game": matchups.get(abbr, ""),
-            "players": players_out
-        }
+        time.sleep(0.2)
 
     with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
-    print("Fatto! data.json aggiornato con L10 e Matchup.")
+        json.dump(output, f, indent=2, ensure_ascii=False)
+
+    print("data.json aggiornato con successo!")
+
 
 if __name__ == "__main__":
     main()

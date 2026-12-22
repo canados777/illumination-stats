@@ -1,5 +1,5 @@
 {
-  "updated": "22/12/2026 08:40",
+  "updated": "22/12/2026 14:50",
   "teams": {
     "ATL": {
       "name": "Atlanta Hawks",
@@ -10280,39 +10280,11 @@
           "pos": "G",
           "games": [
             {
-              "opp": "vs DET",
-              "pts": 8,
-              "fg3m": 2,
-              "reb": 1,
-              "ast": 4
-            },
-            {
-              "opp": "vs PHI",
-              "pts": 0,
-              "fg3m": 0,
-              "reb": 4,
-              "ast": 3
-            },
-            {
-              "opp": "@ BKN",
-              "pts": 4,
-              "fg3m": 0,
-              "reb": 3,
-              "ast": 6
-            },
-            {
-              "opp": "vs MIN",
-              "pts": 9,
-              "fg3m": 1,
-              "reb": 2,
-              "ast": 4
-            },
-            {
-              "opp": "@ CLE",
+              "opp": "@ SA",
               "pts": 2,
               "fg3m": 0,
               "reb": 0,
-              "ast": 5
+              "ast": 1
             }
           ]
         },

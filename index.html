@@ -23,12 +23,9 @@
       background: linear-gradient(180deg, rgba(24,24,28,0.9) 0%, rgba(13,13,17,0.95) 100%);
       border: 1px solid rgba(255,255,255,0.08);
     }
-    .card-glass:hover {
-      border-color: rgba(212,175,55,0.35);
-    }
+    .card-glass:hover { border-color: rgba(212,175,55,0.35); }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
     input[type=range].gold-slider {
       -webkit-appearance: none;
       width: 100%;
@@ -51,9 +48,8 @@
 </head>
 <body class="min-h-screen flex flex-col lg:flex-row">
 
-  <!-- ===================== SIDEBAR PC ===================== -->
+  <!-- SIDEBAR PC -->
   <aside class="hidden lg:flex lg:flex-col lg:w-72 lg:h-screen lg:sticky lg:top-0 border-r border-white/10 bg-[#0b0b0e] p-5 shrink-0">
-    <!-- Logo -->
     <div class="flex items-center gap-3 mb-6">
       <svg class="w-9 h-9 text-[#d4af37] shrink-0" viewBox="0 0 64 64" fill="none">
         <path d="M32 7L57 53H7L32 7Z" stroke="currentColor" stroke-width="2.5" fill="rgba(212,175,55,0.09)"/>
@@ -66,19 +62,19 @@
       </div>
     </div>
 
-    <!-- Modalità Vista -->
-    <div class="grid grid-cols-2 gap-1.5 mb-5">
+    <div class="space-y-1.5 mb-5">
       <button id="mode-top-desktop" onclick="setViewMode('top')"
-        class="py-2 px-2 rounded-xl text-[11px] font-bold border transition bg-zinc-900 border-white/10 text-zinc-300">
-        🔥 Top Picks
+        class="w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition bg-zinc-900 border-white/10 text-zinc-200 flex items-center justify-between">
+        <span>🔥 Top Picks NBA</span>
+        <span class="text-[10px] opacity-70">80%+</span>
       </button>
       <button id="mode-fav-desktop" onclick="setViewMode('fav')"
-        class="py-2 px-2 rounded-xl text-[11px] font-bold border transition bg-zinc-900 border-white/10 text-zinc-300">
-        ⭐ Schedina (<span id="fav-count-desktop">0</span>)
+        class="w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition bg-zinc-900 border-white/10 text-[#f9e29c] flex items-center justify-between">
+        <span>🎫 La mia Multipla</span>
+        <span id="fav-count-desktop" class="px-2 py-0.5 rounded-full bg-[#d4af37] text-zinc-950 text-[10px] font-extrabold">0</span>
       </button>
     </div>
 
-    <!-- Switch Over / Under -->
     <div class="mb-5">
       <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Direzione</p>
       <div class="grid grid-cols-2 gap-1.5 bg-zinc-950 p-1 rounded-xl border border-white/10">
@@ -87,13 +83,11 @@
       </div>
     </div>
 
-    <!-- Categorie Desktop -->
     <div class="mb-5">
       <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-1.5">Mercato</p>
       <div id="stat-selector-desktop" class="grid grid-cols-3 gap-1.5"></div>
     </div>
 
-    <!-- Lista Squadre Desktop -->
     <div class="flex-1 overflow-y-auto no-scrollbar pr-1">
       <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 font-semibold mb-2">Squadre NBA</p>
       <div id="team-selector-desktop" class="space-y-1"></div>
@@ -105,7 +99,7 @@
     </div>
   </aside>
 
-  <!-- ===================== AREA PRINCIPALE ===================== -->
+  <!-- AREA PRINCIPALE -->
   <div class="flex-1 min-w-0 pb-24 lg:pb-12">
 
     <!-- HEADER MOBILE -->
@@ -129,15 +123,14 @@
         </div>
       </div>
 
-      <!-- Mode pills + squadre mobile -->
       <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5 items-center">
         <button id="mode-top-mobile" onclick="setViewMode('top')"
           class="px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-zinc-200">
           🔥 Top
         </button>
         <button id="mode-fav-mobile" onclick="setViewMode('fav')"
-          class="px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-zinc-200">
-          ⭐ <span id="fav-count-mobile">0</span>
+          class="px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition bg-zinc-900 border-white/10 text-[#f9e29c]">
+          🎫 Multipla (<span id="fav-count-mobile">0</span>)
         </button>
         <div id="team-selector-mobile" class="flex gap-1.5 shrink-0"></div>
       </div>
@@ -145,7 +138,6 @@
 
     <main class="max-w-5xl mx-auto px-4 lg:px-8 pt-5 space-y-4">
 
-      <!-- BARRA RICERCA -->
       <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
         <input id="search-player" type="text" placeholder="Cerca giocatore..."
           oninput="renderPlayers()"
@@ -156,16 +148,14 @@
         </button>
       </div>
 
-      <!-- QUINTETTO / BANNER VISTA -->
+      <!-- QUINTETTO / BANNER / MULTIPLA -->
       <section id="lineup-box" class="card-glass rounded-2xl p-4"></section>
 
-      <!-- CONTEGGIO -->
       <div class="flex items-center justify-between text-xs text-zinc-400 px-1">
         <span id="results-count">0 giocatori</span>
-        <span class="text-[11px] text-zinc-500">Inserisci la quota del tuo bookmaker per vedere +EV</span>
+        <span class="text-[11px] text-zinc-500">Tocca ☆ per aggiungere alla Multipla</span>
       </div>
 
-      <!-- GRIGLIA GIOCATORI -->
       <section id="players-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></section>
 
     </main>
@@ -194,43 +184,32 @@
       GSW: 'gs', NOP: 'no', NYK: 'ny', SAS: 'sa', UTA: 'utah', WAS: 'wsh'
     };
 
-    function getTeamLogo(code) {
+    function logoHtml(code, size = 'w-5 h-5') {
       const slug = ESPN_LOGO_MAP[code] || code.toLowerCase();
-      return `https://a.espncdn.com/i/teamlogos/nba/500/${slug}.png`;
+      const url = `https://a.espncdn.com/i/teamlogos/nba/500/${slug}.png`;
+      return `<img src="${url}" alt="${code}" class="${size} object-contain shrink-0 rounded-sm"
+        onerror="this.outerHTML='<span class=\\'inline-flex items-center justify-center ${size} rounded bg-[#d4af37]/20 text-[#f9e29c] text-[8px] font-extrabold shrink-0\\'>${code.slice(0,2)}</span>'" />`;
+    }
+
+    function injuryBadge(status) {
+      if (!status) return '';
+      const s = status.toLowerCase();
+      if (s.includes('out')) {
+        return `<span class="text-[9px] font-extrabold px-1.5 py-0.5 rounded bg-rose-500/20 text-rose-300 border border-rose-500/40 shrink-0">🚑 OUT</span>`;
+      }
+      return `<span class="text-[9px] font-extrabold px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 shrink-0">⚠️ ${status.toUpperCase()}</span>`;
     }
 
     function getStatVal(game, stat) {
-      if (stat === 'pra') {
-        return (game.pts || 0) + (game.reb || 0) + (game.ast || 0);
-      }
+      if (stat === 'pra') return (game.pts || 0) + (game.reb || 0) + (game.ast || 0);
       return game[stat] || 0;
     }
 
-    let NBA_DATA = {
-      updated: "Demo",
-      teams: {
-        LAL: {
-          name: "Los Angeles Lakers",
-          players: [
-            {
-              name: "LeBron James", pos: "F",
-              games: [
-                { opp: "vs DEN", pts: 28, fg3m: 3, reb: 8, ast: 10 },
-                { opp: "@ PHX", pts: 24, fg3m: 2, reb: 7, ast: 9 },
-                { opp: "vs GSW", pts: 31, fg3m: 4, reb: 9, ast: 8 },
-                { opp: "@ SAC", pts: 22, fg3m: 1, reb: 6, ast: 11 },
-                { opp: "vs DAL", pts: 29, fg3m: 3, reb: 8, ast: 7 }
-              ]
-            }
-          ]
-        }
-      }
-    };
-
-    let currentTeam = Object.keys(NBA_DATA.teams)[0];
+    let NBA_DATA = { updated: "Demo", teams: {} };
+    let currentTeam = '';
     let currentStat = 'pts';
-    let direction = 'over'; // 'over' | 'under'
-    let viewMode = 'team';  // 'team' | 'top' | 'fav'
+    let direction = 'over';
+    let viewMode = 'team';
     let hotOnly = false;
     let playerLines = {};
     let bookOdds = {};
@@ -243,12 +222,17 @@
     }
 
     function toggleFav(favId) {
-      if (favorites.includes(favId)) {
-        favorites = favorites.filter(id => id !== favId);
-      } else {
-        favorites.push(favId);
-      }
+      if (favorites.includes(favId)) favorites = favorites.filter(id => id !== favId);
+      else favorites.push(favId);
       saveFavs();
+      renderLineup();
+      renderPlayers();
+    }
+
+    function clearFavs() {
+      favorites = [];
+      saveFavs();
+      renderLineup();
       renderPlayers();
     }
 
@@ -263,24 +247,22 @@
       return [...new Set([Math.max(0.5, base - step), base, base + step])];
     }
 
-    function getFairOdds(pct) {
-      if (pct <= 0) return '—';
-      return (100 / pct).toFixed(2);
-    }
-
     function setLine(key, val) {
       playerLines[key] = Math.max(0.5, Number(Number(val).toFixed(1)));
+      renderLineup();
       renderPlayers();
     }
 
     function setBookOdds(key, val) {
       bookOdds[key] = val;
+      renderLineup();
       renderPlayers();
     }
 
     function setDirection(dir) {
       direction = dir;
       updateDirectionUI();
+      renderLineup();
       renderPlayers();
     }
 
@@ -305,44 +287,36 @@
     function selectStat(stat) {
       currentStat = stat;
       renderStatSelectors();
+      renderLineup();
       renderPlayers();
     }
 
     function toggleHotOnly() {
       hotOnly = !hotOnly;
       const btn = document.getElementById('hot-toggle');
-      if (hotOnly) {
-        btn.className = 'py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-emerald-500/15 border-emerald-500/50 text-emerald-300';
-      } else {
-        btn.className = 'py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40';
-      }
+      btn.className = hotOnly
+        ? 'py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-emerald-500/15 border-emerald-500/50 text-emerald-300'
+        : 'py-2.5 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 border transition bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40';
       renderPlayers();
     }
 
     function updateDirectionUI() {
-      const overD = document.getElementById('dir-over-desktop');
-      const underD = document.getElementById('dir-under-desktop');
-      const overM = document.getElementById('dir-over-mobile');
-      const underM = document.getElementById('dir-under-mobile');
-
       const activeOver = 'bg-emerald-500 text-zinc-950 font-bold';
       const activeUnder = 'bg-rose-500 text-white font-bold';
       const inactive = 'text-zinc-400 hover:text-zinc-200';
-
-      overD.className = `py-1.5 rounded-lg text-xs font-bold transition ${direction === 'over' ? activeOver : inactive}`;
-      underD.className = `py-1.5 rounded-lg text-xs font-bold transition ${direction === 'under' ? activeUnder : inactive}`;
-      overM.className = `px-2 py-1 rounded-md text-[10px] font-bold transition ${direction === 'over' ? activeOver : 'bg-zinc-900 text-zinc-400'}`;
-      underM.className = `px-2 py-1 rounded-md text-[10px] font-bold transition ${direction === 'under' ? activeUnder : 'bg-zinc-900 text-zinc-400'}`;
+      document.getElementById('dir-over-desktop').className = `py-1.5 rounded-lg text-xs font-bold transition ${direction === 'over' ? activeOver : inactive}`;
+      document.getElementById('dir-under-desktop').className = `py-1.5 rounded-lg text-xs font-bold transition ${direction === 'under' ? activeUnder : inactive}`;
+      document.getElementById('dir-over-mobile').className = `px-2 py-1 rounded-md text-[10px] font-bold transition ${direction === 'over' ? activeOver : 'bg-zinc-900 text-zinc-400'}`;
+      document.getElementById('dir-under-mobile').className = `px-2 py-1 rounded-md text-[10px] font-bold transition ${direction === 'under' ? activeUnder : 'bg-zinc-900 text-zinc-400'}`;
     }
 
     function updateModeUI() {
       const topActive = viewMode === 'top';
       const favActive = viewMode === 'fav';
       const activeCls = 'bg-[#d4af37] text-zinc-950 border-[#d4af37]';
-      const inactiveCls = 'bg-zinc-900 border-white/10 text-zinc-300 hover:border-[#d4af37]/40';
-
-      document.getElementById('mode-top-desktop').className = `py-2 px-2 rounded-xl text-[11px] font-bold border transition ${topActive ? activeCls : inactiveCls}`;
-      document.getElementById('mode-fav-desktop').className = `py-2 px-2 rounded-xl text-[11px] font-bold border transition ${favActive ? activeCls : inactiveCls}`;
+      const inactiveCls = 'bg-zinc-900 border-white/10 text-zinc-200 hover:border-[#d4af37]/40';
+      document.getElementById('mode-top-desktop').className = `w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-between ${topActive ? activeCls : inactiveCls}`;
+      document.getElementById('mode-fav-desktop').className = `w-full py-2.5 px-3 rounded-xl text-xs font-bold border transition flex items-center justify-between ${favActive ? activeCls : inactiveCls}`;
       document.getElementById('mode-top-mobile').className = `px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition ${topActive ? activeCls : inactiveCls}`;
       document.getElementById('mode-fav-mobile').className = `px-3 py-1.5 rounded-lg text-[11px] font-bold shrink-0 border transition ${favActive ? activeCls : inactiveCls}`;
     }
@@ -351,17 +325,14 @@
       const codes = Object.keys(NBA_DATA.teams);
       document.getElementById('team-selector-desktop').innerHTML = codes.map(code => {
         const active = viewMode === 'team' && code === currentTeam;
-        const name = NBA_DATA.teams[code].name;
         return `
           <button onclick="selectTeam('${code}')"
             class="w-full text-left px-2.5 py-2 rounded-xl flex items-center gap-2.5 transition ${
-              active
-                ? 'bg-[#d4af37] text-zinc-950 font-bold shadow-[0_0_15px_rgba(212,175,55,0.2)]'
-                : 'text-zinc-300 hover:bg-zinc-900'
+              active ? 'bg-[#d4af37] text-zinc-950 font-bold' : 'text-zinc-300 hover:bg-zinc-900'
             }">
-            <img src="${getTeamLogo(code)}" alt="${code}" class="w-5 h-5 object-contain shrink-0" onerror="this.style.display='none'" />
+            ${logoHtml(code, 'w-5 h-5')}
             <span class="text-xs font-bold tracking-wide shrink-0">${code}</span>
-            <span class="text-[11px] truncate ${active ? 'text-zinc-900/80' : 'text-zinc-500'}">${name}</span>
+            <span class="text-[11px] truncate ${active ? 'text-zinc-900/80' : 'text-zinc-500'}">${NBA_DATA.teams[code].name}</span>
           </button>`;
       }).join('');
 
@@ -370,11 +341,9 @@
         return `
           <button onclick="selectTeam('${code}')"
             class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold tracking-wider shrink-0 flex items-center gap-1.5 transition ${
-              active
-                ? 'bg-[#d4af37] text-zinc-950'
-                : 'bg-zinc-900 text-zinc-300 border border-white/10'
+              active ? 'bg-[#d4af37] text-zinc-950' : 'bg-zinc-900 text-zinc-300 border border-white/10'
             }">
-            <img src="${getTeamLogo(code)}" alt="${code}" class="w-4 h-4 object-contain" onerror="this.style.display='none'" />
+            ${logoHtml(code, 'w-4 h-4')}
             <span>${code}</span>
           </button>`;
       }).join('');
@@ -386,9 +355,7 @@
         return `
           <button onclick="selectStat('${k}')"
             class="py-2 px-1 rounded-xl text-[10px] font-semibold flex flex-col items-center gap-0.5 border transition ${
-              active
-                ? 'bg-[#d4af37]/15 text-[#f9e29c] border-[#d4af37]/70'
-                : 'bg-zinc-900 text-zinc-400 border-white/10 hover:text-zinc-200'
+              active ? 'bg-[#d4af37]/15 text-[#f9e29c] border-[#d4af37]/70' : 'bg-zinc-900 text-zinc-400 border-white/10 hover:text-zinc-200'
             }">
             <span class="text-sm leading-none">${info.icon}</span>
             <span>${info.label}</span>
@@ -412,21 +379,30 @@
       const box = document.getElementById('lineup-box');
       if (viewMode === 'top') {
         box.innerHTML = `
-          <div class="flex items-center justify-between">
-            <div>
-              <h2 class="text-base font-bold text-[#f9e29c]">🔥 Top Picks NBA — ${STAT_LABELS[currentStat].label} (${direction.toUpperCase()})</h2>
-              <p class="text-xs text-zinc-400 mt-0.5">I migliori giocatori di tutte le 30 squadre ordinati per Hit Rate L5</p>
-            </div>
+          <div>
+            <h2 class="text-base font-bold text-[#f9e29c]">🔥 Top Picks NBA — ${STAT_LABELS[currentStat].label} (${direction.toUpperCase()})</h2>
+            <p class="text-xs text-zinc-400 mt-0.5">I migliori giocatori di tutte le 30 squadre con Hit Rate ≥ 80%</p>
           </div>`;
         return;
       }
       if (viewMode === 'fav') {
+        let totalQuota = 1;
+        let hasOdds = false;
+        favorites.forEach(favId => {
+          const [code, name] = favId.split('_');
+          const key = `${code}_${name}_${currentStat}`;
+          const o = parseFloat(bookOdds[key]);
+          if (!isNaN(o) && o > 1) { totalQuota *= o; hasOdds = true; }
+        });
         box.innerHTML = `
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
             <div>
-              <h2 class="text-base font-bold text-[#f9e29c]">⭐ La tua Schedina</h2>
-              <p class="text-xs text-zinc-400 mt-0.5">I giocatori che hai salvato con la stellina per tenerli d'occhio</p>
+              <h2 class="text-base font-bold text-[#f9e29c]">🎫 La mia Multipla (${favorites.length})</h2>
+              <p class="text-xs text-zinc-400 mt-0.5">
+                ${hasOdds ? `Quota totale stimata: <strong class="text-emerald-400 text-sm">@${totalQuota.toFixed(2)}</strong>` : 'Inserisci la quota nei box qui sotto per calcolare la quota totale!'}
+              </p>
             </div>
+            ${favorites.length ? `<button onclick="clearFavs()" class="text-[11px] font-bold px-3 py-1.5 rounded-lg bg-rose-500/15 text-rose-300 border border-rose-500/30 hover:bg-rose-500/25">Svuota</button>` : ''}
           </div>`;
         return;
       }
@@ -440,7 +416,7 @@
       box.innerHTML = `
         <div class="flex items-center justify-between mb-3">
           <div class="flex items-center gap-2.5">
-            <img src="${getTeamLogo(currentTeam)}" alt="${currentTeam}" class="w-8 h-8 object-contain" onerror="this.style.display='none'" />
+            ${logoHtml(currentTeam, 'w-8 h-8')}
             <div>
               <h2 class="text-sm sm:text-base font-bold text-[#f9e29c]">${team.name}</h2>
               <p class="text-[11px] text-zinc-400">Quintetto probabile (Top 5 PPG L5)</p>
@@ -450,8 +426,11 @@
         </div>
         <div class="flex sm:grid sm:grid-cols-5 gap-2 overflow-x-auto no-scrollbar pb-0.5">
           ${starters.map(p => `
-            <div class="min-w-[110px] sm:min-w-0 bg-zinc-950/80 border border-white/10 rounded-xl p-2.5 text-center shrink-0">
-              <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#d4af37]/15 text-[#f9e29c]">${p.pos}</span>
+            <div class="min-w-[115px] sm:min-w-0 bg-zinc-950/80 border border-white/10 rounded-xl p-2.5 text-center shrink-0">
+              <div class="flex items-center justify-center gap-1">
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#d4af37]/15 text-[#f9e29c]">${p.pos}</span>
+                ${injuryBadge(p.injury)}
+              </div>
               <div class="text-xs font-semibold text-zinc-100 mt-1.5 truncate">${p.name}</div>
               <div class="text-[10px] text-zinc-500">${ROLE_FULL[p.pos] || p.pos}</div>
               <div class="text-[11px] text-zinc-300 font-semibold mt-1">${getAvg(p.games, 'pts').toFixed(1)} PPG</div>
@@ -495,25 +474,21 @@
           return { teamCode, player, favId, key, avg, line, hits, pct };
         });
 
-      if (hotOnly || viewMode === 'top') {
-        list = list.filter(item => item.pct >= 80);
-      }
-
+      if (hotOnly || viewMode === 'top') list = list.filter(item => item.pct >= 80);
       list.sort((a, b) => b.pct - a.pct || b.avg - a.avg);
       if (viewMode === 'top') list = list.slice(0, 20);
 
       document.getElementById('results-count').textContent = `${list.length} giocatori trovati`;
 
       if (!list.length) {
-        container.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-zinc-500 card-glass rounded-2xl">Nessun giocatore corrisponde al filtro attuale.</div>`;
+        container.innerHTML = `<div class="col-span-full text-center py-10 text-sm text-zinc-500 card-glass rounded-2xl">${viewMode === 'fav' ? 'La tua Multipla è vuota! Tocca la stellina ☆ su un giocatore per aggiungerlo.' : 'Nessun giocatore corrisponde al filtro attuale.'}</div>`;
         return;
       }
 
       container.innerHTML = list.map(({ teamCode, player, favId, key, avg, line, hits, pct }) => {
         const isFav = favorites.includes(favId);
         const options = getLineOptions(avg);
-        const fairOddsNum = pct > 0 ? (100 / pct) : 99;
-        const fairOdds = pct > 0 ? `@${fairOddsNum.toFixed(2)}` : '—';
+        const fairOdds = pct > 0 ? `@${(100 / pct).toFixed(2)}` : '—';
         const userOdd = parseFloat(bookOdds[key]);
         let evBadge = '';
         if (!isNaN(userOdd) && userOdd > 1 && pct > 0) {
@@ -542,10 +517,11 @@
                     ${isFav ? '★' : '☆'}
                   </button>
                   <div class="min-w-0">
-                    <div class="flex items-center gap-1.5">
-                      <img src="${getTeamLogo(teamCode)}" class="w-4 h-4 object-contain shrink-0" onerror="this.style.display='none'" />
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                      ${logoHtml(teamCode, 'w-4 h-4')}
                       <h3 class="text-sm sm:text-base font-bold text-zinc-100 truncate">${player.name}</h3>
                       <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-zinc-800 text-[#f9e29c] shrink-0">${player.pos}</span>
+                      ${injuryBadge(player.injury)}
                     </div>
                     <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-zinc-400 mt-0.5">
                       <span>Media L5: <strong class="text-zinc-200">${avg.toFixed(1)}</strong></span>
@@ -560,7 +536,6 @@
                 </span>
               </div>
 
-              <!-- LINEA + QUOTA BOOKMAKER -->
               <div class="bg-zinc-950/75 border border-white/5 rounded-xl p-2.5 mb-3 space-y-2">
                 <div class="flex items-center justify-between gap-2 flex-wrap">
                   <div class="flex items-center gap-1.5">
@@ -588,7 +563,6 @@
               </div>
             </div>
 
-            <!-- GRAFICO A BARRE -->
             <div class="relative pt-3">
               <div style="bottom: calc(${lineBottomPct}% + 22px)" class="absolute left-0 right-0 border-t border-dashed border-[#d4af37]/75 z-10 pointer-events-none flex justify-end">
                 <span class="text-[9px] font-bold text-[#f9e29c] bg-zinc-950/90 px-1 rounded -mt-2.5">${line}</span>
@@ -635,10 +609,7 @@
     saveFavs();
     updateDirectionUI();
     updateModeUI();
-    renderTeamSelectors();
     renderStatSelectors();
-    renderLineup();
-    renderPlayers();
   </script>
 </body>
 </html>

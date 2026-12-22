@@ -393,6 +393,58 @@
       return arr.slice(0, 5);
     }
 
+    function getPosGroup(pos) {
+      const p = (pos || '').toUpperCase();
+      if (p === 'PG' || p === 'SG' || p === 'G') return 'G';
+      if (p === 'SF' || p === 'PF' || p === 'F') return 'F';
+      if (p === 'C') return 'C';
+      return '';
+    }
+
+    // Trova il probabile sostituto sano per un giocatore infortunato o day-to-day
+    function findReplacement(teamCode, injuredPlayer, usedKeys = new Set()) {
+      const team = NBA_DATA.teams[teamCode];
+      if (!team || !injuredPlayer.injury) return null;
+
+      const allItems = team.players.map(p => buildPlayerData(teamCode, p)).filter(Boolean);
+      const sortedAll = [...allItems].sort((a, b) => b.avgMin - a.avgMin || b.avg - a.avg);
+      const starterKeys = new Set(sortedAll.slice(0, 5).map(s => s.key));
+
+      // Panchinari sani (non infortunati e non già titolari / già assegnati)
+      const candidates = sortedAll.filter(i =>
+        !starterKeys.has(i.key) &&
+        !i.player.injury &&
+        i.player.name !== injuredPlayer.name &&
+        !usedKeys.has(i.key)
+      );
+
+      if (!candidates.length) return null;
+
+      // 1) Stesso ruolo esatto
+      const exact = candidates.find(c => c.player.pos && c.player.pos === injuredPlayer.pos);
+      if (exact) return exact;
+
+      // 2) Stesso reparto (Guardia/Ala/Centro)
+      const grp = getPosGroup(injuredPlayer.pos);
+      if (grp) {
+        const sameGroup = candidates.find(c => getPosGroup(c.player.pos) === grp);
+        if (sameGroup) return sameGroup;
+      }
+
+      // 3) Miglior panchinaro sano per minutaggio
+      return candidates[0];
+    }
+
+    function jumpToReplacement(teamCode, repKey) {
+      benchOpen = true;
+      expandedKey = repKey;
+      renderMain();
+      setTimeout(() => {
+        const el = document.getElementById('detail-' + CSS.escape(repKey));
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 60);
+    }
+
     let NBA_DATA = { updated: "Demo", teams: {} };
     let currentTeam = '';
     let currentStat = 'pts';
@@ -628,7 +680,7 @@
       return { teamCode, player, games, key, avg, avgMin, line, hits, pct };
     }
 
-    function renderDetailPanel(item) {
+    function renderDetailPanel(item, replacement = null) {
       const { teamCode, player, games, key, avg, avgMin, line, hits, pct } = item;
       const options = getLineOptions(avg);
       const fairOdds = pct > 0 ? `@${(100 / pct).toFixed(2)}` : '—';
@@ -648,8 +700,23 @@
       const isSaved = slipPicks.some(sp => sp.id === slipId);
       const safeName = player.name.replace(/'/g, "\\'");
 
+      const rep = replacement || (player.injury ? findReplacement(teamCode, player) : null);
+      const repHtml = (player.injury && rep) ? `
+        <div class="bg-amber-500/10 border border-amber-500/35 rounded-xl px-3 py-2 flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <div class="text-[9px] uppercase tracking-wider font-extrabold text-amber-300">↪ Probabile sostituto (${player.injury})</div>
+            <div class="text-xs font-bold text-zinc-100 truncate">
+              ${rep.player.name} <span class="text-zinc-400 font-normal">• ${rep.player.pos} • ${rep.avgMin.toFixed(0)}m • ${rep.avg.toFixed(1)} ${STAT_LABELS[currentStat].label}</span>
+            </div>
+          </div>
+          <button onclick="jumpToReplacement('${teamCode}', '${rep.key.replace(/'/g, "\\'")}')"
+            class="px-2.5 py-1 rounded-lg bg-[#d4af37] text-zinc-950 text-[10px] font-extrabold shrink-0 hover:brightness-110">
+            Vedi grafico →
+          </button>
+        </div>` : '';
+
       return `
-        <div class="card-glass border-[#d4af37]/50 rounded-2xl p-3.5 sm:p-4 space-y-3">
+        <div id="detail-${key}" class="card-glass border-[#d4af37]/50 rounded-2xl p-3.5 sm:p-4 space-y-3">
           <div class="flex items-center justify-between gap-2 flex-wrap">
             <div class="flex items-center gap-2 min-w-0">
               ${logoHtml(teamCode, 'w-6 h-6')}
@@ -674,6 +741,8 @@
               <button onclick="toggleExpand('${key}')" class="text-zinc-400 hover:text-white text-sm font-bold px-1.5">✕</button>
             </div>
           </div>
+
+          ${repHtml}
 
           <div class="bg-zinc-950/80 border border-white/5 rounded-xl p-2.5 space-y-2">
             <div class="flex items-center justify-between gap-2 flex-wrap">
@@ -736,7 +805,7 @@
         </div>`;
     }
 
-    function courtPlayerToken(item) {
+    function courtPlayerToken(item, replacement = null) {
       const { teamCode, player, key, avg, line, hits, pct } = item;
       const isSelected = expandedKey === key;
       const ringCls = isSelected
@@ -748,6 +817,7 @@
             : 'border-white/15 bg-zinc-950/90';
       const pctColor = pct >= 80 ? 'text-emerald-400' : pct <= 20 ? 'text-rose-400' : 'text-[#f9e29c]';
       const lastName = player.name.split(' ').slice(-1)[0];
+      const repLast = replacement ? replacement.player.name.split(' ').slice(-1)[0] : '';
       const dirLetter = direction === 'over' ? 'O' : 'U';
 
       return `
@@ -758,6 +828,7 @@
           <div class="text-xs sm:text-[13px] font-bold text-zinc-100 truncate mt-0.5">${lastName}</div>
           <div class="text-[10px] text-zinc-400 mt-0.5">${dirLetter} ${line} <span class="text-zinc-600">•</span> ${avg.toFixed(1)}</div>
           <div class="text-xs font-extrabold mt-0.5 ${pctColor}">${pct}% <span class="text-[10px] opacity-75">(${hits}/${item.games.length})</span></div>
+          ${repLast ? `<div class="text-[9px] font-bold text-amber-300 mt-1 truncate">↪ ${repLast}</div>` : ''}
         </button>`;
     }
 
@@ -903,6 +974,19 @@
       let bench = allItems.filter(i => !starterKeys.has(i.key));
       if (hotOnly) bench = bench.filter(i => i.pct >= 80);
 
+      // Assegna un sostituto unico per ciascun titolare infortunato o day-to-day
+      const usedRepKeys = new Set();
+      const repMap = {};
+      starters.forEach(s => {
+        if (s.player.injury) {
+          const rep = findReplacement(currentTeam, s.player, usedRepKeys);
+          if (rep) {
+            repMap[s.key] = rep;
+            usedRepKeys.add(rep.key);
+          }
+        }
+      });
+
       const selectedStarter = starters.find(s => s.key === expandedKey);
 
       box.innerHTML = `
@@ -911,7 +995,7 @@
             ${logoHtml(currentTeam, 'w-7 h-7')}
             <div>
               <h2 class="text-sm sm:text-base font-bold text-[#f9e29c] leading-none">${team.name}</h2>
-              <p class="text-[10px] text-zinc-400 mt-0.5">Tocca un titolare sul campo per grafico e linea • ✚ = infortunio</p>
+              <p class="text-[10px] text-zinc-400 mt-0.5">Tocca un titolare • ✚ = infortunio • ↪ = probabile sostituto</p>
             </div>
           </div>
           <span class="text-[10px] font-bold uppercase tracking-wider text-[#d4af37] bg-[#d4af37]/10 border border-[#d4af37]/25 px-2 py-0.5 rounded-full">L5</span>
@@ -922,21 +1006,21 @@
           <div class="absolute inset-x-1/3 bottom-0 h-24 border-t border-x border-[#d4af37]/15 rounded-t-3xl pointer-events-none"></div>
 
           <div class="grid grid-cols-2 gap-3 sm:gap-8 relative z-10 max-w-md mx-auto">
-            ${starters[0] ? courtPlayerToken(starters[0]) : ''}
-            ${starters[1] ? courtPlayerToken(starters[1]) : ''}
+            ${starters[0] ? courtPlayerToken(starters[0], repMap[starters[0].key]) : ''}
+            ${starters[1] ? courtPlayerToken(starters[1], repMap[starters[1].key]) : ''}
           </div>
 
           <div class="grid grid-cols-2 gap-6 sm:gap-16 relative z-10 max-w-lg mx-auto">
-            ${starters[2] ? courtPlayerToken(starters[2]) : ''}
-            ${starters[3] ? courtPlayerToken(starters[3]) : ''}
+            ${starters[2] ? courtPlayerToken(starters[2], repMap[starters[2].key]) : ''}
+            ${starters[3] ? courtPlayerToken(starters[3], repMap[starters[3].key]) : ''}
           </div>
 
           <div class="flex justify-center relative z-10">
-            ${starters[4] ? courtPlayerToken(starters[4]) : ''}
+            ${starters[4] ? courtPlayerToken(starters[4], repMap[starters[4].key]) : ''}
           </div>
         </div>
 
-        ${selectedStarter ? renderDetailPanel(selectedStarter) : ''}
+        ${selectedStarter ? renderDetailPanel(selectedStarter, repMap[selectedStarter.key]) : ''}
 
         <div class="space-y-2">
           <button onclick="toggleBench()"

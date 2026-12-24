@@ -1,5 +1,5 @@
 {
-  "updated": "24/12 15:42",
+  "updated": "24/12 20:46",
   "teams": {
     "ATL": {
       "name": "Atlanta Hawks",
@@ -19815,7 +19815,7 @@
         {
           "name": "Darius Garland",
           "pos": "G",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs GS",
@@ -27793,7 +27793,7 @@
         {
           "name": "Donte DiVincenzo",
           "pos": "G",
-          "injury": "Out",
+          "injury": "",
           "games": [
             {
               "opp": "vs DEN",
@@ -28612,7 +28612,7 @@
         {
           "name": "Terrence Shannon Jr.",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs PHX",
@@ -36466,7 +36466,7 @@
         {
           "name": "LeBron James",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ CHA",

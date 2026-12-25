@@ -1,5 +1,5 @@
 {
-  "updated": "24/12 20:46",
+  "updated": "25/12 10:18",
   "teams": {
     "ATL": {
       "name": "Atlanta Hawks",
@@ -1559,7 +1559,7 @@
     },
     "BOS": {
       "name": "Boston Celtics",
-      "next_game": "",
+      "next_game": "vs MIA • 20:30",
       "players": [
         {
           "name": "Amari Williams",
@@ -11006,7 +11006,7 @@
     },
     "DEN": {
       "name": "Denver Nuggets",
-      "next_game": "",
+      "next_game": "@ GS • 04:30",
       "players": [
         {
           "name": "Alpha Diallo",
@@ -11575,7 +11575,7 @@
         {
           "name": "DeMar DeRozan",
           "pos": "G",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ LAL",
@@ -12448,7 +12448,7 @@
         {
           "name": "Spencer Jones",
           "pos": "F",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ LAL",
@@ -14330,7 +14330,7 @@
     },
     "GS": {
       "name": "Golden State Warriors",
-      "next_game": "",
+      "next_game": "vs DEN • 04:30",
       "players": [
         {
           "name": "Al Horford",
@@ -14820,7 +14820,7 @@
         {
           "name": "Draymond Green",
           "pos": "F",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ LAC",
@@ -15790,7 +15790,7 @@
         {
           "name": "Stephen Curry",
           "pos": "G",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ LAC",
@@ -20865,7 +20865,7 @@
     },
     "LAL": {
       "name": "Los Angeles Lakers",
-      "next_game": "",
+      "next_game": "vs PHI • 23:00",
       "players": [
         {
           "name": "AK Okereke",
@@ -21917,7 +21917,7 @@
         {
           "name": "Luka Doncic",
           "pos": "G",
-          "injury": "Day-To-Day",
+          "injury": "Out",
           "games": [
             {
               "opp": "vs DEN",
@@ -23570,6 +23570,76 @@
           ]
         },
         {
+          "name": "Lawson Lovering",
+          "pos": "C",
+          "injury": "Day-To-Day",
+          "games": [
+            {
+              "opp": "@ POR",
+              "home": false,
+              "min": 2,
+              "pts": 0,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "@ DET",
+              "home": false,
+              "min": 3,
+              "pts": 2,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "@ PHI",
+              "home": false,
+              "min": 14,
+              "pts": 2,
+              "reb": 3,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
+              "opp": "vs LAL",
+              "home": true,
+              "min": 13,
+              "pts": 1,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "@ MIN",
+              "home": false,
+              "min": 20,
+              "pts": 2,
+              "reb": 3,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
+              "opp": "@ SAC",
+              "home": false,
+              "min": 1,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "vs MIA",
+              "home": true,
+              "min": 1,
+              "pts": 0,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            }
+          ]
+        },
+        {
           "name": "Olivier-Maxence Prosper",
           "pos": "F",
           "injury": "",
@@ -24155,7 +24225,7 @@
     },
     "MIA": {
       "name": "Miami Heat",
-      "next_game": "",
+      "next_game": "@ BOS • 20:30",
       "players": [
         {
           "name": "Andrew Wiggins",
@@ -27418,7 +27488,7 @@
     },
     "MIN": {
       "name": "Minnesota Timberwolves",
-      "next_game": "",
+      "next_game": "vs OKC • 02:00",
       "players": [
         {
           "name": "Anthony Edwards",
@@ -27599,7 +27669,7 @@
         {
           "name": "Bones Hyland",
           "pos": "G",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ MIL",
@@ -27793,7 +27863,7 @@
         {
           "name": "Donte DiVincenzo",
           "pos": "G",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "vs DEN",
@@ -28276,9 +28346,88 @@
           ]
         },
         {
-          "name": "Jonathan Kuminga",
+          "name": "Johni Broome",
           "pos": "F",
           "injury": "",
+          "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 2,
+              "pts": 0,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "vs LAL",
+              "home": true,
+              "min": 3,
+              "pts": 0,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "vs LAL",
+              "home": true,
+              "min": 5,
+              "pts": 2,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 4,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "@ PHX",
+              "home": false,
+              "min": 13,
+              "pts": 5,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "@ SAC",
+              "home": false,
+              "min": 12,
+              "pts": 2,
+              "reb": 5,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "vs BKN",
+              "home": true,
+              "min": 2,
+              "pts": 0,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "vs CHI",
+              "home": true,
+              "min": 9,
+              "pts": 4,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 0
+            }
+          ]
+        },
+        {
+          "name": "Jonathan Kuminga",
+          "pos": "F",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ MIL",
@@ -28612,7 +28761,7 @@
         {
           "name": "Terrence Shannon Jr.",
           "pos": "G",
-          "injury": "Day-To-Day",
+          "injury": "Out",
           "games": [
             {
               "opp": "vs PHX",
@@ -30575,7 +30724,7 @@
     },
     "NY": {
       "name": "New York Knicks",
-      "next_game": "",
+      "next_game": "vs SA • 18:00",
       "players": [
         {
           "name": "Andre Drummond",
@@ -32167,7 +32316,7 @@
     },
     "OKC": {
       "name": "Oklahoma City Thunder",
-      "next_game": "",
+      "next_game": "@ MIN • 02:00",
       "players": [
         {
           "name": "Aday Mara",
@@ -32366,7 +32515,7 @@
         {
           "name": "Alex Caruso",
           "pos": "G",
-          "injury": "Out",
+          "injury": "",
           "games": [
             {
               "opp": "vs SAC",
@@ -35297,12 +35446,12 @@
     },
     "PHI": {
       "name": "Philadelphia 76ers",
-      "next_game": "",
+      "next_game": "@ LAL • 23:00",
       "players": [
         {
           "name": "Adem Bona",
           "pos": "C",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs HOU",
@@ -41827,7 +41976,7 @@
     },
     "SA": {
       "name": "San Antonio Spurs",
-      "next_game": "",
+      "next_game": "@ NY • 18:00",
       "players": [
         {
           "name": "Carter Bryant",

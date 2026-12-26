@@ -1,5 +1,5 @@
 {
-  "updated": "26/12 09:06",
+  "updated": "26/12 14:59",
   "teams": {
     "ATL": {
       "name": "Atlanta Hawks",
@@ -27778,94 +27778,13 @@
           "injury": "",
           "games": [
             {
-              "opp": "vs DEN",
+              "opp": "vs OKC",
               "home": true,
-              "min": 1,
-              "pts": 0,
+              "min": 24,
+              "pts": 13,
               "reb": 0,
-              "ast": 1,
-              "fg3m": 0
-            },
-            {
-              "opp": "vs DEN",
-              "home": true,
-              "min": 33,
-              "pts": 15,
-              "reb": 4,
-              "ast": 7,
-              "fg3m": 3
-            },
-            {
-              "opp": "@ DEN",
-              "home": false,
-              "min": 31,
-              "pts": 16,
-              "reb": 7,
-              "ast": 6,
-              "fg3m": 4
-            },
-            {
-              "opp": "@ DEN",
-              "home": false,
-              "min": 31,
-              "pts": 12,
-              "reb": 4,
-              "ast": 2,
-              "fg3m": 4
-            },
-            {
-              "opp": "vs NO",
-              "home": true,
-              "min": 8,
-              "pts": 3,
-              "reb": 1,
               "ast": 3,
-              "fg3m": 1
-            },
-            {
-              "opp": "@ HOU",
-              "home": false,
-              "min": 29,
-              "pts": 18,
-              "reb": 4,
-              "ast": 2,
-              "fg3m": 3
-            },
-            {
-              "opp": "@ ORL",
-              "home": false,
-              "min": 21,
-              "pts": 12,
-              "reb": 0,
-              "ast": 2,
               "fg3m": 4
-            },
-            {
-              "opp": "@ IND",
-              "home": false,
-              "min": 31,
-              "pts": 11,
-              "reb": 6,
-              "ast": 4,
-              "fg3m": 3
-            },
-            {
-              "opp": "vs CHA",
-              "home": true,
-              "min": 27,
-              "pts": 6,
-              "reb": 1,
-              "ast": 3,
-              "fg3m": 2
-            },
-            {
-              "opp": "@ PHI",
-              "home": false,
-              "min": 29,
-              "pts": 11,
-              "reb": 0,
-              "ast": 1,
-              "fg3m": 3
             }
           ]
         },

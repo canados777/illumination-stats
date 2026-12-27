@@ -1,9 +1,9 @@
 {
-  "updated": "26/12 14:59",
+  "updated": "27/12 08:48",
   "teams": {
     "ATL": {
       "name": "Atlanta Hawks",
-      "next_game": "vs CHA • 21:30",
+      "next_game": "@ SA • 01:00",
       "players": [
         {
           "name": "Aaron Wiggins",
@@ -302,6 +302,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 18,
+              "pts": 0,
+              "reb": 2,
+              "ast": 2,
+              "fg3m": 0
+            },
+            {
               "opp": "vs DET",
               "home": true,
               "min": 29,
@@ -381,15 +390,6 @@
               "reb": 2,
               "ast": 0,
               "fg3m": 4
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 14,
-              "pts": 3,
-              "reb": 0,
-              "ast": 1,
-              "fg3m": 1
             }
           ]
         },
@@ -398,6 +398,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 8,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs OKC",
               "home": true,
@@ -478,15 +487,6 @@
               "reb": 1,
               "ast": 0,
               "fg3m": 2
-            },
-            {
-              "opp": "@ SA",
-              "home": false,
-              "min": 8,
-              "pts": 2,
-              "reb": 1,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -495,6 +495,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 35,
+              "pts": 22,
+              "reb": 14,
+              "ast": 4,
+              "fg3m": 2
+            },
             {
               "opp": "vs DET",
               "home": true,
@@ -574,15 +583,6 @@
               "pts": 16,
               "reb": 7,
               "ast": 6,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 35,
-              "pts": 0,
-              "reb": 9,
-              "ast": 5,
               "fg3m": 0
             }
           ]
@@ -760,6 +760,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 15,
+              "pts": 5,
+              "reb": 3,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
               "opp": "vs DET",
               "home": true,
               "min": 21,
@@ -839,15 +848,6 @@
               "reb": 5,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "@ NO",
-              "home": false,
-              "min": 1,
-              "pts": 0,
-              "reb": 0,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -856,6 +856,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 35,
+              "pts": 12,
+              "reb": 1,
+              "ast": 8,
+              "fg3m": 0
+            },
             {
               "opp": "vs DET",
               "home": true,
@@ -936,15 +945,6 @@
               "reb": 5,
               "ast": 4,
               "fg3m": 0
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 21,
-              "pts": 2,
-              "reb": 4,
-              "ast": 3,
-              "fg3m": 0
             }
           ]
         },
@@ -953,6 +953,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 33,
+              "pts": 19,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 4
+            },
             {
               "opp": "vs DET",
               "home": true,
@@ -1033,15 +1042,6 @@
               "reb": 6,
               "ast": 1,
               "fg3m": 3
-            },
-            {
-              "opp": "@ BOS",
-              "home": false,
-              "min": 29,
-              "pts": 14,
-              "reb": 2,
-              "ast": 1,
-              "fg3m": 2
             }
           ]
         },
@@ -1148,6 +1148,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 31,
+              "pts": 12,
+              "reb": 4,
+              "ast": 4,
+              "fg3m": 1
+            },
+            {
               "opp": "vs DET",
               "home": true,
               "min": 32,
@@ -1227,15 +1236,6 @@
               "reb": 2,
               "ast": 3,
               "fg3m": 0
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 31,
-              "pts": 17,
-              "reb": 2,
-              "ast": 3,
-              "fg3m": 2
             }
           ]
         },
@@ -1244,6 +1244,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 33,
+              "pts": 29,
+              "reb": 8,
+              "ast": 3,
+              "fg3m": 3
+            },
             {
               "opp": "vs DET",
               "home": true,
@@ -1324,15 +1333,6 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 34,
-              "pts": 15,
-              "reb": 10,
-              "ast": 2,
-              "fg3m": 1
             }
           ]
         },
@@ -1366,6 +1366,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 13,
+              "pts": 2,
+              "reb": 2,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs DET",
               "home": true,
@@ -1446,15 +1455,6 @@
               "reb": 2,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "@ DAL",
-              "home": false,
-              "min": 6,
-              "pts": 2,
-              "reb": 2,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -1463,6 +1463,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs CHA",
+              "home": true,
+              "min": 20,
+              "pts": 6,
+              "reb": 3,
+              "ast": 3,
+              "fg3m": 0
+            },
             {
               "opp": "vs DET",
               "home": true,
@@ -1543,15 +1552,6 @@
               "reb": 5,
               "ast": 4,
               "fg3m": 0
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 14,
-              "pts": 6,
-              "reb": 5,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         }
@@ -1564,7 +1564,7 @@
         {
           "name": "Amari Williams",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ BKN",
@@ -3088,7 +3088,7 @@
     },
     "BKN": {
       "name": "Brooklyn Nets",
-      "next_game": "vs NO • 00:00",
+      "next_game": "@ NY • 00:00",
       "players": [
         {
           "name": "Ben Saraf",
@@ -3245,6 +3245,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs NO",
+              "home": true,
+              "min": 29,
+              "pts": 0,
+              "reb": 4,
+              "ast": 2,
+              "fg3m": 0
+            },
+            {
               "opp": "vs SA",
               "home": true,
               "min": 22,
@@ -3324,15 +3333,6 @@
               "reb": 10,
               "ast": 4,
               "fg3m": 6
-            },
-            {
-              "opp": "@ OKC",
-              "home": false,
-              "min": 27,
-              "pts": 11,
-              "reb": 11,
-              "ast": 1,
-              "fg3m": 2
             }
           ]
         },
@@ -3341,6 +3341,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs NO",
+              "home": true,
+              "min": 29,
+              "pts": 6,
+              "reb": 8,
+              "ast": 5,
+              "fg3m": 0
+            },
             {
               "opp": "vs SA",
               "home": true,
@@ -3420,15 +3429,6 @@
               "pts": 8,
               "reb": 3,
               "ast": 8,
-              "fg3m": 0
-            },
-            {
-              "opp": "vs OKC",
-              "home": true,
-              "min": 28,
-              "pts": 15,
-              "reb": 6,
-              "ast": 0,
               "fg3m": 0
             }
           ]
@@ -3527,6 +3527,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs NO",
+              "home": true,
+              "min": 17,
+              "pts": 9,
+              "reb": 0,
+              "ast": 2,
+              "fg3m": 1
+            },
+            {
               "opp": "vs SA",
               "home": true,
               "min": 21,
@@ -3606,15 +3615,6 @@
               "reb": 1,
               "ast": 6,
               "fg3m": 1
-            },
-            {
-              "opp": "vs OKC",
-              "home": true,
-              "min": 20,
-              "pts": 9,
-              "reb": 2,
-              "ast": 3,
-              "fg3m": 1
             }
           ]
         },
@@ -3623,6 +3623,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs NO",
+              "home": true,
+              "min": 15,
+              "pts": 1,
+              "reb": 6,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs SA",
               "home": true,
@@ -3703,15 +3712,6 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "vs OKC",
-              "home": true,
-              "min": 21,
-              "pts": 2,
-              "reb": 5,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -3720,6 +3720,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs NO",
+              "home": true,
+              "min": 4,
+              "pts": 2,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs SA",
               "home": true,
@@ -3800,15 +3809,6 @@
               "reb": 1,
               "ast": 3,
               "fg3m": 3
-            },
-            {
-              "opp": "vs LAL",
-              "home": true,
-              "min": 19,
-              "pts": 6,
-              "reb": 0,
-              "ast": 2,
-              "fg3m": 1
             }
           ]
         },
@@ -3915,6 +3915,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs NO",
+              "home": true,
+              "min": 5,
+              "pts": 3,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 1
+            },
+            {
               "opp": "vs SA",
               "home": true,
               "min": 8,
@@ -3948,6 +3957,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs NO",
+              "home": true,
+              "min": 39,
+              "pts": 33,
+              "reb": 9,
+              "ast": 3,
+              "fg3m": 3
+            },
             {
               "opp": "vs SA",
               "home": true,
@@ -4028,15 +4046,6 @@
               "reb": 8,
               "ast": 4,
               "fg3m": 2
-            },
-            {
-              "opp": "@ OKC",
-              "home": false,
-              "min": 37,
-              "pts": 18,
-              "reb": 5,
-              "ast": 7,
-              "fg3m": 0
             }
           ]
         },
@@ -4143,6 +4152,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs NO",
+              "home": true,
+              "min": 31,
+              "pts": 23,
+              "reb": 6,
+              "ast": 4,
+              "fg3m": 5
+            },
+            {
               "opp": "vs SA",
               "home": true,
               "min": 36,
@@ -4222,15 +4240,6 @@
               "reb": 6,
               "ast": 3,
               "fg3m": 5
-            },
-            {
-              "opp": "vs OKC",
-              "home": true,
-              "min": 31,
-              "pts": 9,
-              "reb": 2,
-              "ast": 6,
-              "fg3m": 1
             }
           ]
         },
@@ -4239,6 +4248,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs NO",
+              "home": true,
+              "min": 4,
+              "pts": 0,
+              "reb": 1,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs SA",
               "home": true,
@@ -4319,15 +4337,6 @@
               "reb": 5,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "@ MEM",
-              "home": false,
-              "min": 18,
-              "pts": 10,
-              "reb": 6,
-              "ast": 4,
-              "fg3m": 2
             }
           ]
         },
@@ -4336,6 +4345,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs NO",
+              "home": true,
+              "min": 9,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs SA",
               "home": true,
@@ -4416,15 +4434,6 @@
               "reb": 4,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "@ OKC",
-              "home": false,
-              "min": 27,
-              "pts": 12,
-              "reb": 6,
-              "ast": 2,
-              "fg3m": 2
             }
           ]
         },
@@ -4531,6 +4540,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs NO",
+              "home": true,
+              "min": 35,
+              "pts": 27,
+              "reb": 5,
+              "ast": 3,
+              "fg3m": 4
+            },
+            {
               "opp": "vs SA",
               "home": true,
               "min": 35,
@@ -4610,15 +4628,6 @@
               "reb": 5,
               "ast": 3,
               "fg3m": 4
-            },
-            {
-              "opp": "@ LAC",
-              "home": false,
-              "min": 34,
-              "pts": 25,
-              "reb": 2,
-              "ast": 0,
-              "fg3m": 3
             }
           ]
         },
@@ -4627,6 +4636,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs NO",
+              "home": true,
+              "min": 23,
+              "pts": 9,
+              "reb": 5,
+              "ast": 1,
+              "fg3m": 2
+            },
             {
               "opp": "vs SA",
               "home": true,
@@ -4696,13 +4714,22 @@
     },
     "CHA": {
       "name": "Charlotte Hornets",
-      "next_game": "@ ATL • 21:30",
+      "next_game": "@ MIA • 00:00",
       "players": [
         {
           "name": "Brandon Miller",
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 36,
+              "pts": 19,
+              "reb": 5,
+              "ast": 7,
+              "fg3m": 2
+            },
             {
               "opp": "@ ORL",
               "home": false,
@@ -4783,15 +4810,6 @@
               "reb": 4,
               "ast": 2,
               "fg3m": 2
-            },
-            {
-              "opp": "@ BOS",
-              "home": false,
-              "min": 35,
-              "pts": 12,
-              "reb": 3,
-              "ast": 3,
-              "fg3m": 2
             }
           ]
         },
@@ -4800,6 +4818,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 26,
+              "pts": 6,
+              "reb": 1,
+              "ast": 1,
+              "fg3m": 2
+            },
             {
               "opp": "@ ORL",
               "home": false,
@@ -4880,22 +4907,13 @@
               "reb": 0,
               "ast": 0,
               "fg3m": 1
-            },
-            {
-              "opp": "@ BOS",
-              "home": false,
-              "min": 22,
-              "pts": 4,
-              "reb": 5,
-              "ast": 3,
-              "fg3m": 0
             }
           ]
         },
         {
           "name": "Coby White",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ ORL",
@@ -4995,6 +5013,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 33,
+              "pts": 20,
+              "reb": 2,
+              "ast": 5,
+              "fg3m": 3
+            },
+            {
               "opp": "@ ORL",
               "home": false,
               "min": 26,
@@ -5074,15 +5101,6 @@
               "reb": 2,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "@ BKN",
-              "home": false,
-              "min": 20,
-              "pts": 5,
-              "reb": 5,
-              "ast": 4,
-              "fg3m": 1
             }
           ]
         },
@@ -5091,6 +5109,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 24,
+              "pts": 3,
+              "reb": 3,
+              "ast": 1,
+              "fg3m": 1
+            },
             {
               "opp": "@ ORL",
               "home": false,
@@ -5171,15 +5198,6 @@
               "reb": 4,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "@ BOS",
-              "home": false,
-              "min": 23,
-              "pts": 13,
-              "reb": 4,
-              "ast": 1,
-              "fg3m": 3
             }
           ]
         },
@@ -5286,6 +5304,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 16,
+              "pts": 6,
+              "reb": 5,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "@ ORL",
               "home": false,
               "min": 14,
@@ -5363,15 +5390,6 @@
               "min": 12,
               "pts": 6,
               "reb": 5,
-              "ast": 0,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ MEM",
-              "home": false,
-              "min": 28,
-              "pts": 19,
-              "reb": 10,
               "ast": 0,
               "fg3m": 0
             }
@@ -5536,7 +5554,7 @@
         {
           "name": "Moussa Diabate",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs PHI",
@@ -5636,6 +5654,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 34,
+              "pts": 31,
+              "reb": 10,
+              "ast": 3,
+              "fg3m": 3
+            },
+            {
               "opp": "@ ORL",
               "home": false,
               "min": 36,
@@ -5715,15 +5742,6 @@
               "reb": 14,
               "ast": 1,
               "fg3m": 3
-            },
-            {
-              "opp": "@ BOS",
-              "home": false,
-              "min": 32,
-              "pts": 9,
-              "reb": 3,
-              "ast": 1,
-              "fg3m": 1
             }
           ]
         },
@@ -5784,6 +5802,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 14,
+              "pts": 8,
+              "reb": 0,
+              "ast": 1,
+              "fg3m": 2
+            },
             {
               "opp": "vs BKN",
               "home": true,
@@ -5864,15 +5891,6 @@
               "reb": 4,
               "ast": 2,
               "fg3m": 2
-            },
-            {
-              "opp": "@ BKN",
-              "home": false,
-              "min": 18,
-              "pts": 0,
-              "reb": 3,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -5881,6 +5899,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 26,
+              "pts": 3,
+              "reb": 5,
+              "ast": 4,
+              "fg3m": 1
+            },
             {
               "opp": "@ ORL",
               "home": false,
@@ -5961,15 +5988,6 @@
               "reb": 2,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "@ BOS",
-              "home": false,
-              "min": 16,
-              "pts": 4,
-              "reb": 4,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -5978,6 +5996,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 20,
+              "pts": 15,
+              "reb": 2,
+              "ast": 1,
+              "fg3m": 3
+            },
             {
               "opp": "@ ORL",
               "home": false,
@@ -6058,15 +6085,6 @@
               "reb": 2,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs BKN",
-              "home": true,
-              "min": 23,
-              "pts": 2,
-              "reb": 2,
-              "ast": 4,
-              "fg3m": 0
             }
           ]
         },
@@ -6075,6 +6093,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ATL",
+              "home": false,
+              "min": 12,
+              "pts": 0,
+              "reb": 4,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "@ ORL",
               "home": false,
@@ -6155,15 +6182,6 @@
               "reb": 6,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs CHI",
-              "home": true,
-              "min": 8,
-              "pts": 4,
-              "reb": 1,
-              "ast": 0,
-              "fg3m": 1
             }
           ]
         }
@@ -6171,13 +6189,22 @@
     },
     "CHI": {
       "name": "Chicago Bulls",
-      "next_game": "vs DET • 02:00",
+      "next_game": "",
       "players": [
         {
           "name": "Buddy Hield",
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs DET",
+              "home": true,
+              "min": 17,
+              "pts": 8,
+              "reb": 1,
+              "ast": 1,
+              "fg3m": 2
+            },
             {
               "opp": "@ MIA",
               "home": false,
@@ -6258,23 +6285,23 @@
               "reb": 1,
               "ast": 0,
               "fg3m": 3
-            },
-            {
-              "opp": "vs CLE",
-              "home": true,
-              "min": 30,
-              "pts": 17,
-              "reb": 8,
-              "ast": 1,
-              "fg3m": 5
             }
           ]
         },
         {
           "name": "Caleb Wilson",
           "pos": "F",
-          "injury": "Out",
+          "injury": "",
           "games": [
+            {
+              "opp": "vs DET",
+              "home": true,
+              "min": 22,
+              "pts": 8,
+              "reb": 4,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs SA",
               "home": true,
@@ -6355,15 +6382,6 @@
               "reb": 6,
               "ast": 1,
               "fg3m": 2
-            },
-            {
-              "opp": "@ TOR",
-              "home": false,
-              "min": 32,
-              "pts": 16,
-              "reb": 4,
-              "ast": 0,
-              "fg3m": 1
             }
           ]
         },
@@ -6531,6 +6549,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs DET",
+              "home": true,
+              "min": 27,
+              "pts": 3,
+              "reb": 1,
+              "ast": 1,
+              "fg3m": 1
+            },
+            {
               "opp": "@ MIA",
               "home": false,
               "min": 21,
@@ -6610,15 +6637,6 @@
               "reb": 4,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "vs CLE",
-              "home": true,
-              "min": 18,
-              "pts": 5,
-              "reb": 0,
-              "ast": 3,
-              "fg3m": 1
             }
           ]
         },
@@ -6919,6 +6937,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs DET",
+              "home": true,
+              "min": 32,
+              "pts": 11,
+              "reb": 8,
+              "ast": 9,
+              "fg3m": 0
+            },
+            {
               "opp": "@ MIA",
               "home": false,
               "min": 23,
@@ -6998,15 +7025,6 @@
               "reb": 7,
               "ast": 5,
               "fg3m": 2
-            },
-            {
-              "opp": "vs NY",
-              "home": true,
-              "min": 31,
-              "pts": 6,
-              "reb": 4,
-              "ast": 12,
-              "fg3m": 0
             }
           ]
         },
@@ -7113,6 +7131,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs DET",
+              "home": true,
+              "min": 27,
+              "pts": 15,
+              "reb": 7,
+              "ast": 6,
+              "fg3m": 1
+            },
+            {
               "opp": "@ MIA",
               "home": false,
               "min": 22,
@@ -7192,15 +7219,6 @@
               "reb": 4,
               "ast": 3,
               "fg3m": 2
-            },
-            {
-              "opp": "vs CLE",
-              "home": true,
-              "min": 30,
-              "pts": 16,
-              "reb": 4,
-              "ast": 3,
-              "fg3m": 1
             }
           ]
         },
@@ -7209,6 +7227,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs DET",
+              "home": true,
+              "min": 35,
+              "pts": 18,
+              "reb": 15,
+              "ast": 1,
+              "fg3m": 0
+            },
             {
               "opp": "@ MIA",
               "home": false,
@@ -7289,23 +7316,23 @@
               "reb": 3,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs CLE",
-              "home": true,
-              "min": 17,
-              "pts": 4,
-              "reb": 5,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
         {
           "name": "Noa Essengue",
           "pos": "F",
-          "injury": "Day-To-Day",
+          "injury": "",
           "games": [
+            {
+              "opp": "vs DET",
+              "home": true,
+              "min": 12,
+              "pts": 7,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ MIA",
               "home": false,
@@ -7386,15 +7413,6 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "@ CHA",
-              "home": false,
-              "min": 11,
-              "pts": 5,
-              "reb": 0,
-              "ast": 2,
-              "fg3m": 1
             }
           ]
         },
@@ -7403,6 +7421,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs DET",
+              "home": true,
+              "min": 31,
+              "pts": 21,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "@ MIA",
               "home": false,
@@ -7483,15 +7510,6 @@
               "reb": 2,
               "ast": 5,
               "fg3m": 5
-            },
-            {
-              "opp": "@ CLE",
-              "home": false,
-              "min": 33,
-              "pts": 27,
-              "reb": 2,
-              "ast": 6,
-              "fg3m": 0
             }
           ]
         },
@@ -7668,6 +7686,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs DET",
+              "home": true,
+              "min": 24,
+              "pts": 15,
+              "reb": 5,
+              "ast": 4,
+              "fg3m": 0
+            },
+            {
               "opp": "@ MIA",
               "home": false,
               "min": 22,
@@ -7747,15 +7774,6 @@
               "reb": 5,
               "ast": 6,
               "fg3m": 0
-            },
-            {
-              "opp": "vs CLE",
-              "home": true,
-              "min": 19,
-              "pts": 13,
-              "reb": 4,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -7764,6 +7782,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs DET",
+              "home": true,
+              "min": 12,
+              "pts": 0,
+              "reb": 5,
+              "ast": 3,
+              "fg3m": 0
+            },
             {
               "opp": "@ MIA",
               "home": false,
@@ -7844,15 +7871,6 @@
               "reb": 2,
               "ast": 4,
               "fg3m": 0
-            },
-            {
-              "opp": "@ BKN",
-              "home": false,
-              "min": 11,
-              "pts": 3,
-              "reb": 2,
-              "ast": 0,
-              "fg3m": 1
             }
           ]
         }
@@ -7860,7 +7878,7 @@
     },
     "CLE": {
       "name": "Cleveland Cavaliers",
-      "next_game": "",
+      "next_game": "vs WSH • 00:00",
       "players": [
         {
           "name": "Craig Porter Jr.",
@@ -9335,13 +9353,22 @@
     },
     "DAL": {
       "name": "Dallas Mavericks",
-      "next_game": "vs PHX • 02:00",
+      "next_game": "",
       "players": [
         {
           "name": "Caleb Martin",
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 34,
+              "pts": 13,
+              "reb": 4,
+              "ast": 3,
+              "fg3m": 2
+            },
             {
               "opp": "@ SAC",
               "home": false,
@@ -9422,15 +9449,6 @@
               "reb": 4,
               "ast": 4,
               "fg3m": 3
-            },
-            {
-              "opp": "@ UTAH",
-              "home": false,
-              "min": 29,
-              "pts": 13,
-              "reb": 6,
-              "ast": 4,
-              "fg3m": 3
             }
           ]
         },
@@ -9439,6 +9457,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 40,
+              "pts": 41,
+              "reb": 7,
+              "ast": 15,
+              "fg3m": 0
+            },
             {
               "opp": "@ SAC",
               "home": false,
@@ -9519,15 +9546,6 @@
               "reb": 8,
               "ast": 10,
               "fg3m": 1
-            },
-            {
-              "opp": "vs BOS",
-              "home": true,
-              "min": 31,
-              "pts": 17,
-              "reb": 7,
-              "ast": 5,
-              "fg3m": 2
             }
           ]
         },
@@ -9536,6 +9554,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 34,
+              "pts": 11,
+              "reb": 7,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ SAC",
               "home": false,
@@ -9615,15 +9642,6 @@
               "pts": 5,
               "reb": 8,
               "ast": 0,
-              "fg3m": 0
-            },
-            {
-              "opp": "vs BOS",
-              "home": true,
-              "min": 18,
-              "pts": 2,
-              "reb": 1,
-              "ast": 3,
               "fg3m": 0
             }
           ]
@@ -10022,6 +10040,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 22,
+              "pts": 11,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 3
+            },
+            {
               "opp": "@ SAC",
               "home": false,
               "min": 23,
@@ -10101,15 +10128,6 @@
               "reb": 0,
               "ast": 0,
               "fg3m": 1
-            },
-            {
-              "opp": "vs BOS",
-              "home": true,
-              "min": 22,
-              "pts": 17,
-              "reb": 4,
-              "ast": 1,
-              "fg3m": 5
             }
           ]
         },
@@ -10118,6 +10136,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 30,
+              "pts": 8,
+              "reb": 10,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "@ SAC",
               "home": false,
@@ -10198,15 +10225,6 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "vs BOS",
-              "home": true,
-              "min": 23,
-              "pts": 8,
-              "reb": 4,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -10215,6 +10233,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 2,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ SAC",
               "home": false,
@@ -10295,23 +10322,23 @@
               "reb": 1,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "@ BOS",
-              "home": false,
-              "min": 4,
-              "pts": 1,
-              "reb": 1,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
         {
           "name": "Naji Marshall",
           "pos": "F",
-          "injury": "Day-To-Day",
+          "injury": "",
           "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 15,
+              "pts": 10,
+              "reb": 1,
+              "ast": 1,
+              "fg3m": 1
+            },
             {
               "opp": "@ GS",
               "home": false,
@@ -10392,15 +10419,6 @@
               "reb": 1,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "@ PHX",
-              "home": false,
-              "min": 31,
-              "pts": 14,
-              "reb": 2,
-              "ast": 5,
-              "fg3m": 2
             }
           ]
         },
@@ -10507,6 +10525,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 26,
+              "pts": 18,
+              "reb": 3,
+              "ast": 2,
+              "fg3m": 3
+            },
+            {
               "opp": "@ SAC",
               "home": false,
               "min": 24,
@@ -10586,15 +10613,6 @@
               "reb": 0,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs BOS",
-              "home": true,
-              "min": 22,
-              "pts": 17,
-              "reb": 4,
-              "ast": 0,
-              "fg3m": 1
             }
           ]
         },
@@ -10603,6 +10621,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 9,
+              "pts": 2,
+              "reb": 2,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "@ SAC",
               "home": false,
@@ -10689,7 +10716,7 @@
         {
           "name": "Tarik Biberovic",
           "pos": "F",
-          "injury": "Out",
+          "injury": "",
           "games": [
             {
               "opp": "vs NO",
@@ -10823,6 +10850,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 8,
+              "pts": 0,
+              "reb": 0,
+              "ast": 2,
+              "fg3m": 0
+            },
+            {
               "opp": "@ SAC",
               "home": false,
               "min": 10,
@@ -10902,15 +10938,6 @@
               "reb": 2,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "vs BOS",
-              "home": true,
-              "min": 18,
-              "pts": 2,
-              "reb": 2,
-              "ast": 3,
-              "fg3m": 0
             }
           ]
         },
@@ -10919,6 +10946,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 20,
+              "pts": 3,
+              "reb": 2,
+              "ast": 1,
+              "fg3m": 1
+            },
             {
               "opp": "@ SAC",
               "home": false,
@@ -10999,15 +11035,6 @@
               "reb": 2,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs BOS",
-              "home": true,
-              "min": 25,
-              "pts": 3,
-              "reb": 2,
-              "ast": 1,
-              "fg3m": 1
             }
           ]
         }
@@ -11015,7 +11042,7 @@
     },
     "DEN": {
       "name": "Denver Nuggets",
-      "next_game": "",
+      "next_game": "vs IND • 02:00",
       "players": [
         {
           "name": "Alpha Diallo",
@@ -12263,7 +12290,7 @@
         {
           "name": "Rui Hachimura",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ LAL",
@@ -12749,13 +12776,22 @@
     },
     "DET": {
       "name": "Detroit Pistons",
-      "next_game": "@ CHI • 02:00",
+      "next_game": "vs POR • 01:00",
       "players": [
         {
           "name": "Ausar Thompson",
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 24,
+              "pts": 12,
+              "reb": 3,
+              "ast": 5,
+              "fg3m": 0
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -12835,15 +12871,6 @@
               "pts": 18,
               "reb": 13,
               "ast": 10,
-              "fg3m": 0
-            },
-            {
-              "opp": "vs MEM",
-              "home": true,
-              "min": 33,
-              "pts": 11,
-              "reb": 4,
-              "ast": 6,
               "fg3m": 0
             }
           ]
@@ -13048,6 +13075,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 37,
+              "pts": 9,
+              "reb": 4,
+              "ast": 13,
+              "fg3m": 0
+            },
+            {
               "opp": "@ ATL",
               "home": false,
               "min": 21,
@@ -13127,15 +13163,6 @@
               "reb": 2,
               "ast": 3,
               "fg3m": 4
-            },
-            {
-              "opp": "vs MEM",
-              "home": true,
-              "min": 35,
-              "pts": 24,
-              "reb": 3,
-              "ast": 4,
-              "fg3m": 2
             }
           ]
         },
@@ -13144,6 +13171,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 31,
+              "pts": 16,
+              "reb": 2,
+              "ast": 2,
+              "fg3m": 4
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -13224,15 +13260,6 @@
               "reb": 1,
               "ast": 3,
               "fg3m": 1
-            },
-            {
-              "opp": "vs MEM",
-              "home": true,
-              "min": 27,
-              "pts": 12,
-              "reb": 1,
-              "ast": 1,
-              "fg3m": 1
             }
           ]
         },
@@ -13241,6 +13268,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 13,
+              "pts": 8,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -13320,15 +13356,6 @@
               "pts": 5,
               "reb": 0,
               "ast": 0,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ CHA",
-              "home": false,
-              "min": 6,
-              "pts": 4,
-              "reb": 2,
-              "ast": 1,
               "fg3m": 0
             }
           ]
@@ -13533,6 +13560,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 32,
+              "pts": 28,
+              "reb": 0,
+              "ast": 3,
+              "fg3m": 7
+            },
+            {
               "opp": "@ ATL",
               "home": false,
               "min": 24,
@@ -13612,15 +13648,6 @@
               "reb": 0,
               "ast": 1,
               "fg3m": 4
-            },
-            {
-              "opp": "vs DEN",
-              "home": true,
-              "min": 31,
-              "pts": 18,
-              "reb": 8,
-              "ast": 10,
-              "fg3m": 4
             }
           ]
         },
@@ -13681,6 +13708,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 7,
+              "pts": 3,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -13761,23 +13797,23 @@
               "reb": 2,
               "ast": 1,
               "fg3m": 2
-            },
-            {
-              "opp": "@ ATL",
-              "home": false,
-              "min": 18,
-              "pts": 6,
-              "reb": 3,
-              "ast": 1,
-              "fg3m": 2
             }
           ]
         },
         {
           "name": "John Collins",
           "pos": "F",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 1,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -13858,15 +13894,6 @@
               "reb": 3,
               "ast": 0,
               "fg3m": 2
-            },
-            {
-              "opp": "vs MEM",
-              "home": true,
-              "min": 23,
-              "pts": 8,
-              "reb": 3,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -13875,6 +13902,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 29,
+              "pts": 7,
+              "reb": 1,
+              "ast": 3,
+              "fg3m": 1
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -13955,15 +13991,6 @@
               "reb": 4,
               "ast": 3,
               "fg3m": 1
-            },
-            {
-              "opp": "vs MEM",
-              "home": true,
-              "min": 26,
-              "pts": 6,
-              "reb": 8,
-              "ast": 5,
-              "fg3m": 0
             }
           ]
         },
@@ -13972,6 +13999,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 21,
+              "pts": 8,
+              "reb": 5,
+              "ast": 3,
+              "fg3m": 0
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -14052,15 +14088,6 @@
               "reb": 5,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "vs TOR",
-              "home": true,
-              "min": 28,
-              "pts": 8,
-              "reb": 7,
-              "ast": 3,
-              "fg3m": 0
             }
           ]
         },
@@ -14069,6 +14096,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 23,
+              "pts": 16,
+              "reb": 8,
+              "ast": 1,
+              "fg3m": 1
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -14149,15 +14185,6 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "vs MEM",
-              "home": true,
-              "min": 13,
-              "pts": 6,
-              "reb": 3,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -14227,6 +14254,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ CHI",
+              "home": false,
+              "min": 24,
+              "pts": 8,
+              "reb": 9,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ ATL",
               "home": false,
@@ -14307,15 +14343,6 @@
               "reb": 3,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "@ NO",
-              "home": false,
-              "min": 3,
-              "pts": 3,
-              "reb": 0,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -14339,7 +14366,7 @@
     },
     "GS": {
       "name": "Golden State Warriors",
-      "next_game": "",
+      "next_game": "vs MIN • 02:30",
       "players": [
         {
           "name": "Al Horford",
@@ -15799,7 +15826,7 @@
         {
           "name": "Stephen Curry",
           "pos": "G",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs DEN",
@@ -16091,7 +16118,7 @@
     },
     "HOU": {
       "name": "Houston Rockets",
-      "next_game": "",
+      "next_game": "vs OKC • 21:30",
       "players": [
         {
           "name": "Alperen Sengun",
@@ -16775,7 +16802,7 @@
         {
           "name": "Jabari Smith Jr.",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ TOR",
@@ -17638,13 +17665,22 @@
     },
     "IND": {
       "name": "Indiana Pacers",
-      "next_game": "@ UTAH • 23:00",
+      "next_game": "@ DEN • 02:00",
       "players": [
         {
           "name": "Aaron Nesmith",
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 34,
+              "pts": 18,
+              "reb": 1,
+              "ast": 3,
+              "fg3m": 4
+            },
             {
               "opp": "@ PHX",
               "home": false,
@@ -17725,15 +17761,6 @@
               "reb": 4,
               "ast": 3,
               "fg3m": 2
-            },
-            {
-              "opp": "@ CLE",
-              "home": false,
-              "min": 34,
-              "pts": 6,
-              "reb": 5,
-              "ast": 1,
-              "fg3m": 1
             }
           ]
         },
@@ -17742,6 +17769,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 31,
+              "pts": 10,
+              "reb": 4,
+              "ast": 6,
+              "fg3m": 1
+            },
             {
               "opp": "@ PHX",
               "home": false,
@@ -17822,15 +17858,6 @@
               "reb": 2,
               "ast": 12,
               "fg3m": 2
-            },
-            {
-              "opp": "@ CLE",
-              "home": false,
-              "min": 27,
-              "pts": 5,
-              "reb": 2,
-              "ast": 5,
-              "fg3m": 1
             }
           ]
         },
@@ -17891,6 +17918,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 14,
+              "pts": 5,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "@ PHX",
               "home": false,
@@ -18068,6 +18104,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 34,
+              "pts": 14,
+              "reb": 14,
+              "ast": 2,
+              "fg3m": 0
+            },
+            {
               "opp": "@ PHX",
               "home": false,
               "min": 27,
@@ -18147,15 +18192,6 @@
               "reb": 4,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "@ CLE",
-              "home": false,
-              "min": 30,
-              "pts": 5,
-              "reb": 11,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -18164,6 +18200,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 7,
+              "pts": 3,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "@ PHX",
               "home": false,
@@ -18243,15 +18288,6 @@
               "pts": 4,
               "reb": 2,
               "ast": 2,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ CHI",
-              "home": false,
-              "min": 13,
-              "pts": 2,
-              "reb": 2,
-              "ast": 1,
               "fg3m": 0
             }
           ]
@@ -18456,6 +18492,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 12,
+              "pts": 9,
+              "reb": 5,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "@ PHX",
               "home": false,
               "min": 10,
@@ -18489,6 +18534,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 30,
+              "pts": 18,
+              "reb": 8,
+              "ast": 0,
+              "fg3m": 2
+            },
             {
               "opp": "@ PHX",
               "home": false,
@@ -18569,15 +18623,6 @@
               "reb": 3,
               "ast": 2,
               "fg3m": 1
-            },
-            {
-              "opp": "@ CLE",
-              "home": false,
-              "min": 31,
-              "pts": 17,
-              "reb": 4,
-              "ast": 2,
-              "fg3m": 3
             }
           ]
         },
@@ -18684,6 +18729,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 12,
+              "pts": 5,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 1
+            },
+            {
               "opp": "@ PHX",
               "home": false,
               "min": 11,
@@ -18763,15 +18817,6 @@
               "reb": 5,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs PHI",
-              "home": true,
-              "min": 8,
-              "pts": 2,
-              "reb": 2,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -18780,6 +18825,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 17,
+              "pts": 6,
+              "reb": 2,
+              "ast": 1,
+              "fg3m": 1
+            },
             {
               "opp": "@ PHX",
               "home": false,
@@ -18860,15 +18914,6 @@
               "reb": 2,
               "ast": 3,
               "fg3m": 2
-            },
-            {
-              "opp": "@ CLE",
-              "home": false,
-              "min": 18,
-              "pts": 8,
-              "reb": 3,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -18877,6 +18922,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 34,
+              "pts": 20,
+              "reb": 5,
+              "ast": 8,
+              "fg3m": 2
+            },
             {
               "opp": "@ PHX",
               "home": false,
@@ -18956,15 +19010,6 @@
               "pts": 24,
               "reb": 8,
               "ast": 2,
-              "fg3m": 3
-            },
-            {
-              "opp": "@ CLE",
-              "home": false,
-              "min": 33,
-              "pts": 38,
-              "reb": 2,
-              "ast": 4,
               "fg3m": 3
             }
           ]
@@ -19072,6 +19117,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ UTAH",
+              "home": false,
+              "min": 17,
+              "pts": 10,
+              "reb": 3,
+              "ast": 4,
+              "fg3m": 0
+            },
+            {
               "opp": "@ PHX",
               "home": false,
               "min": 21,
@@ -19148,15 +19202,6 @@
               "home": false,
               "min": 12,
               "pts": 8,
-              "reb": 1,
-              "ast": 2,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ CLE",
-              "home": false,
-              "min": 11,
-              "pts": 2,
               "reb": 1,
               "ast": 2,
               "fg3m": 0
@@ -19264,13 +19309,22 @@
     },
     "LAC": {
       "name": "LA Clippers",
-      "next_game": "vs MEM • 04:30",
+      "next_game": "vs PHI • 03:00",
       "players": [
         {
           "name": "Aaron Gordon",
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 22,
+              "pts": 10,
+              "reb": 6,
+              "ast": 3,
+              "fg3m": 0
+            },
             {
               "opp": "vs GS",
               "home": true,
@@ -19351,15 +19405,6 @@
               "reb": 6,
               "ast": 4,
               "fg3m": 0
-            },
-            {
-              "opp": "vs DAL",
-              "home": true,
-              "min": 24,
-              "pts": 1,
-              "reb": 3,
-              "ast": 3,
-              "fg3m": 0
             }
           ]
         },
@@ -19368,6 +19413,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 30,
+              "pts": 10,
+              "reb": 10,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "vs GS",
               "home": true,
@@ -19446,15 +19500,6 @@
               "min": 12,
               "pts": 0,
               "reb": 2,
-              "ast": 1,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ MEM",
-              "home": false,
-              "min": 5,
-              "pts": 9,
-              "reb": 1,
               "ast": 1,
               "fg3m": 0
             }
@@ -19536,6 +19581,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 29,
+              "pts": 19,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 2
+            },
+            {
               "opp": "vs GS",
               "home": true,
               "min": 36,
@@ -19615,15 +19669,6 @@
               "reb": 6,
               "ast": 9,
               "fg3m": 4
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 30,
-              "pts": 8,
-              "reb": 7,
-              "ast": 4,
-              "fg3m": 0
             }
           ]
         },
@@ -19632,6 +19677,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 22,
+              "pts": 14,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "vs GS",
               "home": true,
@@ -19712,15 +19766,6 @@
               "reb": 11,
               "ast": 2,
               "fg3m": 4
-            },
-            {
-              "opp": "@ PHX",
-              "home": false,
-              "min": 15,
-              "pts": 6,
-              "reb": 4,
-              "ast": 2,
-              "fg3m": 2
             }
           ]
         },
@@ -19729,6 +19774,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 9,
+              "pts": 2,
+              "reb": 1,
+              "ast": 1,
+              "fg3m": 0
+            },
             {
               "opp": "vs GS",
               "home": true,
@@ -19809,22 +19863,13 @@
               "reb": 1,
               "ast": 0,
               "fg3m": 1
-            },
-            {
-              "opp": "@ MIN",
-              "home": false,
-              "min": 5,
-              "pts": 2,
-              "reb": 1,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
         {
           "name": "Darius Garland",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs GS",
@@ -19924,6 +19969,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 20,
+              "pts": 7,
+              "reb": 6,
+              "ast": 2,
+              "fg3m": 0
+            },
+            {
               "opp": "vs GS",
               "home": true,
               "min": 13,
@@ -20001,15 +20055,6 @@
               "min": 13,
               "pts": 2,
               "reb": 2,
-              "ast": 1,
-              "fg3m": 0
-            },
-            {
-              "opp": "vs UTAH",
-              "home": true,
-              "min": 17,
-              "pts": 0,
-              "reb": 0,
               "ast": 1,
               "fg3m": 0
             }
@@ -20118,6 +20163,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 25,
+              "pts": 7,
+              "reb": 3,
+              "ast": 7,
+              "fg3m": 2
+            },
+            {
               "opp": "vs GS",
               "home": true,
               "min": 17,
@@ -20197,15 +20251,6 @@
               "reb": 0,
               "ast": 0,
               "fg3m": 1
-            },
-            {
-              "opp": "vs DEN",
-              "home": true,
-              "min": 20,
-              "pts": 10,
-              "reb": 1,
-              "ast": 5,
-              "fg3m": 2
             }
           ]
         },
@@ -20312,6 +20357,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 17,
+              "pts": 7,
+              "reb": 4,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
               "opp": "vs DEN",
               "home": true,
               "min": 31,
@@ -20391,15 +20445,6 @@
               "reb": 2,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 19,
-              "pts": 4,
-              "reb": 2,
-              "ast": 4,
-              "fg3m": 0
             }
           ]
         },
@@ -20408,6 +20453,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 18,
+              "pts": 4,
+              "reb": 2,
+              "ast": 2,
+              "fg3m": 1
+            },
             {
               "opp": "vs GS",
               "home": true,
@@ -20488,15 +20542,6 @@
               "reb": 5,
               "ast": 2,
               "fg3m": 1
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 6,
-              "pts": 0,
-              "reb": 2,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -20505,6 +20550,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 20,
+              "pts": 5,
+              "reb": 3,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs GS",
               "home": true,
@@ -20585,15 +20639,6 @@
               "reb": 5,
               "ast": 3,
               "fg3m": 1
-            },
-            {
-              "opp": "@ PHX",
-              "home": false,
-              "min": 30,
-              "pts": 3,
-              "reb": 5,
-              "ast": 4,
-              "fg3m": 1
             }
           ]
         },
@@ -20602,6 +20647,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 7,
+              "pts": 6,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs DEN",
               "home": true,
@@ -20682,15 +20736,6 @@
               "reb": 1,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "vs DEN",
-              "home": true,
-              "min": 16,
-              "pts": 8,
-              "reb": 5,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -20699,6 +20744,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 14,
+              "pts": 7,
+              "reb": 5,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs GS",
               "home": true,
@@ -20779,6 +20833,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs MEM",
+              "home": true,
+              "min": 7,
+              "pts": 2,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "@ UTAH",
               "home": false,
               "min": 3,
@@ -20858,15 +20921,6 @@
               "reb": 1,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "@ UTAH",
-              "home": false,
-              "min": 9,
-              "pts": 6,
-              "reb": 4,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         }
@@ -20874,7 +20928,7 @@
     },
     "LAL": {
       "name": "Los Angeles Lakers",
-      "next_game": "",
+      "next_game": "vs MEM • 03:00",
       "players": [
         {
           "name": "AK Okereke",
@@ -21204,7 +21258,7 @@
         {
           "name": "Cameron Carr",
           "pos": "G",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs PHI",
@@ -21926,7 +21980,7 @@
         {
           "name": "Luka Doncic",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs DEN",
@@ -22509,13 +22563,22 @@
     },
     "MEM": {
       "name": "Memphis Grizzlies",
-      "next_game": "@ LAC • 04:30",
+      "next_game": "@ LAL • 03:00",
       "players": [
         {
           "name": "Cam Spencer",
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 31,
+              "pts": 20,
+              "reb": 4,
+              "ast": 11,
+              "fg3m": 3
+            },
             {
               "opp": "vs TOR",
               "home": true,
@@ -22596,15 +22659,6 @@
               "reb": 5,
               "ast": 7,
               "fg3m": 5
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 28,
-              "pts": 10,
-              "reb": 7,
-              "ast": 5,
-              "fg3m": 2
             }
           ]
         },
@@ -22613,6 +22667,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 20,
+              "pts": 11,
+              "reb": 6,
+              "ast": 1,
+              "fg3m": 1
+            },
             {
               "opp": "vs TOR",
               "home": true,
@@ -22693,15 +22756,6 @@
               "reb": 7,
               "ast": 8,
               "fg3m": 0
-            },
-            {
-              "opp": "vs OKC",
-              "home": true,
-              "min": 31,
-              "pts": 8,
-              "reb": 12,
-              "ast": 4,
-              "fg3m": 0
             }
           ]
         },
@@ -22710,6 +22764,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 28,
+              "pts": 15,
+              "reb": 6,
+              "ast": 6,
+              "fg3m": 2
+            },
             {
               "opp": "vs TOR",
               "home": true,
@@ -22790,15 +22853,6 @@
               "reb": 8,
               "ast": 2,
               "fg3m": 1
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 32,
-              "pts": 12,
-              "reb": 10,
-              "ast": 3,
-              "fg3m": 2
             }
           ]
         },
@@ -22905,6 +22959,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 12,
+              "pts": 4,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "vs TOR",
               "home": true,
               "min": 12,
@@ -22983,15 +23046,6 @@
               "pts": 13,
               "reb": 7,
               "ast": 2,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 18,
-              "pts": 6,
-              "reb": 5,
-              "ast": 0,
               "fg3m": 0
             }
           ]
@@ -23099,6 +23153,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 19,
+              "pts": 5,
+              "reb": 2,
+              "ast": 4,
+              "fg3m": 1
+            },
+            {
               "opp": "vs TOR",
               "home": true,
               "min": 16,
@@ -23178,15 +23241,6 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 16,
-              "pts": 4,
-              "reb": 3,
-              "ast": 1,
-              "fg3m": 1
             }
           ]
         },
@@ -23195,6 +23249,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 25,
+              "pts": 4,
+              "reb": 5,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs TOR",
               "home": true,
@@ -23275,15 +23338,6 @@
               "reb": 6,
               "ast": 1,
               "fg3m": 2
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 23,
-              "pts": 10,
-              "reb": 3,
-              "ast": 2,
-              "fg3m": 2
             }
           ]
         },
@@ -23292,6 +23346,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 19,
+              "pts": 7,
+              "reb": 4,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs TOR",
               "home": true,
@@ -23372,15 +23435,6 @@
               "reb": 0,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "@ WSH",
-              "home": false,
-              "min": 23,
-              "pts": 8,
-              "reb": 1,
-              "ast": 2,
-              "fg3m": 2
             }
           ]
         },
@@ -23487,6 +23541,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 24,
+              "pts": 4,
+              "reb": 3,
+              "ast": 3,
+              "fg3m": 0
+            },
+            {
               "opp": "vs TOR",
               "home": true,
               "min": 22,
@@ -23566,15 +23629,6 @@
               "reb": 7,
               "ast": 4,
               "fg3m": 1
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 30,
-              "pts": 3,
-              "reb": 7,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -23654,6 +23708,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 4,
+              "pts": 2,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "vs TOR",
               "home": true,
               "min": 5,
@@ -23732,15 +23795,6 @@
               "pts": 5,
               "reb": 3,
               "ast": 0,
-              "fg3m": 1
-            },
-            {
-              "opp": "vs LAC",
-              "home": true,
-              "min": 19,
-              "pts": 9,
-              "reb": 4,
-              "ast": 2,
               "fg3m": 1
             }
           ]
@@ -23848,6 +23902,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 23,
+              "pts": 18,
+              "reb": 3,
+              "ast": 1,
+              "fg3m": 2
+            },
+            {
               "opp": "vs TOR",
               "home": true,
               "min": 22,
@@ -23927,15 +23990,6 @@
               "reb": 0,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "@ UTAH",
-              "home": false,
-              "min": 13,
-              "pts": 7,
-              "reb": 2,
-              "ast": 1,
-              "fg3m": 1
             }
           ]
         },
@@ -23944,6 +23998,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 19,
+              "pts": 23,
+              "reb": 4,
+              "ast": 1,
+              "fg3m": 0
+            },
             {
               "opp": "vs TOR",
               "home": true,
@@ -24024,15 +24087,6 @@
               "reb": 5,
               "ast": 0,
               "fg3m": 1
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 22,
-              "pts": 12,
-              "reb": 4,
-              "ast": 0,
-              "fg3m": 2
             }
           ]
         },
@@ -24139,6 +24193,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ LAC",
+              "home": false,
+              "min": 17,
+              "pts": 9,
+              "reb": 4,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "vs TOR",
               "home": true,
               "min": 22,
@@ -24218,15 +24281,6 @@
               "reb": 7,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 22,
-              "pts": 8,
-              "reb": 5,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         }
@@ -24234,7 +24288,7 @@
     },
     "MIA": {
       "name": "Miami Heat",
-      "next_game": "",
+      "next_game": "vs CHA • 00:00",
       "players": [
         {
           "name": "Andrew Wiggins",
@@ -25835,7 +25889,7 @@
     },
     "MIL": {
       "name": "Milwaukee Bucks",
-      "next_game": "",
+      "next_game": "@ ORL • 00:00",
       "players": [
         {
           "name": "AJ Green",
@@ -26623,7 +26677,7 @@
         {
           "name": "Kel'el Ware",
           "pos": "C",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs MIN",
@@ -26720,7 +26774,7 @@
         {
           "name": "Kyle Kuzma",
           "pos": "F",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "vs MIN",
@@ -26914,7 +26968,7 @@
         {
           "name": "Nate Ament",
           "pos": "F",
-          "injury": "Out",
+          "injury": "",
           "games": [
             {
               "opp": "@ SA",
@@ -27011,7 +27065,7 @@
         {
           "name": "Ousmane Dieng",
           "pos": "F",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "vs MIN",
@@ -27302,7 +27356,7 @@
         {
           "name": "Tyler Herro",
           "pos": "G",
-          "injury": "Out",
+          "injury": "",
           "games": [
             {
               "opp": "@ HOU",
@@ -27400,7 +27454,7 @@
     },
     "MIN": {
       "name": "Minnesota Timberwolves",
-      "next_game": "",
+      "next_game": "@ GS • 02:30",
       "players": [
         {
           "name": "Anthony Edwards",
@@ -27581,7 +27635,7 @@
         {
           "name": "Bones Hyland",
           "pos": "G",
-          "injury": "Day-To-Day",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ MIL",
@@ -27775,7 +27829,7 @@
         {
           "name": "Donte DiVincenzo",
           "pos": "G",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "vs OKC",
@@ -27985,7 +28039,7 @@
         {
           "name": "Jaylen Clark",
           "pos": "G",
-          "injury": "Day-To-Day",
+          "injury": "Out",
           "games": [
             {
               "opp": "vs OKC",
@@ -28601,7 +28655,7 @@
         {
           "name": "Terrence Shannon Jr.",
           "pos": "G",
-          "injury": "Day-To-Day",
+          "injury": "Out",
           "games": [
             {
               "opp": "vs PHX",
@@ -28893,7 +28947,7 @@
     },
     "NO": {
       "name": "New Orleans Pelicans",
-      "next_game": "@ BKN • 00:00",
+      "next_game": "",
       "players": [
         {
           "name": "AJ Johnson",
@@ -28986,7 +29040,7 @@
         {
           "name": "Bennedict Mathurin",
           "pos": "G",
-          "injury": "Out",
+          "injury": "",
           "games": [
             {
               "opp": "@ SAC",
@@ -29086,6 +29140,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 18,
+              "pts": 0,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "vs OKC",
               "home": true,
               "min": 23,
@@ -29165,15 +29228,6 @@
               "reb": 2,
               "ast": 2,
               "fg3m": 4
-            },
-            {
-              "opp": "@ POR",
-              "home": false,
-              "min": 11,
-              "pts": 3,
-              "reb": 3,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -29182,6 +29236,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 17,
+              "pts": 2,
+              "reb": 7,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs OKC",
               "home": true,
@@ -29271,6 +29334,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 15,
+              "pts": 8,
+              "reb": 5,
+              "ast": 2,
+              "fg3m": 0
+            },
+            {
               "opp": "vs OKC",
               "home": true,
               "min": 25,
@@ -29350,15 +29422,6 @@
               "reb": 4,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "vs LAL",
-              "home": true,
-              "min": 20,
-              "pts": 12,
-              "reb": 10,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -29367,6 +29430,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 19,
+              "pts": 3,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs OKC",
               "home": true,
@@ -29447,15 +29519,6 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "@ POR",
-              "home": false,
-              "min": 32,
-              "pts": 2,
-              "reb": 5,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -29464,6 +29527,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 19,
+              "pts": 11,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "vs OKC",
               "home": true,
@@ -29544,15 +29616,6 @@
               "reb": 2,
               "ast": 1,
               "fg3m": 3
-            },
-            {
-              "opp": "vs LAC",
-              "home": true,
-              "min": 30,
-              "pts": 13,
-              "reb": 5,
-              "ast": 5,
-              "fg3m": 0
             }
           ]
         },
@@ -29659,6 +29722,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 32,
+              "pts": 15,
+              "reb": 5,
+              "ast": 4,
+              "fg3m": 0
+            },
+            {
               "opp": "vs OKC",
               "home": true,
               "min": 39,
@@ -29738,15 +29810,6 @@
               "reb": 4,
               "ast": 3,
               "fg3m": 2
-            },
-            {
-              "opp": "vs LAL",
-              "home": true,
-              "min": 34,
-              "pts": 20,
-              "reb": 7,
-              "ast": 10,
-              "fg3m": 0
             }
           ]
         },
@@ -29841,7 +29904,7 @@
         {
           "name": "Karlo Matkovic",
           "pos": "F",
-          "injury": "Out",
+          "injury": "",
           "games": [
             {
               "opp": "@ SAC",
@@ -29984,6 +30047,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 32,
+              "pts": 19,
+              "reb": 9,
+              "ast": 3,
+              "fg3m": 1
+            },
+            {
               "opp": "vs OKC",
               "home": true,
               "min": 28,
@@ -30063,15 +30135,6 @@
               "reb": 6,
               "ast": 1,
               "fg3m": 5
-            },
-            {
-              "opp": "@ OKC",
-              "home": false,
-              "min": 41,
-              "pts": 35,
-              "reb": 6,
-              "ast": 2,
-              "fg3m": 6
             }
           ]
         },
@@ -30080,6 +30143,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 25,
+              "pts": 17,
+              "reb": 8,
+              "ast": 2,
+              "fg3m": 2
+            },
             {
               "opp": "vs OKC",
               "home": true,
@@ -30160,15 +30232,6 @@
               "reb": 3,
               "ast": 4,
               "fg3m": 2
-            },
-            {
-              "opp": "vs LAL",
-              "home": true,
-              "min": 32,
-              "pts": 20,
-              "reb": 4,
-              "ast": 3,
-              "fg3m": 3
             }
           ]
         },
@@ -30275,6 +30338,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 7,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "vs OKC",
               "home": true,
               "min": 22,
@@ -30354,15 +30426,6 @@
               "reb": 4,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "@ SAC",
-              "home": false,
-              "min": 22,
-              "pts": 7,
-              "reb": 6,
-              "ast": 2,
-              "fg3m": 1
             }
           ]
         },
@@ -30371,6 +30434,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 17,
+              "pts": 6,
+              "reb": 6,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs OKC",
               "home": true,
@@ -30451,15 +30523,6 @@
               "reb": 5,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs LAL",
-              "home": true,
-              "min": 17,
-              "pts": 2,
-              "reb": 9,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -30468,6 +30531,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ BKN",
+              "home": false,
+              "min": 39,
+              "pts": 29,
+              "reb": 4,
+              "ast": 4,
+              "fg3m": 1
+            },
             {
               "opp": "vs MEM",
               "home": true,
@@ -30548,15 +30620,6 @@
               "reb": 5,
               "ast": 5,
               "fg3m": 0
-            },
-            {
-              "opp": "@ SAC",
-              "home": false,
-              "min": 38,
-              "pts": 34,
-              "reb": 12,
-              "ast": 5,
-              "fg3m": 2
             }
           ]
         }
@@ -30564,7 +30627,7 @@
     },
     "NY": {
       "name": "New York Knicks",
-      "next_game": "",
+      "next_game": "vs BKN • 00:00",
       "players": [
         {
           "name": "Andre Drummond",
@@ -32156,7 +32219,7 @@
     },
     "OKC": {
       "name": "Oklahoma City Thunder",
-      "next_game": "",
+      "next_game": "@ HOU • 21:30",
       "players": [
         {
           "name": "Aday Mara",
@@ -32355,7 +32418,7 @@
         {
           "name": "Alex Caruso",
           "pos": "G",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ MIN",
@@ -32732,7 +32795,7 @@
         {
           "name": "Isaiah Hartenstein",
           "pos": "C",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ MIN",
@@ -33569,7 +33632,7 @@
         {
           "name": "Shai Gilgeous-Alexander",
           "pos": "G",
-          "injury": "",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ MIN",
@@ -33667,7 +33730,7 @@
     },
     "ORL": {
       "name": "Orlando Magic",
-      "next_game": "vs TOR • 01:00",
+      "next_game": "vs MIL • 00:00",
       "players": [
         {
           "name": "Alex Morales",
@@ -33772,6 +33835,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 37,
+              "pts": 18,
+              "reb": 7,
+              "ast": 6,
+              "fg3m": 1
+            },
+            {
               "opp": "vs CHA",
               "home": true,
               "min": 34,
@@ -33850,15 +33922,6 @@
               "pts": 8,
               "reb": 8,
               "ast": 3,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ DAL",
-              "home": false,
-              "min": 32,
-              "pts": 11,
-              "reb": 8,
-              "ast": 8,
               "fg3m": 0
             }
           ]
@@ -33966,6 +34029,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 38,
+              "pts": 29,
+              "reb": 2,
+              "ast": 6,
+              "fg3m": 3
+            },
+            {
               "opp": "vs CHA",
               "home": true,
               "min": 39,
@@ -34045,15 +34117,6 @@
               "reb": 3,
               "ast": 3,
               "fg3m": 3
-            },
-            {
-              "opp": "@ DAL",
-              "home": false,
-              "min": 36,
-              "pts": 22,
-              "reb": 2,
-              "ast": 2,
-              "fg3m": 7
             }
           ]
         },
@@ -34257,6 +34320,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 33,
+              "pts": 8,
+              "reb": 7,
+              "ast": 3,
+              "fg3m": 1
+            },
+            {
               "opp": "vs CHA",
               "home": true,
               "min": 35,
@@ -34336,15 +34408,6 @@
               "reb": 5,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "@ DAL",
-              "home": false,
-              "min": 23,
-              "pts": 4,
-              "reb": 3,
-              "ast": 4,
-              "fg3m": 1
             }
           ]
         },
@@ -34353,6 +34416,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 11,
+              "pts": 5,
+              "reb": 5,
+              "ast": 1,
+              "fg3m": 1
+            },
             {
               "opp": "vs CHA",
               "home": true,
@@ -34430,15 +34502,6 @@
               "home": false,
               "min": 9,
               "pts": 2,
-              "reb": 1,
-              "ast": 0,
-              "fg3m": 0
-            },
-            {
-              "opp": "vs PHI",
-              "home": true,
-              "min": 4,
-              "pts": 0,
               "reb": 1,
               "ast": 0,
               "fg3m": 0
@@ -34548,6 +34611,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 17,
+              "pts": 0,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "vs CHA",
               "home": true,
               "min": 4,
@@ -34627,15 +34699,6 @@
               "reb": 1,
               "ast": 2,
               "fg3m": 1
-            },
-            {
-              "opp": "@ WSH",
-              "home": false,
-              "min": 26,
-              "pts": 17,
-              "reb": 5,
-              "ast": 3,
-              "fg3m": 5
             }
           ]
         },
@@ -34739,8 +34802,17 @@
         {
           "name": "Kevin Porter Jr.",
           "pos": "G",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
+            {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 5,
+              "pts": 3,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "vs CHA",
               "home": true,
@@ -34821,15 +34893,6 @@
               "reb": 4,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "@ DAL",
-              "home": false,
-              "min": 13,
-              "pts": 0,
-              "reb": 5,
-              "ast": 3,
-              "fg3m": 0
             }
           ]
         },
@@ -34838,6 +34901,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 28,
+              "pts": 7,
+              "reb": 12,
+              "ast": 4,
+              "fg3m": 1
+            },
             {
               "opp": "vs CHA",
               "home": true,
@@ -34916,15 +34988,6 @@
               "min": 8,
               "pts": 0,
               "reb": 2,
-              "ast": 0,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ DAL",
-              "home": false,
-              "min": 15,
-              "pts": 6,
-              "reb": 1,
               "ast": 0,
               "fg3m": 0
             }
@@ -35094,6 +35157,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 35,
+              "pts": 17,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 3
+            },
+            {
               "opp": "vs CHA",
               "home": true,
               "min": 39,
@@ -35173,15 +35245,6 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 4
-            },
-            {
-              "opp": "@ DAL",
-              "home": false,
-              "min": 31,
-              "pts": 23,
-              "reb": 8,
-              "ast": 1,
-              "fg3m": 7
             }
           ]
         },
@@ -35190,6 +35253,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs TOR",
+              "home": true,
+              "min": 36,
+              "pts": 7,
+              "reb": 12,
+              "ast": 4,
+              "fg3m": 1
+            },
             {
               "opp": "vs CHA",
               "home": true,
@@ -35270,15 +35342,6 @@
               "reb": 9,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "@ DET",
-              "home": false,
-              "min": 38,
-              "pts": 11,
-              "reb": 10,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         }
@@ -35286,7 +35349,7 @@
     },
     "PHI": {
       "name": "Philadelphia 76ers",
-      "next_game": "",
+      "next_game": "@ LAC • 03:00",
       "players": [
         {
           "name": "Adem Bona",
@@ -36932,13 +36995,22 @@
     },
     "PHX": {
       "name": "Phoenix Suns",
-      "next_game": "@ DAL • 02:00",
+      "next_game": "",
       "players": [
         {
           "name": "Collin Gillespie",
           "pos": "G",
-          "injury": "Out",
+          "injury": "",
           "games": [
+            {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 27,
+              "pts": 14,
+              "reb": 3,
+              "ast": 5,
+              "fg3m": 4
+            },
             {
               "opp": "vs ATL",
               "home": true,
@@ -37019,15 +37091,6 @@
               "reb": 4,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "@ NO",
-              "home": false,
-              "min": 30,
-              "pts": 18,
-              "reb": 3,
-              "ast": 3,
-              "fg3m": 3
             }
           ]
         },
@@ -37036,6 +37099,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 22,
+              "pts": 9,
+              "reb": 0,
+              "ast": 1,
+              "fg3m": 1
+            },
             {
               "opp": "vs IND",
               "home": true,
@@ -37116,15 +37188,6 @@
               "reb": 2,
               "ast": 4,
               "fg3m": 1
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 18,
-              "pts": 12,
-              "reb": 3,
-              "ast": 1,
-              "fg3m": 2
             }
           ]
         },
@@ -37133,6 +37196,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 38,
+              "pts": 31,
+              "reb": 5,
+              "ast": 4,
+              "fg3m": 4
+            },
             {
               "opp": "vs IND",
               "home": true,
@@ -37213,15 +37285,6 @@
               "reb": 0,
               "ast": 5,
               "fg3m": 1
-            },
-            {
-              "opp": "vs SAC",
-              "home": true,
-              "min": 35,
-              "pts": 31,
-              "reb": 5,
-              "ast": 4,
-              "fg3m": 3
             }
           ]
         },
@@ -37574,6 +37637,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 26,
+              "pts": 16,
+              "reb": 3,
+              "ast": 2,
+              "fg3m": 3
+            },
+            {
               "opp": "vs IND",
               "home": true,
               "min": 24,
@@ -37653,15 +37725,6 @@
               "reb": 4,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "vs SAC",
-              "home": true,
-              "min": 27,
-              "pts": 5,
-              "reb": 7,
-              "ast": 7,
-              "fg3m": 1
             }
           ]
         },
@@ -37670,6 +37733,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 18,
+              "pts": 10,
+              "reb": 6,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs IND",
               "home": true,
@@ -37749,15 +37821,6 @@
               "pts": 10,
               "reb": 7,
               "ast": 3,
-              "fg3m": 0
-            },
-            {
-              "opp": "vs SAC",
-              "home": true,
-              "min": 26,
-              "pts": 11,
-              "reb": 11,
-              "ast": 0,
               "fg3m": 0
             }
           ]
@@ -37865,6 +37928,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 15,
+              "pts": 2,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "vs IND",
               "home": true,
               "min": 13,
@@ -37944,15 +38016,6 @@
               "reb": 1,
               "ast": 2,
               "fg3m": 1
-            },
-            {
-              "opp": "@ NO",
-              "home": false,
-              "min": 14,
-              "pts": 4,
-              "reb": 1,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -38059,6 +38122,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 38,
+              "pts": 16,
+              "reb": 5,
+              "ast": 4,
+              "fg3m": 2
+            },
+            {
               "opp": "vs IND",
               "home": true,
               "min": 27,
@@ -38138,15 +38210,6 @@
               "reb": 8,
               "ast": 2,
               "fg3m": 3
-            },
-            {
-              "opp": "vs SAC",
-              "home": true,
-              "min": 28,
-              "pts": 13,
-              "reb": 4,
-              "ast": 4,
-              "fg3m": 1
             }
           ]
         },
@@ -38155,6 +38218,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 29,
+              "pts": 4,
+              "reb": 1,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs IND",
               "home": true,
@@ -38233,15 +38305,6 @@
               "min": 19,
               "pts": 4,
               "reb": 3,
-              "ast": 3,
-              "fg3m": 0
-            },
-            {
-              "opp": "vs SAC",
-              "home": true,
-              "min": 20,
-              "pts": 4,
-              "reb": 2,
               "ast": 3,
               "fg3m": 0
             }
@@ -38350,6 +38413,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 4,
+              "pts": 0,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
               "opp": "vs IND",
               "home": true,
               "min": 22,
@@ -38429,15 +38501,6 @@
               "reb": 0,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs SAC",
-              "home": true,
-              "min": 2,
-              "pts": 0,
-              "reb": 1,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -38446,6 +38509,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ DAL",
+              "home": false,
+              "min": 23,
+              "pts": 7,
+              "reb": 5,
+              "ast": 2,
+              "fg3m": 1
+            },
             {
               "opp": "vs IND",
               "home": true,
@@ -38526,15 +38598,6 @@
               "reb": 2,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "vs SAC",
-              "home": true,
-              "min": 12,
-              "pts": 10,
-              "reb": 7,
-              "ast": 0,
-              "fg3m": 2
             }
           ]
         }
@@ -38542,7 +38605,7 @@
     },
     "POR": {
       "name": "Portland Trail Blazers",
-      "next_game": "@ WSH • 19:00",
+      "next_game": "@ DET • 01:00",
       "players": [
         {
           "name": "Branden Carlson",
@@ -38841,6 +38904,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 34,
+              "pts": 9,
+              "reb": 6,
+              "ast": 4,
+              "fg3m": 0
+            },
+            {
               "opp": "@ BOS",
               "home": false,
               "min": 44,
@@ -38920,15 +38992,6 @@
               "reb": 8,
               "ast": 10,
               "fg3m": 3
-            },
-            {
-              "opp": "vs MIN",
-              "home": true,
-              "min": 35,
-              "pts": 20,
-              "reb": 15,
-              "ast": 7,
-              "fg3m": 0
             }
           ]
         },
@@ -38937,6 +39000,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 24,
+              "pts": 22,
+              "reb": 14,
+              "ast": 1,
+              "fg3m": 0
+            },
             {
               "opp": "@ BOS",
               "home": false,
@@ -39017,15 +39089,103 @@
               "reb": 14,
               "ast": 1,
               "fg3m": 0
+            }
+          ]
+        },
+        {
+          "name": "Gary Trent Jr.",
+          "pos": "G",
+          "injury": "",
+          "games": [
+            {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 11,
+              "pts": 0,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 0
             },
             {
-              "opp": "vs MIN",
+              "opp": "@ SA",
+              "home": false,
+              "min": 19,
+              "pts": 9,
+              "reb": 1,
+              "ast": 1,
+              "fg3m": 1
+            },
+            {
+              "opp": "vs GS",
               "home": true,
-              "min": 35,
-              "pts": 17,
-              "reb": 13,
-              "ast": 3,
+              "min": 28,
+              "pts": 26,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 6
+            },
+            {
+              "opp": "vs PHX",
+              "home": true,
+              "min": 25,
+              "pts": 16,
+              "reb": 1,
+              "ast": 2,
+              "fg3m": 3
+            },
+            {
+              "opp": "@ HOU",
+              "home": false,
+              "min": 12,
+              "pts": 12,
+              "reb": 0,
+              "ast": 2,
+              "fg3m": 3
+            },
+            {
+              "opp": "vs OKC",
+              "home": true,
+              "min": 20,
+              "pts": 4,
+              "reb": 2,
+              "ast": 1,
               "fg3m": 0
+            },
+            {
+              "opp": "@ TOR",
+              "home": false,
+              "min": 5,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "vs POR",
+              "home": true,
+              "min": 7,
+              "pts": 0,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "@ MIA",
+              "home": false,
+              "min": 16,
+              "pts": 1,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 0
+            },
+            {
+              "opp": "vs ATL",
+              "home": true,
+              "min": 30,
+              "pts": 18,
+              "reb": 2,
+              "ast": 1,
+              "fg3m": 4
             }
           ]
         },
@@ -39034,6 +39194,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 36,
+              "pts": 35,
+              "reb": 8,
+              "ast": 9,
+              "fg3m": 3
+            },
             {
               "opp": "@ BKN",
               "home": false,
@@ -39114,15 +39283,6 @@
               "reb": 4,
               "ast": 3,
               "fg3m": 1
-            },
-            {
-              "opp": "vs NO",
-              "home": true,
-              "min": 28,
-              "pts": 24,
-              "reb": 3,
-              "ast": 10,
-              "fg3m": 2
             }
           ]
         },
@@ -39131,6 +39291,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 14,
+              "pts": 3,
+              "reb": 1,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "@ BOS",
               "home": false,
@@ -39207,15 +39376,6 @@
               "opp": "vs UTAH",
               "home": true,
               "min": 6,
-              "pts": 3,
-              "reb": 2,
-              "ast": 0,
-              "fg3m": 1
-            },
-            {
-              "opp": "vs GS",
-              "home": true,
-              "min": 15,
               "pts": 3,
               "reb": 2,
               "ast": 0,
@@ -39326,6 +39486,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 29,
+              "pts": 13,
+              "reb": 4,
+              "ast": 4,
+              "fg3m": 2
+            },
+            {
               "opp": "@ BOS",
               "home": false,
               "min": 36,
@@ -39405,15 +39574,6 @@
               "reb": 2,
               "ast": 5,
               "fg3m": 4
-            },
-            {
-              "opp": "@ NY",
-              "home": false,
-              "min": 31,
-              "pts": 13,
-              "reb": 9,
-              "ast": 7,
-              "fg3m": 1
             }
           ]
         },
@@ -39520,6 +39680,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 17,
+              "pts": 6,
+              "reb": 10,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
               "opp": "@ BOS",
               "home": false,
               "min": 19,
@@ -39599,15 +39768,6 @@
               "reb": 8,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs SA",
-              "home": true,
-              "min": 21,
-              "pts": 4,
-              "reb": 3,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -39616,6 +39776,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 25,
+              "pts": 9,
+              "reb": 3,
+              "ast": 0,
+              "fg3m": 2
+            },
             {
               "opp": "@ BOS",
               "home": false,
@@ -39696,15 +39865,6 @@
               "reb": 3,
               "ast": 2,
               "fg3m": 4
-            },
-            {
-              "opp": "vs MIN",
-              "home": true,
-              "min": 28,
-              "pts": 11,
-              "reb": 3,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -39811,6 +39971,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 12,
+              "pts": 0,
+              "reb": 2,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
               "opp": "@ BOS",
               "home": false,
               "min": 27,
@@ -39890,15 +40059,6 @@
               "reb": 4,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "vs MIN",
-              "home": true,
-              "min": 25,
-              "pts": 4,
-              "reb": 3,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -39907,6 +40067,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 35,
+              "pts": 16,
+              "reb": 7,
+              "ast": 2,
+              "fg3m": 2
+            },
             {
               "opp": "@ BOS",
               "home": false,
@@ -39987,15 +40156,6 @@
               "reb": 8,
               "ast": 1,
               "fg3m": 4
-            },
-            {
-              "opp": "vs MIN",
-              "home": true,
-              "min": 38,
-              "pts": 26,
-              "reb": 4,
-              "ast": 0,
-              "fg3m": 6
             }
           ]
         },
@@ -40102,6 +40262,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ WSH",
+              "home": false,
+              "min": 3,
+              "pts": 0,
+              "reb": 0,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
               "opp": "@ BKN",
               "home": false,
               "min": 6,
@@ -40181,15 +40350,6 @@
               "reb": 0,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "@ UTAH",
-              "home": false,
-              "min": 13,
-              "pts": 6,
-              "reb": 5,
-              "ast": 1,
-              "fg3m": 2
             }
           ]
         }
@@ -40197,7 +40357,7 @@
     },
     "SAC": {
       "name": "Sacramento Kings",
-      "next_game": "",
+      "next_game": "vs UTAH • 00:00",
       "players": [
         {
           "name": "Alex Karaban",
@@ -41816,7 +41976,7 @@
     },
     "SA": {
       "name": "San Antonio Spurs",
-      "next_game": "",
+      "next_game": "vs ATL • 01:00",
       "players": [
         {
           "name": "Carter Bryant",
@@ -42613,7 +42773,7 @@
               "home": false,
               "min": 32,
               "pts": 11,
-              "reb": 7,
+              "reb": 6,
               "ast": 2,
               "fg3m": 2
             },
@@ -43213,7 +43373,7 @@
         {
           "name": "Victor Wembanyama",
           "pos": "F",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ NY",
@@ -43311,13 +43471,22 @@
     },
     "TOR": {
       "name": "Toronto Raptors",
-      "next_game": "@ ORL • 01:00",
+      "next_game": "",
       "players": [
         {
           "name": "Alijah Martin",
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 15,
+              "pts": 0,
+              "reb": 1,
+              "ast": 1,
+              "fg3m": 0
+            },
             {
               "opp": "@ MEM",
               "home": false,
@@ -43398,15 +43567,6 @@
               "reb": 1,
               "ast": 1,
               "fg3m": 0
-            },
-            {
-              "opp": "@ SA",
-              "home": false,
-              "min": 32,
-              "pts": 12,
-              "reb": 3,
-              "ast": 3,
-              "fg3m": 0
             }
           ]
         },
@@ -43415,6 +43575,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 29,
+              "pts": 9,
+              "reb": 7,
+              "ast": 0,
+              "fg3m": 1
+            },
             {
               "opp": "@ MEM",
               "home": false,
@@ -43495,15 +43664,6 @@
               "reb": 4,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "@ SA",
-              "home": false,
-              "min": 37,
-              "pts": 25,
-              "reb": 8,
-              "ast": 3,
-              "fg3m": 3
             }
           ]
         },
@@ -43512,6 +43672,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 27,
+              "pts": 12,
+              "reb": 9,
+              "ast": 2,
+              "fg3m": 1
+            },
             {
               "opp": "@ MEM",
               "home": false,
@@ -43592,15 +43761,6 @@
               "reb": 7,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "vs MIL",
-              "home": true,
-              "min": 24,
-              "pts": 6,
-              "reb": 10,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -43609,6 +43769,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 35,
+              "pts": 17,
+              "reb": 5,
+              "ast": 6,
+              "fg3m": 0
+            },
             {
               "opp": "@ MEM",
               "home": false,
@@ -43689,15 +43858,6 @@
               "reb": 4,
               "ast": 10,
               "fg3m": 1
-            },
-            {
-              "opp": "@ HOU",
-              "home": false,
-              "min": 33,
-              "pts": 15,
-              "reb": 3,
-              "ast": 9,
-              "fg3m": 3
             }
           ]
         },
@@ -43706,6 +43866,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 37,
+              "pts": 5,
+              "reb": 1,
+              "ast": 3,
+              "fg3m": 1
+            },
             {
               "opp": "@ MEM",
               "home": false,
@@ -43785,15 +43954,6 @@
               "pts": 5,
               "reb": 4,
               "ast": 1,
-              "fg3m": 1
-            },
-            {
-              "opp": "@ SA",
-              "home": false,
-              "min": 20,
-              "pts": 8,
-              "reb": 2,
-              "ast": 0,
               "fg3m": 1
             }
           ]
@@ -43898,8 +44058,17 @@
         {
           "name": "Jakob Poeltl",
           "pos": "C",
-          "injury": "Out",
+          "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 24,
+              "pts": 5,
+              "reb": 9,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "vs GS",
               "home": true,
@@ -43980,15 +44149,6 @@
               "reb": 7,
               "ast": 3,
               "fg3m": 0
-            },
-            {
-              "opp": "vs BKN",
-              "home": true,
-              "min": 35,
-              "pts": 17,
-              "reb": 9,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -43997,6 +44157,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 17,
+              "pts": 0,
+              "reb": 2,
+              "ast": 4,
+              "fg3m": 0
+            },
             {
               "opp": "@ MEM",
               "home": false,
@@ -44077,15 +44246,6 @@
               "reb": 3,
               "ast": 8,
               "fg3m": 0
-            },
-            {
-              "opp": "@ SA",
-              "home": false,
-              "min": 37,
-              "pts": 23,
-              "reb": 1,
-              "ast": 9,
-              "fg3m": 2
             }
           ]
         },
@@ -44429,6 +44589,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 11,
+              "pts": 4,
+              "reb": 0,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
               "opp": "@ MEM",
               "home": false,
               "min": 15,
@@ -44508,15 +44677,6 @@
               "reb": 1,
               "ast": 3,
               "fg3m": 0
-            },
-            {
-              "opp": "@ PHI",
-              "home": false,
-              "min": 2,
-              "pts": 0,
-              "reb": 0,
-              "ast": 0,
-              "fg3m": 0
             }
           ]
         },
@@ -44525,6 +44685,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 7,
+              "pts": 4,
+              "reb": 2,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ MEM",
               "home": false,
@@ -44595,6 +44764,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "@ ORL",
+              "home": false,
+              "min": 38,
+              "pts": 28,
+              "reb": 9,
+              "ast": 5,
+              "fg3m": 1
+            },
             {
               "opp": "@ MEM",
               "home": false,
@@ -44675,15 +44853,6 @@
               "reb": 5,
               "ast": 6,
               "fg3m": 0
-            },
-            {
-              "opp": "@ PHI",
-              "home": false,
-              "min": 37,
-              "pts": 31,
-              "reb": 14,
-              "ast": 5,
-              "fg3m": 4
             }
           ]
         },
@@ -44937,13 +45106,22 @@
     },
     "UTAH": {
       "name": "Utah Jazz",
-      "next_game": "vs IND • 23:00",
+      "next_game": "@ SAC • 00:00",
       "players": [
         {
           "name": "Ace Bailey",
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs IND",
+              "home": true,
+              "min": 33,
+              "pts": 13,
+              "reb": 9,
+              "ast": 2,
+              "fg3m": 1
+            },
             {
               "opp": "@ NY",
               "home": false,
@@ -45024,15 +45202,6 @@
               "reb": 8,
               "ast": 4,
               "fg3m": 1
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 34,
-              "pts": 26,
-              "reb": 6,
-              "ast": 0,
-              "fg3m": 3
             }
           ]
         },
@@ -45041,6 +45210,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs IND",
+              "home": true,
+              "min": 21,
+              "pts": 7,
+              "reb": 1,
+              "ast": 3,
+              "fg3m": 1
+            },
             {
               "opp": "@ NY",
               "home": false,
@@ -45121,15 +45299,6 @@
               "reb": 0,
               "ast": 3,
               "fg3m": 2
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 34,
-              "pts": 18,
-              "reb": 4,
-              "ast": 6,
-              "fg3m": 4
             }
           ]
         },
@@ -45138,6 +45307,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs IND",
+              "home": true,
+              "min": 24,
+              "pts": 18,
+              "reb": 2,
+              "ast": 5,
+              "fg3m": 2
+            },
             {
               "opp": "@ NY",
               "home": false,
@@ -45218,15 +45396,6 @@
               "reb": 0,
               "ast": 2,
               "fg3m": 2
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 16,
-              "pts": 5,
-              "reb": 1,
-              "ast": 2,
-              "fg3m": 1
             }
           ]
         },
@@ -45385,6 +45554,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs IND",
+              "home": true,
+              "min": 6,
+              "pts": 4,
+              "reb": 1,
+              "ast": 1,
+              "fg3m": 0
+            },
+            {
               "opp": "@ BOS",
               "home": false,
               "min": 21,
@@ -45464,15 +45642,6 @@
               "reb": 3,
               "ast": 2,
               "fg3m": 1
-            },
-            {
-              "opp": "vs MIA",
-              "home": true,
-              "min": 24,
-              "pts": 17,
-              "reb": 5,
-              "ast": 5,
-              "fg3m": 4
             }
           ]
         },
@@ -45481,6 +45650,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs IND",
+              "home": true,
+              "min": 22,
+              "pts": 15,
+              "reb": 4,
+              "ast": 1,
+              "fg3m": 2
+            },
             {
               "opp": "@ NY",
               "home": false,
@@ -45561,15 +45739,6 @@
               "reb": 5,
               "ast": 2,
               "fg3m": 2
-            },
-            {
-              "opp": "@ PHX",
-              "home": false,
-              "min": 21,
-              "pts": 17,
-              "reb": 3,
-              "ast": 0,
-              "fg3m": 1
             }
           ]
         },
@@ -45578,6 +45747,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs IND",
+              "home": true,
+              "min": 26,
+              "pts": 12,
+              "reb": 6,
+              "ast": 1,
+              "fg3m": 0
+            },
             {
               "opp": "@ NY",
               "home": false,
@@ -45655,15 +45833,6 @@
               "home": false,
               "min": 25,
               "pts": 16,
-              "reb": 10,
-              "ast": 3,
-              "fg3m": 0
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 28,
-              "pts": 6,
               "reb": 10,
               "ast": 3,
               "fg3m": 0
@@ -45816,6 +45985,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs IND",
+              "home": true,
+              "min": 15,
+              "pts": 3,
+              "reb": 5,
+              "ast": 1,
+              "fg3m": 1
+            },
+            {
               "opp": "@ NY",
               "home": false,
               "min": 17,
@@ -45895,22 +46073,13 @@
               "reb": 3,
               "ast": 1,
               "fg3m": 1
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 16,
-              "pts": 3,
-              "reb": 2,
-              "ast": 1,
-              "fg3m": 1
             }
           ]
         },
         {
           "name": "Jusuf Nurkic",
           "pos": "C",
-          "injury": "Day-To-Day",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ NY",
@@ -46010,6 +46179,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs IND",
+              "home": true,
+              "min": 35,
+              "pts": 17,
+              "reb": 3,
+              "ast": 8,
+              "fg3m": 2
+            },
+            {
               "opp": "@ NY",
               "home": false,
               "min": 37,
@@ -46089,15 +46267,6 @@
               "reb": 3,
               "ast": 3,
               "fg3m": 1
-            },
-            {
-              "opp": "@ GS",
-              "home": false,
-              "min": 40,
-              "pts": 18,
-              "reb": 4,
-              "ast": 5,
-              "fg3m": 2
             }
           ]
         },
@@ -46244,8 +46413,17 @@
         {
           "name": "Lauri Markkanen",
           "pos": "F",
-          "injury": "Day-To-Day",
+          "injury": "",
           "games": [
+            {
+              "opp": "vs IND",
+              "home": true,
+              "min": 37,
+              "pts": 19,
+              "reb": 8,
+              "ast": 2,
+              "fg3m": 3
+            },
             {
               "opp": "@ NY",
               "home": false,
@@ -46326,15 +46504,6 @@
               "reb": 10,
               "ast": 4,
               "fg3m": 5
-            },
-            {
-              "opp": "@ SA",
-              "home": false,
-              "min": 31,
-              "pts": 22,
-              "reb": 8,
-              "ast": 3,
-              "fg3m": 4
             }
           ]
         },
@@ -46441,6 +46610,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs IND",
+              "home": true,
+              "min": 21,
+              "pts": 6,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 2
+            },
+            {
               "opp": "@ NY",
               "home": false,
               "min": 22,
@@ -46520,15 +46698,6 @@
               "reb": 5,
               "ast": 3,
               "fg3m": 10
-            },
-            {
-              "opp": "vs PHX",
-              "home": true,
-              "min": 28,
-              "pts": 11,
-              "reb": 7,
-              "ast": 2,
-              "fg3m": 3
             }
           ]
         }
@@ -46536,13 +46705,22 @@
     },
     "WSH": {
       "name": "Washington Wizards",
-      "next_game": "vs POR • 19:00",
+      "next_game": "@ CLE • 00:00",
       "players": [
         {
           "name": "AJ Dybantsa",
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs POR",
+              "home": true,
+              "min": 34,
+              "pts": 25,
+              "reb": 3,
+              "ast": 5,
+              "fg3m": 0
+            },
             {
               "opp": "vs CLE",
               "home": true,
@@ -46623,15 +46801,6 @@
               "reb": 8,
               "ast": 2,
               "fg3m": 2
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 35,
-              "pts": 25,
-              "reb": 14,
-              "ast": 3,
-              "fg3m": 1
             }
           ]
         },
@@ -46640,6 +46809,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs POR",
+              "home": true,
+              "min": 32,
+              "pts": 24,
+              "reb": 10,
+              "ast": 0,
+              "fg3m": 4
+            },
             {
               "opp": "vs CLE",
               "home": true,
@@ -46720,15 +46898,6 @@
               "reb": 5,
               "ast": 2,
               "fg3m": 0
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 29,
-              "pts": 4,
-              "reb": 6,
-              "ast": 2,
-              "fg3m": 1
             }
           ]
         },
@@ -46914,6 +47083,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs POR",
+              "home": true,
+              "min": 19,
+              "pts": 0,
+              "reb": 1,
+              "ast": 4,
+              "fg3m": 0
+            },
+            {
               "opp": "vs CLE",
               "home": true,
               "min": 25,
@@ -46993,15 +47171,6 @@
               "reb": 3,
               "ast": 0,
               "fg3m": 1
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 19,
-              "pts": 0,
-              "reb": 1,
-              "ast": 2,
-              "fg3m": 0
             }
           ]
         },
@@ -47010,6 +47179,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs POR",
+              "home": true,
+              "min": 23,
+              "pts": 9,
+              "reb": 2,
+              "ast": 5,
+              "fg3m": 3
+            },
             {
               "opp": "vs CLE",
               "home": true,
@@ -47090,15 +47268,6 @@
               "reb": 0,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "@ CHI",
-              "home": false,
-              "min": 6,
-              "pts": 3,
-              "reb": 0,
-              "ast": 0,
-              "fg3m": 1
             }
           ]
         },
@@ -47107,6 +47276,15 @@
           "pos": "C",
           "injury": "",
           "games": [
+            {
+              "opp": "vs POR",
+              "home": true,
+              "min": 15,
+              "pts": 8,
+              "reb": 5,
+              "ast": 2,
+              "fg3m": 0
+            },
             {
               "opp": "vs CLE",
               "home": true,
@@ -47187,15 +47365,6 @@
               "reb": 3,
               "ast": 0,
               "fg3m": 0
-            },
-            {
-              "opp": "vs MEM",
-              "home": true,
-              "min": 8,
-              "pts": 4,
-              "reb": 0,
-              "ast": 1,
-              "fg3m": 0
             }
           ]
         },
@@ -47204,6 +47373,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs POR",
+              "home": true,
+              "min": 2,
+              "pts": 0,
+              "reb": 0,
+              "ast": 0,
+              "fg3m": 0
+            },
             {
               "opp": "@ BOS",
               "home": false,
@@ -47380,6 +47558,15 @@
           "pos": "F",
           "injury": "",
           "games": [
+            {
+              "opp": "vs POR",
+              "home": true,
+              "min": 17,
+              "pts": 7,
+              "reb": 6,
+              "ast": 1,
+              "fg3m": 0
+            },
             {
               "opp": "@ BOS",
               "home": false,
@@ -47706,6 +47893,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs POR",
+              "home": true,
+              "min": 34,
+              "pts": 13,
+              "reb": 5,
+              "ast": 10,
+              "fg3m": 1
+            },
+            {
               "opp": "vs CLE",
               "home": true,
               "min": 33,
@@ -47785,15 +47981,6 @@
               "reb": 2,
               "ast": 12,
               "fg3m": 2
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 30,
-              "pts": 12,
-              "reb": 2,
-              "ast": 10,
-              "fg3m": 3
             }
           ]
         },
@@ -47802,6 +47989,15 @@
           "pos": "G",
           "injury": "",
           "games": [
+            {
+              "opp": "vs POR",
+              "home": true,
+              "min": 23,
+              "pts": 13,
+              "reb": 2,
+              "ast": 2,
+              "fg3m": 3
+            },
             {
               "opp": "vs CLE",
               "home": true,
@@ -47882,15 +48078,6 @@
               "reb": 1,
               "ast": 1,
               "fg3m": 6
-            },
-            {
-              "opp": "@ CHA",
-              "home": false,
-              "min": 15,
-              "pts": 6,
-              "reb": 1,
-              "ast": 0,
-              "fg3m": 1
             }
           ]
         },
@@ -48094,6 +48281,15 @@
           "injury": "",
           "games": [
             {
+              "opp": "vs POR",
+              "home": true,
+              "min": 42,
+              "pts": 24,
+              "reb": 9,
+              "ast": 2,
+              "fg3m": 4
+            },
+            {
               "opp": "vs CLE",
               "home": true,
               "min": 26,
@@ -48170,15 +48366,6 @@
               "home": false,
               "min": 22,
               "pts": 10,
-              "reb": 2,
-              "ast": 2,
-              "fg3m": 1
-            },
-            {
-              "opp": "@ MIA",
-              "home": false,
-              "min": 21,
-              "pts": 7,
               "reb": 2,
               "ast": 2,
               "fg3m": 1

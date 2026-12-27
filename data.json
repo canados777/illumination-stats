@@ -1,5 +1,5 @@
 {
-  "updated": "27/12 15:17",
+  "updated": "27/12 17:09",
   "teams": {
     "ATL": {
       "name": "Atlanta Hawks",
@@ -4913,7 +4913,7 @@
         {
           "name": "Coby White",
           "pos": "G",
-          "injury": "Day-To-Day",
+          "injury": "Out",
           "games": [
             {
               "opp": "@ ORL",
@@ -6941,7 +6941,7 @@
               "home": true,
               "min": 32,
               "pts": 11,
-              "reb": 8,
+              "reb": 7,
               "ast": 9,
               "fg3m": 0
             },
@@ -7135,7 +7135,7 @@
               "home": true,
               "min": 27,
               "pts": 15,
-              "reb": 7,
+              "reb": 8,
               "ast": 6,
               "fg3m": 1
             },
@@ -28053,7 +28053,7 @@
             {
               "opp": "@ MIL",
               "home": false,
-              "min": 14,
+              "min": 18,
               "pts": 0,
               "reb": 5,
               "ast": 1,
@@ -28432,7 +28432,7 @@
             {
               "opp": "@ MIL",
               "home": false,
-              "min": 31,
+              "min": 27,
               "pts": 11,
               "reb": 5,
               "ast": 8,
@@ -46079,7 +46079,7 @@
         {
           "name": "Jusuf Nurkic",
           "pos": "C",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ NY",

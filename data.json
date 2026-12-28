@@ -1,5 +1,5 @@
 {
-  "updated": "28/12 13:51",
+  "updated": "28/12 18:34",
   "teams": {
     "ATL": {
       "name": "Atlanta Hawks",
@@ -299,7 +299,7 @@
         {
           "name": "Corey Kispert",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs CHA",
@@ -4949,7 +4949,7 @@
         {
           "name": "Coby White",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ ORL",
@@ -5687,7 +5687,7 @@
         {
           "name": "Naz Reid",
           "pos": "C",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ ATL",
@@ -12344,7 +12344,7 @@
         {
           "name": "Rui Hachimura",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ LAL",
@@ -13857,7 +13857,7 @@
         {
           "name": "John Collins",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ CHI",
@@ -14306,7 +14306,7 @@
         {
           "name": "Tolu Smith",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ CHI",
@@ -17724,7 +17724,7 @@
         {
           "name": "Aaron Nesmith",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ UTAH",
@@ -18552,7 +18552,7 @@
         {
           "name": "Johnny Furphy",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ UTAH",
@@ -18983,7 +18983,7 @@
         {
           "name": "Pascal Siakam",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ UTAH",
@@ -19474,7 +19474,7 @@
         {
           "name": "Baba Miller",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs MEM",
@@ -19641,7 +19641,7 @@
         {
           "name": "Brandon Ingram",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs MEM",
@@ -19932,7 +19932,7 @@
         {
           "name": "Darius Garland",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs GS",
@@ -21330,7 +21330,7 @@
         {
           "name": "Cameron Carr",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs PHI",
@@ -22061,7 +22061,7 @@
         {
           "name": "Luka Doncic",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs DEN",
@@ -23619,7 +23619,7 @@
         {
           "name": "Kris Murray",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ LAC",
@@ -27164,7 +27164,7 @@
         {
           "name": "Ousmane Dieng",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs MIN",
@@ -27734,7 +27734,7 @@
         {
           "name": "Bones Hyland",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ MIL",
@@ -27928,7 +27928,7 @@
         {
           "name": "Donte DiVincenzo",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs OKC",
@@ -28138,7 +28138,7 @@
         {
           "name": "Jaylen Clark",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs OKC",
@@ -32247,7 +32247,7 @@
         {
           "name": "Tyler Nickel",
           "pos": "F",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ NO",
@@ -36626,7 +36626,7 @@
         {
           "name": "LeBron James",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ LAL",
@@ -39785,7 +39785,7 @@
         {
           "name": "Robert Williams III",
           "pos": "C",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ WSH",
@@ -41528,7 +41528,7 @@
         {
           "name": "Leaky Black",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ ORL",
@@ -42096,7 +42096,7 @@
               "home": true,
               "min": 25,
               "pts": 21,
-              "reb": 3,
+              "reb": 2,
               "ast": 2,
               "fg3m": 4
             },
@@ -42581,7 +42581,7 @@
               "home": true,
               "min": 18,
               "pts": 6,
-              "reb": 1,
+              "reb": 2,
               "ast": 2,
               "fg3m": 2
             },
@@ -42768,7 +42768,7 @@
         {
           "name": "Jordan McLaughlin",
           "pos": "G",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ BKN",
@@ -43490,7 +43490,7 @@
         {
           "name": "Victor Wembanyama",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ NY",
@@ -44800,7 +44800,7 @@
         {
           "name": "Nate Bittle",
           "pos": "C",
-          "injury": "",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ ORL",
@@ -46196,7 +46196,7 @@
         {
           "name": "Jusuf Nurkic",
           "pos": "C",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "@ NY",
@@ -47919,7 +47919,7 @@
         {
           "name": "Kyshawn George",
           "pos": "F",
-          "injury": "Out",
+          "injury": "Day-To-Day",
           "games": [
             {
               "opp": "vs CLE",
